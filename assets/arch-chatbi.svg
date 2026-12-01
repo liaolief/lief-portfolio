@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 232" role="img" aria-labelledby="title desc">
+  <title id="title">智能问数与经营归因 Data Agent 架构</title>
+  <desc id="desc">业务自然语言提问经 FastAPI 接入，结合指标语义层与 Schema Linking 召回相关表结构，由 NL2SQL 生成只读查询，通过白名单校验与代码级行列权限注入在只读库安全执行，输出结构化图表、可核对 SQL 与异常归因。</desc>
+  <style>
+    svg { color-scheme: light dark; --bg: #eef2ff; --line: #a9b8e9; --ink: #192a67; --sub: #425387; --arrow: #3a57bc; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #263257; --line: #536ba8; --ink: #edf1ff; --sub: #ccd7f9; --arrow: #b0c3ff; }
+    }
+    rect { fill: var(--bg); stroke: var(--line); }
+    .wire { fill: none; stroke: var(--arrow); stroke-width: 1.6; }
+    .edge { marker-end: url(#arrow); }
+    marker path { fill: var(--arrow); }
+    text { text-anchor: middle; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif; fill: var(--ink); font-size: 13.5px; font-weight: 700; }
+    .note { fill: var(--sub); font-size: 11.5px; font-weight: 500; }
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3 0 6Z"/></marker></defs>
+  <g class="wire">
+    <path class="edge" d="M114 38H136"/>
+    <path class="edge" d="M294 38H316"/>
+    <path class="edge" d="M385 66V90"/>
+    <path class="edge" d="M316 120H294"/>
+    <path class="edge" d="M136 120H114"/>
+    <path class="edge" d="M215 150V172"/>
+  </g>
+  <rect x="10" y="10" width="104" height="56" rx="8"/>
+  <text x="62" y="33">运营 / 财务</text>
+  <text class="note" x="62" y="51">自然语言问数</text>
+
+  <rect x="138" y="10" width="156" height="56" rx="8"/>
+  <text x="216" y="31">语义层 · Schema</text>
+  <text class="note" x="216" y="49">指标字典 + Few-shot 召回</text>
+
+  <rect x="318" y="10" width="136" height="56" rx="8"/>
+  <text x="386" y="31">NL2SQL 生成</text>
+  <text class="note" x="386" y="49">Function Calling</text>
+
+  <rect x="318" y="92" width="136" height="56" rx="8"/>
+  <text x="386" y="113">只读沙箱校验</text>
+  <text class="note" x="386" y="131">SELECT / LIMIT / 超时</text>
+
+  <rect x="138" y="92" width="156" height="56" rx="8"/>
+  <text x="216" y="113">RBAC 行列权限</text>
+  <text class="note" x="216" y="131">代码级过滤 + 敏感列脱敏</text>
+
+  <rect x="10" y="92" width="104" height="56" rx="8"/>
+  <text x="62" y="113">只读数据库</text>
+  <text class="note" x="62" y="131">PG / MySQL</text>
+
+  <rect x="38" y="174" width="388" height="46" rx="8"/>
+  <text x="232" y="195">JSON Schema 图表 + 原始 SQL 溯源 + 多维异常归因</text>
+  <text class="note" x="232" y="211">React 前端渲染 · 按店铺 / SKU / 费用项下钻 · 回归测试集护航</text>
+</svg>

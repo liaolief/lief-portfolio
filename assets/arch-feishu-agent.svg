@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 232" role="img" aria-labelledby="title desc">
+  <title id="title">飞书企业级数字员工智能体架构</title>
+  <desc id="desc">飞书群聊与私聊消息经 lark-oapi 长连接进入，先 ACK 并按 event_id 幂等去重入队，经 LangGraph 与 MCP 调度飞书 Wiki、多维表格、公司 ERP 及内部业务 API，严格区分 tenant 与 user 凭证防越权，写操作经交互卡片二次确认。</desc>
+  <style>
+    svg { color-scheme: light dark; --bg: #eef2ff; --line: #a9b8e9; --ink: #192a67; --sub: #425387; --arrow: #3a57bc; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #263257; --line: #536ba8; --ink: #edf1ff; --sub: #ccd7f9; --arrow: #b0c3ff; }
+    }
+    rect { fill: var(--bg); stroke: var(--line); }
+    .wire { fill: none; stroke: var(--arrow); stroke-width: 1.6; }
+    .edge { marker-end: url(#arrow); }
+    marker path { fill: var(--arrow); }
+    text { text-anchor: middle; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif; fill: var(--ink); font-size: 13.5px; font-weight: 700; }
+    .note { fill: var(--sub); font-size: 11.5px; font-weight: 500; }
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3 0 6Z"/></marker></defs>
+  <g class="wire">
+    <path class="edge" d="M114 36H134"/>
+    <path class="edge" d="M294 36H314"/>
+    <path d="M385 62V78M77 78H385"/>
+    <path class="edge" d="M77 78V94"/>
+    <path class="edge" d="M232 78V94"/>
+    <path class="edge" d="M385 78V94"/>
+    <path d="M77 146V158H385V146M232 146V158"/>
+    <path class="edge" d="M232 158V172"/>
+  </g>
+  <rect x="10" y="10" width="104" height="52" rx="8"/>
+  <text x="62" y="32">飞书群聊/私聊</text>
+  <text class="note" x="62" y="49">@数字员工入口</text>
+
+  <rect x="136" y="10" width="158" height="52" rx="8"/>
+  <text x="215" y="30">lark-oapi 长连接</text>
+  <text class="note" x="215" y="48">ACK + event_id 幂等队列</text>
+
+  <rect x="316" y="10" width="138" height="52" rx="8"/>
+  <text x="385" y="30">LangGraph + MCP</text>
+  <text class="note" x="385" y="48">多工具意图路由编排</text>
+
+  <rect x="10" y="96" width="134" height="50" rx="8"/>
+  <text x="77" y="117">飞书 Wiki 知识库</text>
+  <text class="note" x="77" y="135">增量检索 + 原文链接</text>
+
+  <rect x="165" y="96" width="134" height="50" rx="8"/>
+  <text x="232" y="117">多维表格 Bitable</text>
+  <text class="note" x="232" y="135">进度查询 + 结构化回写</text>
+
+  <rect x="318" y="96" width="136" height="50" rx="8"/>
+  <text x="386" y="117">公司 ERP / 业务系统</text>
+  <text class="note" x="386" y="135">订单 / 库存 / 采购 / 审批</text>
+
+  <rect x="36" y="174" width="392" height="46" rx="8"/>
+  <text x="232" y="194">Tenant / User Token 权限隔离 · 飞书流式卡片与二次确认</text>
+  <text class="note" x="232" y="211">查数据继承员工本人权限防越权 · 写操作按钮审批后执行并审计</text>
+</svg>

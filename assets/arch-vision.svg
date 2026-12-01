@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 232" role="img" aria-labelledby="title desc">
+  <title id="title">AI 多模态视觉平台架构</title>
+  <desc id="desc">业务与设计需求经 FastAPI 进入，一路走 Zilliz 与 Qdrant 视觉向量库完成多模态图搜图，另一路经 Product DNA 参考图参数约束串联 ComfyUI 批量工作流，最后由视觉质检验收并交付标准化成品图。</desc>
+  <style>
+    svg { color-scheme: light dark; --bg: #eef2ff; --line: #a9b8e9; --ink: #192a67; --sub: #425387; --arrow: #3a57bc; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #263257; --line: #536ba8; --ink: #edf1ff; --sub: #ccd7f9; --arrow: #b0c3ff; }
+    }
+    rect { fill: var(--bg); stroke: var(--line); }
+    .wire { fill: none; stroke: var(--arrow); stroke-width: 1.6; }
+    .edge { marker-end: url(#arrow); }
+    marker path { fill: var(--arrow); }
+    text { text-anchor: middle; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif; fill: var(--ink); font-size: 13.5px; font-weight: 700; }
+    .note { fill: var(--sub); font-size: 11.5px; font-weight: 500; }
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3 0 6Z"/></marker></defs>
+  <g class="wire">
+    <path d="M114 90H134M134 40V140"/>
+    <path class="edge" d="M134 40H154"/>
+    <path class="edge" d="M134 140H154"/>
+    <path class="edge" d="M300 40H322"/>
+    <path class="edge" d="M300 140H322"/>
+    <path d="M388 68V112"/>
+    <path class="edge" d="M232 168V180"/>
+  </g>
+  <rect x="10" y="60" width="104" height="60" rx="8"/>
+  <text x="62" y="86">设计 / 运营</text>
+  <text class="note" x="62" y="104">找图与批量出图</text>
+
+  <rect x="156" y="12" width="144" height="56" rx="8"/>
+  <text x="228" y="34">多模态图库检索</text>
+  <text class="note" x="228" y="52">LangGraph + LlamaIndex</text>
+
+  <rect x="324" y="12" width="130" height="56" rx="8"/>
+  <text x="389" y="34">视觉向量召回</text>
+  <text class="note" x="389" y="52">Zilliz / Qdrant 查同款</text>
+
+  <rect x="156" y="112" width="144" height="56" rx="8"/>
+  <text x="228" y="134">结构特征约束</text>
+  <text class="note" x="228" y="152">Product DNA 参数锁定</text>
+
+  <rect x="324" y="112" width="130" height="56" rx="8"/>
+  <text x="389" y="134">ComfyUI 批处理</text>
+  <text class="note" x="389" y="152">换背景 / 换装 / 风格统一</text>
+
+  <rect x="36" y="182" width="392" height="40" rx="8"/>
+  <text x="232" y="201">视觉一致性检验 SOP · 防结构变形与色调漂移</text>
+  <text class="note" x="232" y="216">FastAPI 标准化接口交付 · 可迁移至多品类电商视觉生产</text>
+</svg>
