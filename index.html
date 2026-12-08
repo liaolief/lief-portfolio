@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="廖文东 Lief 的个人简历与作品集。AI Agent / AI 全栈工程师 · 3 年落地经验 · 深圳。涵盖智能问数 Data Agent、飞书企业级数字员工、亚马逊/独立站跨境 Multi-Agent、AskBase 多租户知识库、多模态视觉平台与开源工作台 Lief.code。">
+  <meta name="description" content="廖文东 Lief 的个人简历与作品集。AI Agent 工程师 · 3 年业务交付经验 · 深圳。涵盖 Lief.code、飞书多部门数字员工、智能问数与经营归因、AskBase 知识库、跨境运营与客服平台、多模态视觉平台。">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8f7f3">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17191f">
   <title>廖文东 Lief｜AI Agent / 全栈工程师 · 深圳</title>
@@ -28,7 +28,7 @@
           <p class="eyebrow"><span class="dot" aria-hidden="true"></span>求职方向 · AI Agent / 全栈 / AI 产品 · 深圳</p>
           <h1 id="hero-title">廖文东 <span>Lief</span></h1>
           <p class="position">AI Agent / 全栈工程师 · 3 年落地经验 · 深圳</p>
-          <p class="introduction">深度采用 AI Native 研发模式（Claude Code / Codex / Cursor），<br class="desktop-break">把模糊业务痛点拆成可控、可验收、可规模化交付的生产级 AI 系统。</p>
+          <p class="introduction">主导 Multi-Agent 运营中台从 0 到 1 落地，<br class="desktop-break">把模糊的业务场景拆成可落地、可复用的 AI 系统。</p>
           <div class="actions">
             <a class="button primary" href="#projects">看 6 大核心项目 <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="#contact">联系我 <span aria-hidden="true">↗</span></a>
@@ -53,7 +53,12 @@
 
     <section id="profile" class="wrap section" aria-labelledby="profile-title">
       <header class="section-head"><h2 id="profile-title"><span class="section-number" aria-hidden="true">01</span>职业概述</h2></header>
-      <p class="profile-text">深度采用 <strong>AI Native 研发模式（Claude Code / Codex / Cursor）</strong>，拥有 3 年 AI Agent 工程与业务现场交付经验。擅长深入业务拆解模糊痛点、快速交付 POC 原型验证价值，并推进至 Docker 私有化生产上线。熟练掌握 <strong>Python / FastAPI / LangGraph / PostgreSQL / Redis / Linux / Docker</strong>，擅长将存量业务 API、数据库、飞书与第三方服务（Amazon SP-API、Shopify、领星、公司 ERP）标准化封装为 <strong>MCP 工具与 <code>SKILL.md</code> 模块</strong>。已落地智能问数 Data Agent（ChatBI）、飞书企业级数字员工、跨境多语言运营与客服平台、AskBase 多租户知识库及多模态视觉平台，并独立开源多 Agent 研发管控台 Lief.code 与 CLI 插件 claude-familiar（npm 累计下载 1,496 次）。</p>
+      <ul class="profile-text">
+        <li>3 年 AI Agent 工程与业务交付经验，主导开发过 <strong>Multi-Agent 运营中台系统</strong>从 0 到 1 落地。</li>
+        <li>擅长将模糊业务场景拆解为可落地的技术方案，把复杂流程抽象为标准化 <strong>Skills / MCP 工具模块</strong>，让新场景重复利用。</li>
+        <li>独立开发并开源多 Agent 桌面工作台 <strong>Lief.code</strong> 与 CLI 插件，具备从需求拆解、架构设计到产品上线的完整工程化与产品闭环能力。</li>
+        <li>持续实践 <strong>AI Native 研发</strong>（Claude Code / Codex / 多 Agent 并行协作），在开发提效场景中提升交付效率，并通过本站与 <a href="https://github.com/liaolief" target="_blank" rel="noopener">GitHub</a> 沉淀项目经验和复用方法。</li>
+      </ul>
     </section>
 
     <section id="mission" class="wrap section" aria-labelledby="mission-title">
@@ -68,12 +73,12 @@
     <section id="capabilities" class="wrap section" aria-labelledby="capabilities-title">
       <header class="section-head"><h2 id="capabilities-title"><span class="section-number" aria-hidden="true">02</span>核心能力</h2></header>
       <div class="capability-grid">
-        <article><h3>智能问数与数据安全</h3><p>梳理指标语义层与 Schema Linking，以只读 SQL 沙箱校验与代码级 RBAC 行列权限过滤，实现可核验问数与异常归因。</p><a href="#chatbi">智能问数 Data Agent <span aria-hidden="true">↗</span></a></article>
-        <article><h3>飞书生态与 ERP 集成</h3><p>用 lark-oapi 长连接 + event_id 幂等去重接入飞书，打通 Wiki、多维表格与公司 ERP，区分租户/用户凭证并卡片确认写操作。</p><a href="#feishu-agent">飞书企业数字员工 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>跨境 Multi-Agent 与路由</h3><p>接入 Amazon SP-API 与独立站 API，14 路规则+模型混合路由、LangGraph 编排与高风险人工熔断，兼顾时延与成本。</p><a href="#crossborder">跨境运营与客服平台 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>多租户 RAG 与全栈交付</h3><p>规格先行独立交付 FastAPI + PostgreSQL + Next.js 全栈后台，覆盖文档清洗入库、独立集合检索、JWT 隔离与支付闭环。</p><a href="#askbase">AskBase 知识库 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>多模态检索与视觉一致</h3><p>用 Zilliz / Qdrant 搭建图搜图检索 Agent，以 Product DNA 参数约束串联 ComfyUI 批处理工作流防止商品变形漂移。</p><a href="#vision">AI 多模态视觉平台 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>AI Native 研发与部署</h3><p>熟练驾驭 Claude Code、Codex、Git Worktree、Hook 与 MCP；基于 Python、FastAPI、Redis、Celery 与 Docker 稳定交付。</p><a href="#lief-code">Lief.code 与工作流 <span aria-hidden="true">↗</span></a></article>
+        <article><h3>Multi-Agent 编排与工具底座</h3><p>多轮对话与状态机流转，按 MCP 协议与 SKILL.md 封装数据库、ERP、飞书等外部系统，让新场景直接复用。</p><a href="#lief-code">Lief.code <span aria-hidden="true">↗</span></a></article>
+        <article><h3>企业级数字员工</h3><p>以飞书为统一入口拆分通用、财务、业务、设计 Agent，做意图分发、双 Token 权限隔离与写操作卡片确认。</p><a href="#feishu-agent">飞书数字员工 <span aria-hidden="true">↗</span></a></article>
+        <article><h3>智能问数与经营归因</h3><p>多源业务与财务数据落库，安全问数后端配合只读沙箱和行列权限，自动生成多维归因报告。</p><a href="#chatbi">智能问数 Agent <span aria-hidden="true">↗</span></a></article>
+        <article><h3>RAG 与记忆体系</h3><p>文档解析清洗、分块调优、混合检索与重排，配合用户级长短期记忆，控制大模型幻觉与跨轮遗忘。</p><a href="#askbase">AskBase 知识库 <span aria-hidden="true">↗</span></a></article>
+        <article><h3>智能客服与成本控制</h3><p>规则前置 + 模型路由 + 人工接管，系统接口读写分离，解决纯大模型响应慢、Token 贵与越权风险。</p><a href="#crossborder">跨境运营与客服平台 <span aria-hidden="true">↗</span></a></article>
+        <article><h3>多模态视觉生成</h3><p>自然语言素材检索，按场景动态调用生图模型与 ComfyUI 工作流，LoRA 微调保障风格与主体一致。</p><a href="#vision">多模态视觉平台 <span aria-hidden="true">↗</span></a></article>
       </div>
     </section>
 
@@ -87,8 +92,18 @@
       </ol>
       <ol class="timeline">
         <li id="study-stage"><p class="date">2021.09 – 2024.06</p><div><h3>广东南华工商职业学院</h3><p>商务数据分析与应用 · 大专。担任班长并联合创办摄影社团。</p></div></li>
-        <li id="qingshang"><p class="date">2023.12 – 2024.09</p><div><h3>广州市轻上科技有限公司</h3><p class="role">AI 工程师</p><p>负责 Dify 业务知识库架构设计与维护，处理 PDF / Word 等杂乱文档的解析清洗、Chunking 分块调优与向量入库，解决知识检索漏检与答非所问问题；基于 ComfyUI 搭建商品换背景、换装、局部重绘批量工作流并用 Python 封装为标准 RESTful 接口交付业务调用；主导电商场景 Stable Diffusion + LoRA 风格微调（数据清洗 → 训练 → A/B 评估 → 上线），保障批量视觉输出一致性。</p></div></li>
-        <li id="pansheng"><p class="date">2024.10 – 2026.10</p><div><h3>广州攀升协手科技有限公司</h3><p class="role">AI 工程师</p><p>深入业务运营与企业业务线，识别选品、Listing 优化、多语言客服、视觉素材、经营问数与知识库痛点，完成从快速 POC 原型到 Docker 私有化生产部署全链路交付（综合处理效率提升 40%–70%，新场景迭代周期缩短 60%）。对接现有业务 API、数据库、飞书、领星及第三方服务，基于 MCP 与 SKILL.md 规范封装带权限边界的标准化工具，配套模型分级路由、超时降级、Trace 日志与高风险人工熔断；搭建全员飞书企业代表 Agent（统一收口 Wiki、多维表格与 ERP/订单系统）；用 Qdrant 搭建多模态向量素材库并串联合规生图（检索效率提升 93%、减少约 60% 美工重复改图、月均节约 200+ 工时）。</p></div></li>
+        <li id="qingshang"><p class="date">2023.12 – 2024.09</p><div><h3>广州市轻上科技有限公司</h3><p class="role">AI 工程师</p><ul>
+          <li>负责服装、3C、化妆品等跨境电商业务线的企业内部知识库搭建与维护，清洗整理杂乱的业务文档并持续优化检索效果，解决员工查资料漏检、答非所问的问题。</li>
+          <li>面向三大品类的视觉生产需求，搭建商品换背景、模特换装、局部重绘等批量图片处理工作流，封装成标准化工具交付设计和业务团队日常调用。</li>
+          <li>负责电商视觉场景的 LoRA 风格微调与模型训练，跑通素材清洗、训练、效果对比评估到上线的全流程，保障批量出图的风格与主体一致性。</li>
+        </ul></div></li>
+        <li id="pansheng"><p class="date">2024.10 – 2026.10</p><div><h3>广州攀升协手科技有限公司</h3><p class="role">AI 工程师</p><ul>
+          <li>负责公司 Multi-Agent 编排底座与工具标准化建设：搭建多轮对话与状态机流转，按 MCP 协议与 SKILL.md 规范封装数据库、ERP、飞书等外部系统。</li>
+          <li>负责企业级多部门数字员工落地：以飞书为统一入口拆分通用、财务、业务、设计等 Agent，实现意图分发、双 Token 权限隔离与写操作卡片确认；搭建企业级 RAG 与用户级长短期记忆，控制大模型幻觉与跨轮遗忘。</li>
+          <li>负责多业务线智能客服 Multi-Agent 平台研发：针对纯大模型响应慢、Token 成本高与越权风险，设计规则前置 + 路由架构与人工接管机制，结合接口读写分离与跨会话记忆，提升综合业务处理效率。</li>
+          <li>负责智能问数与经营归因 Agent 落地：多源业务与财务数据落库并沉淀 Skills，自动生成多维归因报告。</li>
+          <li>负责多模态视觉 Agent 平台建设：自然语言素材检索、多轮对话状态、按场景动态路由生图模型与图片工作流；素材检索效率提升 93%，重复返工减少约 60%。</li>
+        </ul></div></li>
         <li id="independent"><p class="date">2026.03 至今</p><div><h3>Lief.code · 独立产品与开源生态</h3><p>基于开源 T3 Code 深度定制并发布本地多 Agent 研发管控台 Lief.code v0.1.11（Windows 桌面端与本地 Web），聚焦并行工作树隔离、权限门禁与 Git Diff 人工验收。同期开源 Claude Code 插件 claude-familiar（npm 累计下载 1,496 次）与编码规范库 lief-ai-standards，持续维护 AI 成本账等线上工具。</p></div></li>
       </ol>
     </section>
@@ -124,27 +139,12 @@
           </div>
         </article>
 
-        <article class="project" id="chatbi" data-category="work">
-          <img class="project-cover" src="assets/arch-chatbi.svg" alt="智能问数与经营归因 Data Agent 架构图" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">智能问数与经营归因 Agent（ChatBI）<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">指标语义层 + 只读 SQL 沙箱 + 代码级行列权限隔离与多维异常归因</p>
-            <p class="project-role">工作项目 · 2026.05 – 2026.09 · 核心开发 / AI 产品</p>
-            <dl class="project-stats">
-              <div><dt>常规查数耗时</dt><dd>秒级</dd></div>
-              <div><dt>权限防越权</dt><dd>行列级</dd></div>
-              <div><dt>结果可核验</dt><dd>SQL</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>NL2SQL</li><li>FastAPI</li><li>PostgreSQL/MySQL</li><li>RBAC</li><li>React</li></ul>
-          </div>
-        </article>
-
         <article class="project" id="feishu-agent" data-category="work">
           <img class="project-cover" src="assets/arch-feishu-agent.svg" alt="飞书企业级数字员工智能体架构图" loading="lazy">
           <div class="project-body">
             <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">飞书企业级数字员工智能体<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">长连接 WSS 打通飞书 Wiki、多维表格与公司 ERP，能答能查能办不越权</p>
-            <p class="project-role">工作项目 · 2026.02 – 2026.09 · AI 工程师</p>
+            <p class="project-subtitle">以飞书为统一入口的多部门数字员工：问答、核算、查数、出图，能答能查能办</p>
+            <p class="project-role">工作项目 · 2026.02 – 2026.10 · AI 工程师</p>
             <dl class="project-stats">
               <div><dt>长连接接入</dt><dd>WSS</dd></div>
               <div><dt>事件幂等去重</dt><dd>ACK</dd></div>
@@ -154,12 +154,27 @@
           </div>
         </article>
 
+        <article class="project" id="chatbi" data-category="work">
+          <img class="project-cover" src="assets/arch-chatbi.svg" alt="智能问数与经营归因 Data Agent 架构图" loading="lazy">
+          <div class="project-body">
+            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">智能问数与经营归因 Agent（ChatBI）<span aria-hidden="true">↗</span></button></h3>
+            <p class="project-subtitle">财务对账分摊 + 安全问数后端 + 经营归因报告</p>
+            <p class="project-role">工作项目 · 2026.05 – 2026.09 · AI 工程师</p>
+            <dl class="project-stats">
+              <div><dt>常规查数耗时</dt><dd>秒级</dd></div>
+              <div><dt>权限防越权</dt><dd>行列级</dd></div>
+              <div><dt>结果可核验</dt><dd>SQL</dd></div>
+            </dl>
+            <ul class="tags" aria-label="技术标签"><li>NL2SQL</li><li>FastAPI</li><li>PostgreSQL/MySQL</li><li>RBAC</li><li>React</li></ul>
+          </div>
+        </article>
+
         <article class="project" id="askbase" data-category="work">
           <img class="project-cover" src="assets/cover-askbase.svg" alt="AskBase 企业知识库与业务管理平台封面" loading="lazy">
           <div class="project-body">
             <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">AskBase · 企业知识库与业务管理平台<span aria-hidden="true">↗</span></button></h3>
             <p class="project-subtitle">规格先行独立交付的多账号知识库、流式问答、培训测验与支付 SaaS 闭环</p>
-            <p class="project-role">全栈交付 · 2026.06 – 2026.07 · AI Agent 工程师</p>
+            <p class="project-role">全栈交付 · 2026.06 – 2026.07 · AI 工程师</p>
             <dl class="project-stats">
               <div><dt>全栈页面</dt><dd>43</dd></div>
               <div><dt>代码提交</dt><dd>272</dd></div>
@@ -172,9 +187,9 @@
         <article class="project" id="crossborder" data-category="work">
           <img class="project-cover" src="assets/arch-retail.svg" alt="跨境电商 Multi-Agent 运营与多语言客服平台架构图" loading="lazy">
           <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">跨境电商 Multi-Agent 运营与客服平台<span aria-hidden="true">↗</span></button></h3>
+            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">跨境电商内部 AI 运营与多语言客服平台<span aria-hidden="true">↗</span></button></h3>
             <p class="project-subtitle">打通亚马逊 SP-API 与独立站，14 路混合路由 + Listing 合规前置校验</p>
-            <p class="project-role">工作项目 · 2025.03 – 2026.06 · AI Agent 工程师</p>
+            <p class="project-role">工作项目 · 2026.03 – 2026.06 · AI 工程师</p>
             <dl class="project-stats">
               <div><dt>路混合路由</dt><dd>14</dd></div>
               <div><dt>稳定运行</dt><dd>7×24</dd></div>
@@ -189,7 +204,7 @@
           <div class="project-body">
             <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">AI 多模态视觉平台<span aria-hidden="true">↗</span></button></h3>
             <p class="project-subtitle">视觉向量图搜图 + Product DNA 一致性生图与 ComfyUI 批处理工作流</p>
-            <p class="project-role">工作项目 · 2025.04 – 2026.04 · AI 应用工程师</p>
+            <p class="project-role">工作项目 · 2025.04 – 2025.10 · AI 工程师</p>
             <dl class="project-stats">
               <div><dt>Zilliz/Qdrant 检索</dt><dd>图搜图</dd></div>
               <div><dt>结构参数锁定</dt><dd>DNA</dd></div>
@@ -206,9 +221,9 @@
             <p class="project-subtitle">跨会话记忆、任务编排、执行治理与多 CLI 协同环境</p>
             <p class="project-role">个人项目 · 2026.01 至今</p>
             <dl class="project-stats">
-              <div><dt>服务端 Hook 文件</dt><dd>53</dd></div>
-              <div><dt>服务端 Skill 目录</dt><dd>88</dd></div>
-              <div><dt>服务端定时脚本</dt><dd>21</dd></div>
+              <div><dt>服务器版 Hook 文件</dt><dd>53</dd></div>
+              <div><dt>服务器版 Skill 目录</dt><dd>88</dd></div>
+              <div><dt>服务器版定时脚本</dt><dd>21</dd></div>
             </dl>
             <ul class="tags" aria-label="技术标签"><li>Hook</li><li>Skill</li><li>MCP</li><li>Qdrant</li></ul>
           </div>
@@ -253,43 +268,43 @@
             </dl>
           </article>
           <article>
-            <h4><a href="#chatbi">智能问数与经营归因 Agent（ChatBI）</a></h4>
+            <h4><a href="#feishu-agent">飞书企业级数字员工智能体</a></h4>
             <dl class="case-notes">
-              <div><dt>背景</dt><dd>运营、财务查数依赖手工写 SQL 导表，排期慢且口径不统一；大模型裸写 SQL 有算错与越权风险。</dd></div>
-              <div><dt>实现</dt><dd>整理核心指标语义字典与 Few-shot 样例，FastAPI + PostgreSQL/MySQL 只读沙箱（SELECT 白名单/LIMIT/超时）+ 代码级 RBAC 行列过滤 + React 图表与原始 SQL 溯源归因。</dd></div>
-              <div><dt>成果</dt><dd>建立高频真实查数回归集持续调优，常规查数压至秒级自助，上线未发生越权与慢 SQL 拖库事故。</dd></div>
+              <div><dt>背景</dt><dd>规章文档、ERP / 领星业务数据、财务结算表和生图工具分散在各个后台，员工查资料、财务对账、设计出图靠人工来回切换。</dd></div>
+              <div><dt>实现</dt><dd>以飞书为统一入口按部门拆出独立 Agent，统一网关、记忆与工具底座；长连接接入加事件去重，区分应用与用户凭证，写操作经卡片确认。</dd></div>
+              <div><dt>成果</dt><dd>办公问答、财务核算、业务查数和视觉生成收口到飞书，业务同事零学习成本使用；沉淀飞书网关、MCP 接入规范与部门 Skills 模板。</dd></div>
             </dl>
           </article>
           <article>
-            <h4><a href="#feishu-agent">飞书企业级数字员工智能体</a></h4>
+            <h4><a href="#chatbi">智能问数与经营归因 Agent</a></h4>
             <dl class="case-notes">
-              <div><dt>背景</dt><dd>制度、多维表格与公司 ERP 数据分散，传统机器人存在回调超时刷屏与越权访问隐患。</dd></div>
-              <div><dt>实现</dt><dd>飞书 lark-oapi 长连接（WSS）+ ACK / event_id 幂等队列；LangGraph + MCP 打通 Wiki、多维表格与 ERP；区分 tenant/user 凭证防越权，写操作经交互卡片二次确认。</dd></div>
-              <div><dt>成果</dt><dd>跨系统高频查询与登记收口至飞书对话，实现“能答、能查、能办、不越权”，沉淀可配置化接入模板。</dd></div>
+              <div><dt>背景</dt><dd>亚马逊订单账与实际回款经常对不上，折扣、退货、代扣税、仓储运费和佣金杂乱，财务手工核算每个店铺和 SKU 的毛利很耗时。</dd></div>
+              <div><dt>实现</dt><dd>搭建财务数据底座与安全问数后端：指标字典与样例召回、只读沙箱、行列权限过滤、图表与原始 SQL 溯源。</dd></div>
+              <div><dt>成果</dt><dd>小时级的手工导表对账变为秒级自助查数与自动归因报告（同比趋势、竞品动态、活动复盘），沉淀可复用的跨境对账分摊逻辑。</dd></div>
             </dl>
           </article>
           <article>
             <h4><a href="#askbase">AskBase · 企业知识库与业务管理平台</a></h4>
             <dl class="case-notes">
-              <div><dt>背景</dt><dd>中小企业需要将内部手册与网页资料沉淀为隔离、可控、可商业化的专属问答与培训系统。</dd></div>
+              <div><dt>背景</dt><dd>中小企业与个人资料类型杂乱，想低门槛定制专属知识库，同时需要多账号数据隔离与付费闭环。</dd></div>
               <div><dt>实现</dt><dd>AI 编程规格先行独立交付 FastAPI + PostgreSQL + Qdrant + Next.js（43 页），覆盖 JWT 隔离、多格式清洗分块、独立集合向量检索流式输出、培训测验与支付宝结算。</dd></div>
-              <div><dt>成果</dt><dd>跑通文档入库、多用户隔离问答到付费结算的完整 B 端 SaaS 闭环，沉淀企业私有化全栈脚手架。</dd></div>
+              <div><dt>成果</dt><dd>独立完成前后端到上线，跑通资料上传解析、隔离问答到在线付费的 ToB / ToC SaaS 闭环。</dd></div>
             </dl>
           </article>
           <article>
-            <h4><a href="#crossborder">跨境电商 Multi-Agent 运营与多语言客服平台</a></h4>
+            <h4><a href="#crossborder">跨境电商内部 AI 运营与多语言客服平台</a></h4>
             <dl class="case-notes">
-              <div><dt>背景</dt><dd>亚马逊与独立站运营与多语种客服分散在不同后台，查单慢、纯模型客服时延高且 Token 成本贵。</dd></div>
+              <div><dt>背景</dt><dd>Listing 撰写、商品出图、库存物流查询和多语种客服分散在不同后台，经验难沉淀，查单慢，客服无法全天在线。</dd></div>
               <div><dt>实现</dt><dd>接入 Amazon SP-API 与 Shopify API/Webhook（读写分离）；客服 14 路混合路由（13 规则 + 1 LLM）与高风险人工接管；LangGraph + MCP 串联 Listing 合规前置核验。</dd></div>
-              <div><dt>成果</dt><dd>双平台客服 7×24 稳定运行，打通选品资料、Listing 文案与合规校验流水线，沉淀跨境 Agent 模板。</dd></div>
+              <div><dt>成果</dt><dd>Listing 图片产出效率明显提升；亚马逊与独立站客服模块 7×24 运行，减少人工查单和重复回复。</dd></div>
             </dl>
           </article>
           <article>
             <h4><a href="#vision">AI 多模态视觉平台</a></h4>
             <dl class="case-notes">
-              <div><dt>背景</dt><dd>业务视觉生产中商品图查找难、AI 生图易改变商品结构与色泽、批量出图返工率高。</dd></div>
+              <div><dt>背景</dt><dd>参考图和商品素材庞杂，找图费时；直接用外部 AI 生图容易把商品结构和颜色画变形，批量返工率高。</dd></div>
               <div><dt>实现</dt><dd>FastAPI + LangGraph + LlamaIndex + Zilliz/Qdrant 搭多模态图搜图 Agent；以 Product DNA 参数锁定串联 ComfyUI 批量工作流（换背景、换装、风格统一）。</dd></div>
-              <div><dt>成果</dt><dd>跑通图库多模态检索与参数化一致性出图，降低非技术美工门槛与改图返工，沉淀视觉质检验收 SOP。</dd></div>
+              <div><dt>成果</dt><dd>素材检索效率提升 93%，美工重复改图减少约 60%；沉淀可复用的商品图检索管线与图片工作流。</dd></div>
             </dl>
           </article>
           <article>
@@ -336,9 +351,11 @@
     <section id="skills" class="wrap section" aria-labelledby="skills-title">
       <header class="section-head"><h2 id="skills-title"><span class="section-number" aria-hidden="true">07</span>专业技能</h2></header>
       <div class="skills-grid">
-        <article><h3>LLM 与 Agent 工程</h3><ul><li>LangGraph、LangChain、LlamaIndex、Supervisor–Worker / Plan-and-Execute / ReAct 编排 <a href="#crossborder">跨境平台</a></li><li>Prompt Engineering、Tool Calling、MCP（Model Context Protocol）、SKILL.md 技能封装 <a href="#feishu-agent">飞书数字员工</a></li><li>Dify、ComfyUI、LoRA 视觉工作流 <a href="#vision">多模态视觉</a></li></ul></article>
-        <article><h3>系统集成与数据治理</h3><ul><li>存量业务 API / RESTful / Webhook、Amazon SP-API、Shopify、飞书开放平台、公司 ERP <a href="#feishu-agent">企业集成</a></li><li>PDF / Word / Excel / 扫描件清洗治理、Qdrant、Milvus + ES 混合检索、Rerank <a href="#askbase">AskBase</a></li><li>PostgreSQL / MySQL 建模与 SQL 调优、NL2SQL 语义层与行列权限隔离 <a href="#chatbi">智能问数</a></li></ul></article>
-        <article><h3>后端部署与 AI Native</h3><ul><li>Python（asyncio 异步、FastAPI）、Redis、Celery、Linux、Docker / Docker Compose、Nginx <a href="#experience">工作经历</a></li><li>React / Next.js / TypeScript 前后端联调、Git / GitHub Actions <a href="#askbase">全栈交付</a></li><li>Claude Code、Codex、Cursor、Spec 规格驱动、Git Worktree 并行、Hook 与 Trace <a href="#lief-code">Lief.code</a></li></ul></article>
+        <article><h3>Agent 架构</h3><ul><li>LangGraph / LangChain 搭建 Workflow 与 Multi-Agent 编排（ReAct、Plan-and-Execute、Supervisor）</li><li>结合业务场景设计任务分解、规划推理、执行与反馈闭环</li><li>Context Engineering、Tool Calling、MCP、SKILL.md 模块化封装与自动化开发 <a href="#feishu-agent">飞书数字员工</a></li></ul></article>
+        <article><h3>RAG 与记忆体系</h3><ul><li>企业级 RAG 与 Agentic RAG；多格式文档解析清洗、分块调优</li><li>Qdrant / Milvus + Elasticsearch 混合检索与 Rerank 重排</li><li>用户级长短期记忆设计（文件记忆、向量记忆、跨会话召回），了解 mem0 等方案 <a href="#askbase">AskBase</a></li></ul></article>
+        <article><h3>Agent 生产工程化</h3><ul><li>从 POC 到生产落地，模型选型与成本优化</li><li>Guardrails 安全防护与高风险人工熔断</li><li>Trace 可观测性追踪与 AI Evals 评测迭代 <a href="#crossborder">跨境客服平台</a></li></ul></article>
+        <article><h3>全栈开发与部署</h3><ul><li>Python（FastAPI）、Java；MySQL / PostgreSQL 与 Redis 缓存</li><li>前端设计与全栈交付：个人网站、微信小程序、App 从 0 到 1 开发上架</li><li>Linux、Docker、Nginx，阿里云与搬瓦工服务器部署运维 <a href="#experience">工作经历</a></li></ul></article>
+        <article><h3>业务集成、多模态与 AI 协作</h3><ul><li>熟悉业务沟通，具备飞书、ERP、亚马逊等系统集成经验</li><li>ComfyUI 工作流搭建与 LoRA 微调 <a href="#vision">多模态视觉</a></li><li>Claude Code / Codex / Cursor 多 Agent 并行协作与 Git Worktree 工程管理 <a href="#lief-code">Lief.code</a></li></ul></article>
       </div>
     </section>
 
@@ -349,7 +366,7 @@
 
     <section id="contact" class="wrap section contact" aria-labelledby="contact-title">
       <header class="section-head"><h2 id="contact-title"><span class="section-number" aria-hidden="true">09</span>联系方式</h2></header>
-      <div class="contact-links"><a href="mailto:lwdong585@gmail.com">lwdong585@gmail.com <span aria-hidden="true">↗</span></a><a href="https://github.com/liaolief" target="_blank" rel="noopener">GitHub · liaolief <span aria-hidden="true">↗</span></a></div>
+      <div class="contact-links"><a href="mailto:wendongliao76@gmail.com">wendongliao76@gmail.com <span aria-hidden="true">↗</span></a><a href="https://github.com/liaolief" target="_blank" rel="noopener">GitHub · liaolief <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
 
@@ -391,7 +408,7 @@
   </template>
 
   <template id="detail-chatbi">
-    <section><h3>业务痛点</h3><p>运营、财务与管理层日常查数高度依赖研发手工写 SQL 导表，排期慢且各部门指标口径不统一；直接让大模型裸写 SQL 存在公式算错、查崩生产库与跨部门数据越权风险。</p></section>
+    <section><h3>业务痛点</h3><p>亚马逊订单账与平台实际回款经常对不上，折扣、退货、代扣税、仓储运费和佣金杂乱；运营、财务查数依赖手工导表，排期慢且各部门指标口径不统一；直接让大模型裸写 SQL 存在公式算错、查崩生产库与跨部门数据越权风险。</p></section>
     <section>
       <h3>核心架构与工程实现</h3>
       <p class="architecture-chain"><span>自然语言问数</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>指标语义层 + Schema Linking</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>NL2SQL 生成</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>只读沙箱校验 + RBAC 行列过滤</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>图表 + 原始 SQL 溯源 + 异常归因</span></p>
@@ -400,21 +417,21 @@
       <p><strong>2. 只读 SQL 沙箱校验</strong> · 基于 Python（FastAPI）+ PostgreSQL / MySQL + Function Calling 落地只读库执行，加 SQL 语法白名单校验（仅放行 <code>SELECT</code>，强补 <code>LIMIT</code> 与查询超时）。</p>
       <p><strong>3. 行列权限隔离与异常归因</strong> · 在代码层按 RBAC 角色强行注入行级过滤并剔除敏感成本列；前端（React）按 JSON Schema 渲染表格、图表与可核对原始 SQL，支持按店铺 / SKU / 费用项自动下钻归因。</p>
     </section>
-    <section><h3>落地成果</h3><p>整理多类运营与财务高频真实查数题作为回归测试集持续调优，将常规经营查数与周报拉数从小时级压至秒级自助完成；沉淀配置化指标字典与 SQL 校验沙箱组件，新增业务表仅需补充配置即可扩展，上线后未发生越权查询与慢 SQL 拖库事故。</p></section>
+    <section><h3>落地成果</h3><p>沉淀可复用的跨境财务对账分摊逻辑，归因报告带同比趋势、竞品动态和活动复盘，运营能及时定位销量与利润下滑原因。整理高频真实查数题作为回归测试集持续调优，将常规经营查数与周报拉数从小时级压至秒级自助完成；沉淀配置化指标字典与 SQL 校验沙箱组件，新增业务表仅需补充配置即可扩展，上线后未发生越权查询与慢 SQL 拖库事故。</p></section>
     <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-chatbi.svg" target="_blank" rel="noopener">查看完整架构图 <span aria-hidden="true">↗</span></a></p>
   </template>
 
   <template id="detail-feishu-agent">
-    <section><h3>业务痛点</h3><p>公司日常沟通、规章文档与业务台账分散在飞书知识库（Wiki）、多维表格及公司 ERP 等多个系统中，员工找资料、查进度、登记反馈效率低，且普通机器人存在回调超时刷屏与跨部门越权隐患。</p></section>
+    <section><h3>业务痛点</h3><p>规章文档、飞书多维表格、ERP / 领星业务数据、财务结算表和生图工具分散在各个后台，员工查资料、财务对账算利润、设计出图靠人工来回切换，普通机器人还会刷屏和越权。</p></section>
     <section>
       <h3>核心架构与工程实现</h3>
       <p class="architecture-chain"><span>飞书群聊 / 私聊</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>lark-oapi 长连接 + ACK 幂等队列</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>LangGraph + MCP 多工具路由</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Wiki / 多维表格 / 公司 ERP</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>权限隔离 + 卡片二次确认</span></p>
       <img class="architecture" src="assets/arch-feishu-agent.svg" alt="飞书企业级数字员工智能体架构图" width="464" height="232">
       <p><strong>1. 高可靠长连接接入</strong> · 采用飞书 <code>lark-oapi</code> 长连接（WSS）免公网部署，建立先快速 ACK + 基于 <code>event_id</code> 的幂等去重 + 异步队列消费机制，彻底解决模型长耗时触发飞书 3 秒重推导致的群聊重复刷屏。</p>
-      <p><strong>2. 飞书生态 + ERP / 多系统统一打通</strong> · 基于 FastAPI + LangGraph + MCP 将飞书 Wiki 知识库、多维表格读写、公司 ERP（订单/库存/采购/审批单据查询与状态联动）及其他内部业务系统 API 抽象为标准化可配置工具集，支持员工群内直接跨系统一站式查数、查制度与协同办理。</p>
+      <p><strong>2. 飞书生态 + ERP / 多系统统一打通</strong> · 按通用、财务、业务、设计拆出独立 Agent 并做意图分发，统一网关、记忆与工具底座；基于 FastAPI + LangGraph + MCP 将飞书 Wiki 知识库、多维表格读写、公司 ERP（订单/库存/采购/审批单据查询与状态联动）及其他内部业务系统 API 抽象为标准化可配置工具集，支持员工群内直接跨系统一站式查数、查制度与协同办理。</p>
       <p><strong>3. 权限隔离与卡片确认门禁</strong> · 严格区分 <code>tenant_access_token</code> 与 <code>user_access_token</code> 防越权；回复走流式卡片，涉及回写 ERP、修改多维表格或触发通知等写操作统一经飞书交互卡片二次人工确认后执行。</p>
     </section>
-    <section><h3>落地成果</h3><p>将分散在飞书文档、多维表格与内部系统的高频查询和信息登记统一收口到飞书群聊/私聊，实现“能答、能查、能办、不越权”；沉淀标准化飞书长连接网关、流式交互卡片组件与工具注册模板，支持新知识空间与业务台账按需快速挂载。</p></section>
+    <section><h3>落地成果</h3><p>将跨部门的办公问答、财务核算、业务查数和视觉生成统一收口到飞书群聊 / 私聊，实现“能答、能查、能办、不越权”；沉淀标准化飞书长连接网关、流式交互卡片组件与工具注册模板，支持新知识空间与业务台账按需快速挂载。</p></section>
     <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-feishu-agent.svg" target="_blank" rel="noopener">查看完整架构图 <span aria-hidden="true">↗</span></a></p>
   </template>
 
@@ -439,12 +456,12 @@
     <section>
       <h3>总体架构与核心实现</h3>
       <p class="architecture-chain"><span>Amazon SP-API / Shopify</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>14 路混合意图路由</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>LangGraph + MCP 工具编排</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>RAG 话术与合规白名单</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>FastAPI SSE / 高风险人工接管</span></p>
-      <img class="architecture" src="assets/arch-retail.svg" alt="跨境电商 Multi-Agent 运营与客服平台架构图" width="464" height="232">
+      <img class="architecture" src="assets/arch-retail.svg" alt="跨境电商内部 AI 运营与多语言客服平台架构图" width="464" height="232">
       <p><strong>1. 双平台标准化接入</strong> · 通过 Amazon SP-API 与独立站（Shopify）API / Webhook 统一接入订单状态、物流追踪、商品信息、站内信与工单数据，按读写分离设计工具边界解决多后台切换痛点。</p>
       <p><strong>2. 14 路混合意图路由</strong> · 客服侧落地 13 条确定性规则 + 1 路 LLM 兜底：物流查询、发货时效等高频明确诉求由规则直出，复杂与小语种诉求动态选模并检索 RAG 话术库，退款、差评与投诉等高风险意图强制转人工接管。</p>
       <p><strong>3. 长链路运营与合规前置</strong> · 基于 LangGraph 与 MCP 将数据采集、词库检索、订单查询与合规白名单封装为标准工具模块，配合 FastAPI 异步 SSE、Redis 会话记忆，将违禁词与卖点核验前置到 Listing 生成流程中。</p>
     </section>
-    <section><h3>落地成果</h3><p>亚马逊与独立站客服模块稳定支撑 7×24 运行，减少人工查单与重复答复工作量；打通双平台选品资料整理、Listing 文案生成到合规校验自动化流水线，沉淀出“平台接口封装 + 规则前置 + 模型兜底 + 人工熔断”的可复用跨境 Agent 工程模板。</p></section>
+    <section><h3>落地成果</h3><p>Listing 图片产出效率明显提升，减少人工逐条核对与改图返工。亚马逊与独立站客服模块稳定支撑 7×24 运行，减少人工查单与重复答复工作量；打通双平台选品资料整理、Listing 文案生成到合规校验自动化流水线，沉淀出“平台接口封装 + 规则前置 + 模型兜底 + 人工熔断”的可复用跨境 Agent 工程模板。</p></section>
     <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-retail.svg" target="_blank" rel="noopener">中台架构 <span aria-hidden="true">↗</span></a><a href="assets/arch-hybrid-rag.svg" target="_blank" rel="noopener">Hybrid RAG <span aria-hidden="true">↗</span></a></p>
   </template>
 
@@ -457,7 +474,7 @@
       <p><strong>1. 多模态图库检索 Agent</strong> · 基于 FastAPI + LangGraph + LlamaIndex + 视觉向量库（Zilliz Cloud / Qdrant）搭建商品图库检索 Agent，支撑业务与设计快速找同风格、同配色素材。</p>
       <p><strong>2. 参数化一致性生图工作流</strong> · 搭建面向主图、场景图与细节图的多节点生图与 ComfyUI 批处理工作流（换背景、换装、品牌风格统一），通过产品结构特征约束（Product DNA / 参考图参数锁定）防止商品主体变形与色调漂移。</p>
     </section>
-    <section><h3>落地成果</h3><p>跑通图库多模态检索与参数化一致性出图，大幅降低非技术美工的 AI 工具使用门槛与常规改图返工工作量；沉淀可复用的多模态检索管线、参考图一致性约束模板与视觉质检验收 SOP，可直接迁移至多品类电商视觉生产场景。</p></section>
+    <section><h3>落地成果</h3><p>素材检索效率提升 93%，美工重复改图减少约 60%。跑通图库多模态检索与参数化一致性出图，大幅降低非技术美工的 AI 工具使用门槛与常规改图返工工作量；沉淀可复用的多模态检索管线、参考图一致性约束模板与视觉质检验收 SOP，可直接迁移至多品类电商视觉生产场景。</p></section>
     <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-vision.svg" target="_blank" rel="noopener">视觉平台架构 <span aria-hidden="true">↗</span></a><a href="assets/arch-gallery.svg" target="_blank" rel="noopener">飞书图库检索流程 <span aria-hidden="true">↗</span></a></p>
   </template>
 
@@ -465,10 +482,10 @@
     <section><h3>项目背景</h3><p>多步骤任务调度分散，跨会话信息容易丢失，危险操作和定时作业需要统一管控。</p></section>
     <section>
       <h3>总体架构</h3>
-      <p class="architecture-chain"><span>协作入口（Claude Code / Codex / Grok）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Hook（提交前召回 · 危险操作确认）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>任务执行（Skill / MCP / 子代理）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>记忆（Qdrant 混合检索 · 时序知识图谱 · 本地文件）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>定时任务（服务器 cron）</span></p>
+      <p class="architecture-chain"><span>协作入口（Claude Code / Codex / Grok）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Hook（提交前召回 · 危险操作确认）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>任务执行（Skill / MCP / 子代理）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>记忆（Qdrant 混合检索 · 时序知识图谱 · 本地文件）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>定时任务（服务器版 cron）</span></p>
       <img class="architecture" src="assets/arch-jarvis.svg" alt="JARVIS架构图，节点顺序见上方流程" width="344" height="234">
     </section>
-    <section><h3>关键模块</h3><p>Hook 在提示词提交时召回相关背景，在高危操作执行前要求确认。Skill 复用操作流程，MCP 接入工具，子代理分工处理任务。服务端用 Qdrant 混合检索和时序知识图谱，本地用文件记忆。Claude 定规格与验收，Codex 批量执行。</p></section>
+    <section><h3>关键模块</h3><p>Hook 在提示词提交时召回相关背景，在高危操作执行前要求确认。Skill 复用操作流程，MCP 接入工具，子代理分工处理任务。服务器版（现已停用）用 Qdrant 混合检索和时序知识图谱，现在迁回本地用文件记忆。Claude 定规格与验收，Codex 批量执行。</p></section>
     <section><h3>质量与测试</h3><p>执行后触发 LLM-as-Judge 评估，失败案例经根因分析写成防御规则。卡片的 Hook、Skill 和定时脚本数来自历史服务器备份的顶层统计。</p></section>
     <section><h3>项目价值</h3><p>支撑 AI 知识视频的批量交付（归档 54 期正式成片）及前沿论文知识库自动化管线。</p></section>
     <p class="project-evidence"><strong>证据</strong><a href="assets/jarvis-evidence.txt" target="_blank" rel="noopener">架构与交接摘录 <span aria-hidden="true">↗</span></a><a href="assets/arch-jarvis.svg" target="_blank" rel="noopener">架构示意图 <span aria-hidden="true">↗</span></a></p>
@@ -496,7 +513,7 @@
     </section>
     <section><h3>关键模块</h3><p>LangGraph 调度规划、并行研究与汇总，Tavily 检索资料。FastAPI SSE 回传进度事件，支持自带模型密钥（BYOK）切换模型。</p></section>
     <section><h3>质量与测试</h3><p>历史档案记下演示与部署，流程图可回查计划、并发研究、汇总与进度回传。</p></section>
-    <section><h3>项目价值</h3><p>作为 JARVIS 的公开演示场景上线，保留历史流程图和工作流摘录。</p></section>
+    <section><h3>项目价值</h3><p>曾作为 JARVIS 的公开演示场景上线，保留历史流程图和工作流摘录。</p></section>
     <p class="project-evidence"><strong>证据</strong><a href="assets/market-workflow.png" target="_blank" rel="noopener">历史演示流程图 <span aria-hidden="true">↗</span></a><a href="assets/market-evidence.txt" target="_blank" rel="noopener">工作流摘录 <span aria-hidden="true">↗</span></a></p>
   </template>
 

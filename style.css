@@ -275,6 +275,10 @@ html:has(.project-dialog[open]) { overflow: hidden; }
   .featured-scale p { font-size: .92rem; }
 }
 @page { size: A4; margin: 10mm 12mm; }
+ul.profile-text { padding-left: 1.2em; }
+ul.profile-text li + li { margin-top: 8px; }
+.timeline div ul { margin: 8px 0 0; padding-left: 1.2em; color: var(--muted); }
+.timeline div ul li, .timeline div ul li:not(:last-child) { display: list-item; padding: 0; border: 0; margin-top: 4px; }
 @media print {
   :root {
     color-scheme: light;
