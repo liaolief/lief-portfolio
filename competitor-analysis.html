@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://api.firecrawl.dev/v2/search; base-uri 'none'; form-action https://www.amazon.com">
+  <meta name="description" content="输入关键词，联网检索 Amazon 美国站的公开商品，查看过去一个月购买量线索和商品原页。">
+  <title>亚马逊竞品分析 · Lief</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/competitor-analysis.css">
+  <script type="module" src="assets/competitor-analysis.js"></script>
+</head>
+<body class="competitor-page">
+  <a class="skip" href="#competitor-main">跳至内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">Lief<span class="brand-period">.</span></a>
+      <a href="./#more">返回作品集 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="wrap competitor-main" id="competitor-main">
+    <section class="competitor-intro" aria-labelledby="competitor-title">
+      <h1 id="competitor-title">亚马逊竞品分析</h1>
+      <p>按关键词查找 Amazon 美国站商品。搜索摘要带有过去一个月的购买量时，按展示下限排序。</p>
+    </section>
+    <section class="competitor-panel" aria-label="商品搜索">
+      <form class="competitor-form" id="competitor-form" action="https://www.amazon.com/s" method="get">
+        <label class="competitor-keyword">
+          <span>商品关键词</span>
+          <input id="competitor-keyword" name="k" type="search" value="wireless earbuds" placeholder="例如 USB C charger" maxlength="80" autocomplete="off" required>
+        </label>
+        <label class="competitor-limit">
+          <span>显示条数</span>
+          <select id="competitor-limit">
+            <option value="5">Top 5</option>
+            <option value="10" selected>Top 10</option>
+            <option value="15">Top 15</option>
+          </select>
+        </label>
+        <button class="button primary" id="competitor-search" type="submit">联网搜索</button>
+        <button class="button secondary" id="competitor-sample" type="button">查看演示样本</button>
+      </form>
+      <div class="competitor-search-note">
+        <p>联网查询由 Firecrawl 提供。请只输入商品关键词。</p>
+        <a id="competitor-amazon" href="https://www.amazon.com/s?k=wireless+earbuds" target="_blank" rel="noopener noreferrer">到 Amazon 搜索 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <noscript><p class="competitor-warning">启用 JavaScript 可在本页查看结果。搜索表单也可直接打开 Amazon。</p></noscript>
+    <section class="competitor-panel competitor-results" aria-labelledby="competitor-results-title">
+      <div class="competitor-results-heading">
+        <h2 id="competitor-results-title">查询结果</h2>
+        <p id="competitor-result-source"></p>
+      </div>
+      <p class="competitor-status" id="competitor-status" role="status">输入关键词开始联网搜索。</p>
+      <div class="competitor-table-scroll" id="competitor-table" role="region" aria-label="竞品查询结果" tabindex="0" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">序号</th>
+              <th scope="col">商品</th>
+              <th scope="col">近月购买量下限</th>
+              <th scope="col" id="competitor-price-header">样本价格</th>
+            </tr>
+          </thead>
+          <tbody id="competitor-rows"></tbody>
+        </table>
+      </div>
+      <p class="competitor-data-note">搜索摘要可能滞后，也可能省略购买量。可点击商品名到 Amazon 原页核对。</p>
+    </section>
+  </main>
+</body>
+</html>
