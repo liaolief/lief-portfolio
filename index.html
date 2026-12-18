@@ -1,525 +1,1907 @@
-<!doctype html>
-<html lang="zh-CN">
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="obsidian">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="廖文东 Lief 的个人简历与作品集。AI Agent / 全栈工程师 · 2 年业务全栈开发、近 2 年 AI Agent 交付 · 深圳。涵盖 Lief.code、飞书多部门数字员工、智能问数与经营归因、AskBase 知识库、跨境运营与客服平台、多模态视觉平台。">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8f7f3">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17191f">
-  <title>廖文东 Lief｜AI Agent / 全栈工程师 · 深圳</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="廖文东 Lief — AI Agent / 全栈工程师 · 2 年业务全栈开发、近 2 年 AI Agent 业务交付 · 深圳。涵盖 Lief Studio 空间工作台、Lief.code、飞书数字员工、ChatBI 智能问数、AskBase、跨境运营平台与多模态视觉平台。" />
+  <title>廖文东 Lief · AI Agent / 全栈工程师 &amp; Lief Studio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body id="top">
-  <a class="skip" href="#main">跳到正文</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Lief，回到首页"><span class="mark" aria-hidden="true"></span>Lief<span class="brand-period">.</span></a>
-      <div class="header-actions"><a href="#section-nav">目录</a><button class="button print-button" type="button" id="print-resume">打印 / 导出 PDF</button></div>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>求职方向 · AI Agent / 全栈 / AI 产品 · 深圳</p>
-          <h1 id="hero-title">廖文东 <span>Lief</span></h1>
-          <p class="position">AI Agent / 全栈工程师 · 近 2 年 Agent 业务交付</p>
-          <p class="introduction">主导 Agent 系统板块从 0 到 1 落地交付，<br class="desktop-break">把业务场景拆成可落地、可复用的 AI 系统。</p>
-          <div class="actions">
-            <a class="button primary" href="#projects">看 6 大核心项目 <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="#contact">联系我 <span aria-hidden="true">↗</span></a>
-          </div>
+<body>
+  <!-- 0. Real-time WebGL Volumetric Caustics + 3D Monolith & Orbital Rings (with Canvas2D Fallback) -->
+  <div id="webgl-mount" class="webgl-mount" aria-hidden="true"></div>
+
+  <!-- Spatial 3D Stage -->
+  <main class="spatial-viewport">
+
+    <!-- Architectural Corner Telemetry HUD -->
+    <header class="hud-header">
+      <div class="hud-brand">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <div class="hud-brand-text">
+          <span class="font-display hud-brand-name">LIEF</span>
+          <span class="font-mono-tech hud-brand-sub">LIAO WENDONG // SHENZHEN</span>
         </div>
-        <aside class="hero-panel" aria-labelledby="featured-title">
-          <p class="panel-top"><span class="panel-dot" aria-hidden="true"></span>本页主推 · 开源作品</p>
-          <h2 id="featured-title"><a href="#lief-code">Lief.code</a></h2>
-          <p class="featured-summary">本地优先的多 Agent 研发管控台。统一接入多家编程 Agent，以独立 Git Worktree 隔离并行、权限门禁与 Git Diff 人工终审守住交付底线。</p>
-          <div class="featured-scale"><p><strong>10</strong> 家编程 Agent · <strong>1,496</strong> 次 npm 下载</p><small>已开源 · v0.1.11 + claude-familiar</small></div>
-          <div class="featured-actions">
-            <a class="featured-link button" href="https://github.com/liaolief/lief-code" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
-            <a class="featured-link button" href="https://github.com/liaolief/lief-code/releases/latest" target="_blank" rel="noopener">下载 Windows 版 <span aria-hidden="true">↗</span></a>
-            <a class="featured-link" href="#lief-code">产品详情 <span aria-hidden="true">↓</span></a>
-          </div>
-        </aside>
       </div>
-      <nav class="section-nav" id="section-nav" aria-label="简历章节">
-        <ol><li><a href="#profile"><span>01</span> 职业概述</a></li><li><a href="#mission"><span>✦</span> 我在做的事</a></li><li><a href="#capabilities"><span>02</span> 核心能力</a></li><li><a href="#experience"><span>03</span> 工作经历</a></li><li><a href="#projects"><span>04</span> 项目经历</a></li><li><a href="#method"><span>05</span> 我的方法论</a></li><li><a href="#more"><span>06</span> 开源与作品</a></li><li><a href="#skills"><span>07</span> 专业技能</a></li><li><a href="#education"><span>08</span> 教育背景</a></li><li><a href="#contact"><span>09</span> 联系方式</a></li></ol>
-      </nav>
-    </section>
-
-    <section id="profile" class="wrap section" aria-labelledby="profile-title">
-      <header class="section-head"><h2 id="profile-title"><span class="section-number" aria-hidden="true">01</span>职业概述</h2></header>
-      <ul class="profile-text">
-        <li>2 年业务全栈开发，近 2 年 <strong>AI Agent 业务交付经验</strong>，主导开发 Agent 系统板块从 0 到 1 落地交付。</li>
-        <li>擅长将业务场景拆解为可落地的技术方案，把复杂流程抽象为标准化 <strong>Skills / MCP 工具模块</strong>，让新场景重复利用。</li>
-        <li>独立开发并开源多 Agent 桌面工作台 <strong>Lief.code</strong> 与 CLI 插件，具备从需求拆解、架构设计到产品上线的完整工程化与产品闭环能力。</li>
-        <li>持续实践 <strong>AI Native 研发</strong>（Claude Code / Codex / 多 Agent 并行协作），在开发提效场景中提升交付效率，并通过本站与 <a href="https://github.com/liaolief" target="_blank" rel="noopener">GitHub</a> 沉淀项目经验和复用方法。</li>
-      </ul>
-    </section>
-
-    <section id="mission" class="wrap section" aria-labelledby="mission-title">
-      <header class="section-head"><h2 id="mission-title"><span class="section-number" aria-hidden="true">✦</span>我在做的事</h2></header>
-      <div class="capability-grid">
-        <article><h3>愿景 · 一人即团队</h3><p>让一个工程师能在多个仓库和分支上并行推进开发，同时看清每个 Agent 的上下文、权限与代码改动。</p><a href="#lief-code">产品 Lief.code <span aria-hidden="true">↗</span></a></article>
-        <article><h3>产品 · Lief.code</h3><p>在一套本地工作台中接入 Codex、Claude Code 等 10 家编程 Agent，用独立 Git 工作树隔离任务，在提交前检查差异，必要时回退。</p><a href="#lief-code">看产品与架构 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>方法 · 人握最终决定权</h3><p>先定规格、权限和验收标准，再让 Agent 在独立工作树并行开发。通过权限门禁、差异审阅、回归评测与真机验证把关。</p><a href="#method">我的方法论 <span aria-hidden="true">↗</span></a></article>
+      <div class="font-mono-tech hud-telemetry">
+        <div id="hud-clock">2036.12.18 // 00:00:00</div>
+        <div id="hud-coords" class="hud-coords">POS 0720·0450 // Z: +000.0mm // IOR 1.49</div>
       </div>
-    </section>
+    </header>
 
-    <section id="capabilities" class="wrap section" aria-labelledby="capabilities-title">
-      <header class="section-head"><h2 id="capabilities-title"><span class="section-number" aria-hidden="true">02</span>核心能力</h2></header>
-      <div class="capability-grid">
-        <article><h3>Multi-Agent 编排与工具底座</h3><p>多轮对话与状态机流转，按 MCP 协议与 SKILL.md 封装数据库、ERP、飞书等外部系统，让新场景直接复用。</p><a href="#lief-code">Lief.code <span aria-hidden="true">↗</span></a></article>
-        <article><h3>企业级数字员工</h3><p>以飞书为统一入口拆分通用、财务、业务、设计 Agent，做意图分发、双 Token 权限隔离与写操作卡片确认。</p><a href="#feishu-agent">飞书数字员工 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>智能问数与经营归因</h3><p>多源业务与财务数据落库，安全问数后端配合只读沙箱和行列权限，自动生成多维归因报告。</p><a href="#chatbi">智能问数 Agent <span aria-hidden="true">↗</span></a></article>
-        <article><h3>RAG 与记忆体系</h3><p>文档解析清洗、分块调优、混合检索与重排，配合用户级长短期记忆，控制大模型幻觉与跨轮遗忘。</p><a href="#askbase">AskBase 知识库 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>智能客服与成本控制</h3><p>规则前置 + 模型路由 + 人工接管，系统接口读写分离，解决纯大模型响应慢、Token 贵与越权风险。</p><a href="#crossborder">跨境运营与客服平台 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>多模态视觉生成</h3><p>自然语言素材检索，按场景动态调用生图模型与 ComfyUI 工作流，LoRA 微调保障风格与主体一致。</p><a href="#vision">多模态视觉平台 <span aria-hidden="true">↗</span></a></article>
+    <!-- Right-Edge Vertical Z-Depth Scale Indicator -->
+    <aside id="depth-rail" class="depth-rail" aria-label="Z 轴景深刻度"></aside>
+
+    <!-- =================================================================== -->
+    <!-- PLANE 01 — GENESIS (Spatial Singularity & Recruiting Overview)      -->
+    <!-- =================================================================== -->
+    <section data-plane="0" class="spatial-plane plane-genesis no-scrollbar" aria-label="01 奇点">
+      <div class="stage-wrap plane-top-meta">
+        <div class="font-mono-tech eyebrow-row">
+          <span>01 // AI AGENT · FULL-STACK · AI PRODUCT</span>
+          <span class="eyebrow-line spatial-hairline" aria-hidden="true"></span>
+          <span>SHENZHEN · 2036</span>
+        </div>
       </div>
-    </section>
 
-    <section id="experience" class="wrap section" aria-labelledby="experience-title">
-      <header class="section-head"><h2 id="experience-title"><span class="section-number" aria-hidden="true">03</span>工作经历</h2></header>
-      <ol class="milestones" aria-label="职业阶段时间轴">
-        <li><a href="#study-stage"><time datetime="2021">2021</time><span>大专</span></a></li>
-        <li><a href="#qingshang"><time datetime="2023-12">2023.12</time><span>轻上</span></a></li>
-        <li><a href="#pansheng"><time datetime="2024-10">2024.10</time><span>攀升</span></a></li>
-        <li><a href="#independent"><time datetime="2026-03">2026.03</time><span>开源产品</span></a></li>
-      </ol>
-      <ol class="timeline">
-        <li id="study-stage"><p class="date">2021.09 – 2024.06</p><div><h3>广东南华工商职业学院</h3><p>商务数据分析与应用 · 大专。担任班长并联合创办摄影社团。</p></div></li>
-        <li id="qingshang"><p class="date">2023.12 – 2024.09</p><div><h3>广州市轻上科技有限公司</h3><p class="role">AI 工程师</p><ul>
-          <li>负责服装、3C、化妆品等跨境电商业务线的企业内部知识库搭建与维护，清洗整理杂乱的业务文档并持续优化检索效果，解决员工查资料漏检、答非所问的问题。</li>
-          <li>面向三大品类的视觉生产需求，搭建商品换背景、模特换装、局部重绘等批量图片处理工作流，封装成标准化工具交付设计和业务团队日常调用。</li>
-          <li>负责电商视觉场景的 LoRA 风格微调与模型训练，跑通素材清洗、训练、效果对比评估到上线的全流程，保障批量出图的风格与主体一致性。</li>
-        </ul></div></li>
-        <li id="pansheng"><p class="date">2024.10 – 2026.10</p><div><h3>广州攀升协手科技有限公司</h3><p class="role">AI 工程师</p><ul>
-          <li>围绕公司亚马逊和 Shopify 独立站跨境业务，负责多 Agent 编排底座与工具标准化建设：搭建多轮对话与状态机流转，按 MCP 协议与 Skills 规范封装数据库、领星 ERP 和飞书等外部系统，实现多条跨境业务线快速复用上线。</li>
-          <li>主导跨境内部运营与全天候智能客服平台研发，覆盖选品、Listing 优化、商品出图与库存物流查询：设计规则前置 + 大模型兜底的混合路由架构，结合接口读写分离、跨会话记忆与高风险人工接管，显著提升 Listing 产出效率，减少大量人工查单与重复回复。</li>
-          <li>负责跨境业财对账、智能问数与经营归因 Agent 落地：打通亚马逊订单账、平台结算回款与领星 ERP 数据，沉淀财务分摊口径与 Skills，把依赖财务和研发手动导表的小时级查数压缩到自助秒级完成，并自动输出带同比趋势、竞品动态和活动复盘的经营归因报告。</li>
-          <li>主导公司飞书企业级多部门数字员工落地：以飞书为统一入口拆解通用、财务、业务和设计等子 Agent，实现意图分发、权限隔离与写操作交互卡片确认；搭建企业级 RAG 与用户级长短期记忆，把分散在各后台的跨境制度、财务表与业务查数统一收口到飞书。</li>
-          <li>负责设计部多模态视觉 Agent 平台建设：搭建自然语言参考图检索工具，通过多轮对话绑定参考图与原产品图，动态路由调用生图模型及 ComfyUI 工作流，美工重复改图返工减少约 60%。</li>
-        </ul></div></li>
-        <li id="independent"><p class="date">2026.03 至今</p><div><h3>Lief.code · 独立产品与开源生态</h3><p>开发并开源本地多 Agent 研发管控台 Lief.code v0.1.11（Windows 桌面端与本地 Web），聚焦并行工作树隔离、权限门禁与 Git Diff 人工验收。同期开源 Claude Code 插件 claude-familiar（npm 累计下载 1,496 次）与编码规范库 lief-ai-standards，持续维护 AI 成本账等线上工具。</p></div></li>
-      </ol>
-    </section>
-
-    <section id="projects" class="wrap section" aria-labelledby="projects-title">
-      <header class="section-head"><h2 id="projects-title"><span class="section-number" aria-hidden="true">04</span>项目经历</h2></header>
-      <div class="project-filters" role="group" aria-label="按类别筛选项目">
-        <button class="button" type="button" data-filter="all" aria-pressed="true" aria-controls="project-grid">全部</button>
-        <button class="button" type="button" data-filter="work" aria-pressed="false" aria-controls="project-grid">工作项目</button>
-        <button class="button" type="button" data-filter="personal" aria-pressed="false" aria-controls="project-grid">个人项目</button>
-      </div>
-      <p class="visually-hidden" id="project-status" role="status"></p>
-      <div class="project-grid" id="project-grid">
-        <article class="project" id="lief-code" data-category="personal">
-          <picture class="project-preview">
-            <source media="(prefers-color-scheme: dark)" srcset="assets/lief-code-night.png">
-            <img class="project-cover" src="assets/lief-code-day.png" alt="Lief.code 三栏工作台，左侧是任务列表，中间是会话，右侧是任务摘要" width="1440" height="896" loading="lazy">
-          </picture>
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">Lief.code · 多 Agent 研发管控台<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">Git Worktree 隔离并行、权限门禁与人工 Diff 验收闭环</p>
-            <p class="project-role">开源产品 · 2026.03 至今 · 开发者</p>
-            <dl class="project-stats">
-              <div><dt>家编程 Agent</dt><dd>10</dd></div>
-              <div><dt>真机全流程通过</dt><dd>21/22</dd></div>
-              <div><dt>npm 配套下载</dt><dd>1,496</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>Agent Harness</li><li>Electron</li><li>React</li><li>Git Worktree</li><li>MCP</li></ul>
-            <div class="project-actions">
-              <a class="button secondary" href="https://github.com/liaolief/lief-code" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
-              <a class="button secondary" href="https://github.com/liaolief/lief-code/releases/latest" target="_blank" rel="noopener">下载 Windows 版 <span aria-hidden="true">↗</span></a>
+      <div class="stage-wrap hero-body">
+        <div class="grid-12 grid-hero">
+          <div class="col-8">
+            <p class="hero-kicker">
+              <span class="hero-kicker-dot" aria-hidden="true"></span>
+              <span>求职方向 · AI Agent / 全栈 / AI 产品 · 深圳</span>
+            </p>
+            <h1 class="font-display hero-title">
+              <span>廖文东</span><span class="hero-title-sub">Lief.</span>
+            </h1>
+            <p class="hero-position">AI Agent / 全栈工程师 · 2 年业务全栈开发、近 2 年 AI Agent 业务交付</p>
+            <p class="hero-subtitle">主导 Agent 系统板块从 0 到 1 落地交付，把业务场景拆成可落地、可复用的 AI 系统。</p>
+            <div class="btn-row hero-actions">
+              <button id="btn-jump-projects" type="button" data-magnetic="true" class="btn-primary">
+                看核心项目 →
+              </button>
+              <button id="btn-jump-experience" type="button" data-magnetic="true" class="btn-glass liquid-glass font-mono-tech">
+                工作经历 →
+              </button>
             </div>
           </div>
-        </article>
 
-        <article class="project" id="feishu-agent" data-category="work">
-          <img class="project-cover" src="assets/arch-feishu-agent.svg" alt="飞书企业级数字员工智能体架构图" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">飞书企业级数字员工智能体<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">以飞书为统一入口的多部门数字员工：问答、核算、查数、出图，能答能查能办</p>
-            <p class="project-role">工作项目 · 2026.02 – 2026.10 · AI 工程师</p>
-            <dl class="project-stats">
-              <div><dt>长连接接入</dt><dd>WSS</dd></div>
-              <div><dt>事件幂等去重</dt><dd>ACK</dd></div>
-              <div><dt>写操作确认</dt><dd>卡片</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>lark-oapi</li><li>LangGraph</li><li>MCP</li><li>ERP 集成</li><li>Redis</li></ul>
+          <div class="col-4">
+            <div data-tilt="9" class="liquid-glass chromatic-rim card-pad">
+              <div class="font-mono-tech card-meta-row">
+                <span>FLAGSHIP // LIEF STUDIO</span>
+                <span>2036 MATRIX</span>
+              </div>
+              <p class="card-copy" style="margin-bottom: 1.15rem;">
+                2036 空间 AI 专业工具矩阵——独立插件引擎、专属 AI 副驾驶、账号隔离作品库，涵盖包装刀版 3D、参数化建模与标书风控。
+              </p>
+              <div class="btn-row">
+                <button type="button" data-studio-action data-magnetic="true" class="btn-primary">
+                  打开 Lief Studio ↗
+                </button>
+                <button id="btn-enter-studio" type="button" data-magnetic="true" class="btn-glass liquid-glass font-mono-tech">
+                  查看产品架构 →
+                </button>
+              </div>
+            </div>
           </div>
-        </article>
-
-        <article class="project" id="chatbi" data-category="work">
-          <img class="project-cover" src="assets/arch-chatbi.svg" alt="智能问数与经营归因 Data Agent 架构图" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">智能问数与经营归因 Agent（ChatBI）<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">财务对账分摊 + 安全问数后端 + 经营归因报告</p>
-            <p class="project-role">工作项目 · 2026.05 – 2026.09 · AI 工程师</p>
-            <dl class="project-stats">
-              <div><dt>常规查数耗时</dt><dd>秒级</dd></div>
-              <div><dt>权限防越权</dt><dd>行列级</dd></div>
-              <div><dt>结果可核验</dt><dd>SQL</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>NL2SQL</li><li>FastAPI</li><li>PostgreSQL/MySQL</li><li>RBAC</li><li>React</li></ul>
-          </div>
-        </article>
-
-        <article class="project" id="askbase" data-category="work">
-          <img class="project-cover" src="assets/cover-askbase.svg" alt="AskBase 企业知识库业务平台封面" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">AskBase · 企业知识库业务平台<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">规格先行独立交付的多账号知识库、流式问答、培训测验与支付 SaaS 闭环</p>
-            <p class="project-role">全栈交付 · 2026.06 – 2026.07 · AI 工程师</p>
-            <dl class="project-stats">
-              <div><dt>全栈页面</dt><dd>43</dd></div>
-              <div><dt>代码提交</dt><dd>272</dd></div>
-              <div><dt>Qdrant 隔离</dt><dd>独立库</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>FastAPI</li><li>PostgreSQL</li><li>Qdrant</li><li>Next.js</li><li>JWT / 支付</li></ul>
-          </div>
-        </article>
-
-        <article class="project" id="crossborder" data-category="work">
-          <img class="project-cover" src="assets/arch-retail.svg" alt="跨境电商 Multi-Agent 运营与多语言客服平台架构图" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">跨境电商内部 AI 运营与多语言客服平台<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">打通亚马逊 SP-API 与独立站，14 路混合路由 + Listing 合规前置校验</p>
-            <p class="project-role">工作项目 · 2026.03 – 2026.06 · AI 工程师</p>
-            <dl class="project-stats">
-              <div><dt>路混合路由</dt><dd>14</dd></div>
-              <div><dt>稳定运行</dt><dd>7×24</dd></div>
-              <div><dt>亚马逊+独立站</dt><dd>双平台</dd></div>
-            </dl>
-            <div class="project-actions" data-competitor-entry="project"><a class="button secondary" href="competitor-analysis.html">打开竞品分析演示 <span aria-hidden="true">↗</span></a></div>
-            <ul class="tags" aria-label="技术标签"><li>Amazon SP-API</li><li>Shopify</li><li>LangGraph</li><li>MCP</li><li>FastAPI SSE</li></ul>
-          </div>
-        </article>
-
-        <article class="project" id="vision" data-category="work">
-          <img class="project-cover" src="assets/arch-vision.svg" alt="AI 多模态视觉平台架构图" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">AI 多模态视觉平台<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">视觉向量图搜图 + Product DNA 一致性生图与 ComfyUI 批处理工作流</p>
-            <p class="project-role">工作项目 · 2025.04 – 2025.10 · AI 工程师</p>
-            <dl class="project-stats">
-              <div><dt>Zilliz/Qdrant 检索</dt><dd>图搜图</dd></div>
-              <div><dt>结构参数锁定</dt><dd>DNA</dd></div>
-              <div><dt>ComfyUI 工作流</dt><dd>批处理</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>Zilliz Cloud</li><li>Qdrant</li><li>LlamaIndex</li><li>ComfyUI</li><li>LoRA</li></ul>
-          </div>
-        </article>
-
-        <article class="project" id="jarvis" data-category="personal">
-          <img class="project-cover" src="assets/cover-jarvis.svg" alt="" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">JARVIS 多智能体编排与治理平台<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">跨会话记忆、任务编排、执行治理与多 CLI 协同环境</p>
-            <p class="project-role">个人项目 · 2026.01 至今</p>
-            <dl class="project-stats">
-              <div><dt>服务器版 Hook 文件</dt><dd>53</dd></div>
-              <div><dt>服务器版 Skill 目录</dt><dd>88</dd></div>
-              <div><dt>服务器版定时脚本</dt><dd>21</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>Hook</li><li>Skill</li><li>MCP</li><li>Qdrant</li></ul>
-          </div>
-        </article>
-
-        <article class="project" id="cost" data-category="personal">
-          <img class="project-cover" src="assets/arch-ai-cost.svg" alt="" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">AI 成本账<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">多来源模型定价聚合与口径核对，在线估算 AI 月成本</p>
-            <p class="project-role">个人项目 · 2026.10 至今 · 在线可用</p>
-            <ul class="tags" aria-label="技术标签"><li>LiteLLM</li><li>OpenRouter</li><li>GitHub Actions</li><li>Cloudflare Pages</li></ul>
-          </div>
-        </article>
-
-        <article class="project" id="market" data-category="personal">
-          <img class="project-cover" src="assets/market-workflow.png" alt="Market Intel 并行研究流程示意图" loading="lazy">
-          <div class="project-body">
-            <h3><button class="project-open" type="button" aria-haspopup="dialog" aria-controls="project-dialog">Market Intel 多 Agent 市场研究<span aria-hidden="true">↗</span></button></h3>
-            <p class="project-subtitle">多源竞品研究与实时进度反馈</p>
-            <p class="project-role">个人项目 · 2026.05</p>
-            <dl class="project-stats">
-              <div><dt>规划角色</dt><dd>1</dd></div>
-              <div><dt>并行研究角色</dt><dd>3</dd></div>
-              <div><dt>汇总角色</dt><dd>1</dd></div>
-            </dl>
-            <ul class="tags" aria-label="技术标签"><li>LangGraph</li><li>FastAPI</li><li>SSE</li><li>Tavily</li></ul>
-          </div>
-        </article>
-      </div>
-      <button class="button secondary project-more" id="project-more" type="button" aria-expanded="false" aria-controls="project-grid" hidden>展开更多</button>
-
-      <section class="resume-projects" aria-labelledby="resume-projects-title">
-        <h3 id="resume-projects-title">简历项目摘要</h3>
-        <div class="resume-project-grid">
-          <article>
-            <h4><a href="#lief-code">Lief.code · 多 Agent 研发管控台</a></h4>
-            <dl class="case-notes">
-              <div><dt>背景</dt><dd>多 Coding Agent 并行开发终端割裂、任务分散，存在改乱代码难验收与越权自动提交风险。</dd></div>
-              <div><dt>实现</dt><dd>接入 10 家 Agent CLI，结合 Git Worktree 隔离并行、默认关闭自动提交与 Git Diff 人工验收打回闭环。</dd></div>
-              <div><dt>成果</dt><dd>完成 Windows 桌面端（v0.1.11）真机验证（21/22 步通过）；配套开源插件 claude-familiar 累计 npm 下载 1,496 次。<a href="https://github.com/liaolief/lief-code" target="_blank" rel="noopener">GitHub 仓库</a></dd></div>
-            </dl>
-          </article>
-          <article>
-            <h4><a href="#feishu-agent">飞书企业级数字员工智能体</a></h4>
-            <dl class="case-notes">
-              <div><dt>背景</dt><dd>规章文档、ERP / 领星业务数据、财务结算表和生图工具分散在各个后台，员工查资料、财务对账、设计出图靠人工来回切换。</dd></div>
-              <div><dt>实现</dt><dd>以飞书为统一入口按部门拆出独立 Agent，统一网关、记忆与工具底座；长连接接入加事件去重，区分应用与用户凭证，写操作经卡片确认。</dd></div>
-              <div><dt>成果</dt><dd>办公问答、财务核算、业务查数和视觉生成收口到飞书，业务同事零学习成本使用；沉淀飞书网关、MCP 接入规范与部门 Skills 模板。</dd></div>
-            </dl>
-          </article>
-          <article>
-            <h4><a href="#chatbi">智能问数与经营归因 Agent</a></h4>
-            <dl class="case-notes">
-              <div><dt>背景</dt><dd>亚马逊订单账与实际回款经常对不上，折扣、退货、代扣税、仓储运费和佣金杂乱，财务手工核算每个店铺和 SKU 的毛利很耗时。</dd></div>
-              <div><dt>实现</dt><dd>搭建财务数据底座与安全问数后端：指标字典与样例召回、只读沙箱、行列权限过滤、图表与原始 SQL 溯源。</dd></div>
-              <div><dt>成果</dt><dd>小时级的手工导表对账变为秒级自助查数与自动归因报告（同比趋势、竞品动态、活动复盘），沉淀可复用的跨境对账分摊逻辑。</dd></div>
-            </dl>
-          </article>
-          <article>
-            <h4><a href="#askbase">AskBase · 企业知识库业务平台</a></h4>
-            <dl class="case-notes">
-              <div><dt>背景</dt><dd>中小企业与个人资料类型杂乱，想低门槛定制专属知识库，同时需要多账号数据隔离与付费闭环。</dd></div>
-              <div><dt>实现</dt><dd>AI 编程规格先行独立交付 FastAPI + PostgreSQL + Qdrant + Next.js（43 页），覆盖 JWT 隔离、多格式清洗分块、独立集合向量检索流式输出、培训测验与支付宝结算。</dd></div>
-              <div><dt>成果</dt><dd>独立完成前后端到上线，跑通资料上传解析、隔离问答到在线付费的 ToB / ToC SaaS 闭环。</dd></div>
-            </dl>
-          </article>
-          <article>
-            <h4><a href="#crossborder">跨境电商内部 AI 运营与多语言客服平台</a></h4>
-            <dl class="case-notes">
-              <div><dt>背景</dt><dd>跨境选品、Listing 撰写、商品出图、库存物流查询和多语种客服分散在不同后台，经验难沉淀，查单慢，客服无法全天在线。</dd></div>
-              <div><dt>实现</dt><dd>接入 Amazon SP-API 与 Shopify API/Webhook（读写分离）；客服 14 路混合路由（13 规则 + 1 LLM）与高风险人工接管；LangGraph + MCP 串联 Listing 合规前置核验。</dd></div>
-              <div><dt>成果</dt><dd>选品新品存活显著提升，Listing 优化后转化率提升 15%–25%，图片产出效率提高；亚马逊与独立站客服模块 7×24 运行，减少人工查单和重复回复。</dd></div>
-            </dl>
-          </article>
-          <article>
-            <h4><a href="#vision">AI 多模态视觉平台</a></h4>
-            <dl class="case-notes">
-              <div><dt>背景</dt><dd>参考图和商品素材庞杂，找图费时；直接用外部 AI 生图容易把商品结构和颜色画变形，批量返工率高。</dd></div>
-              <div><dt>实现</dt><dd>FastAPI + LangGraph + LlamaIndex + Zilliz/Qdrant 搭多模态图搜图 Agent；以 Product DNA 参数锁定串联 ComfyUI 批量工作流（换背景、换装、风格统一）。</dd></div>
-              <div><dt>成果</dt><dd>素材检索效率提升 93%，美工重复改图减少约 60%；沉淀可复用的商品图检索管线与图片工作流。</dd></div>
-            </dl>
-          </article>
-          <article>
-            <h4><a href="#cost">AI 成本账（在线作品）</a></h4>
-            <dl class="case-notes">
-              <div><dt>背景</dt><dd>不同平台的模型按量与订阅价格口径分散，难以横向对比。</dd></div>
-              <div><dt>实现</dt><dd>汇总 LiteLLM / OpenRouter 价格并人工核对订阅口径，GitHub Actions 每日刷新静态 JSON API。</dd></div>
-              <div><dt>成果</dt><dd><a href="https://cost.aicorecola.com" target="_blank" rel="noopener">打开在线工具</a>，支持月成本估算和 3D 城市视图。</dd></div>
-            </dl>
-          </article>
         </div>
-      </section>
-    </section>
+      </div>
 
-    <section id="method" class="wrap section" aria-labelledby="method-title">
-      <header class="section-head"><h2 id="method-title"><span class="section-number" aria-hidden="true">05</span>我的方法论</h2></header>
-      <ol class="flow" aria-label="AI Native 协作流程">
-        <li><strong>明确约束</strong><span>定数据权限与风险边界</span></li>
-        <li><strong>写规格</strong><span>列输入、输出和通过条件</span></li>
-        <li><strong>分阶段实现</strong><span>按模块拆任务并联调</span></li>
-        <li><strong>测试与评测</strong><span>跑回归测试，审关键 Diff</span></li>
-        <li><strong>回流失败案例</strong><span>更新规则和评测样例</span></li>
-      </ol>
-      <div class="method-notes">
-        <article><h3>先定接口、口径与验收</h3><p>用规格写明输入输出、权限边界和失败行为，拆阶段交给 Claude Code 与 Codex 并行实现，再逐项联调验收。</p><a href="https://github.com/liaolief/lief-ai-standards" target="_blank" rel="noopener">查看编码规范 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>按确定性分层路由</h3><p>高频确定性诉求规则直出，复杂多语种动态选模并查 RAG，跨系统任务由 LangGraph + MCP 管理状态、重试与降级。</p><a href="#crossborder">查看跨境平台架构 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>代码级安全与数据兜底</h3><p>不靠提示词赌安全——NL2SQL 用只读库 + 白名单 + 代码级行列过滤，飞书数字员工按用户凭证隔离权限，拒绝越权。</p><a href="#chatbi">查看问数沙箱设计 <span aria-hidden="true">↗</span></a></article>
-        <article><h3>高风险动作人工确认</h3><p>退款、回写 ERP、批量改表与 Git 提交默认不放手，由飞书交互卡片或 Lief.code Diff 门禁经人工确认后执行。</p><a href="#feishu-agent">查看飞书卡片门禁 <span aria-hidden="true">↗</span></a></article>
+      <div class="stage-wrap plane-footer-hint font-mono-tech">
+        <span>SCROLL / ↑↓ / 1–5 穿越 Z 轴景深</span>
+        <span class="island-hide-xs">LIEF STUDIO // SPATIAL WORKBENCH</span>
       </div>
     </section>
 
-    <section id="more" class="wrap section" aria-labelledby="more-title">
-      <header class="section-head"><h2 id="more-title"><span class="section-number" aria-hidden="true">06</span>开源与作品</h2></header>
-      <div class="demo-grid">
-        <a class="demo" id="competitor-analysis-demo" href="competitor-analysis.html"><div class="demo-body"><span class="demo-kind">在线演示</span><h3>亚马逊竞品分析</h3><p>输入关键词查找 Amazon 美国站商品，按公开近月购买量线索排序，并打开商品原页核对。</p><span class="demo-action">打开演示 <span aria-hidden="true">↗</span></span></div></a>
-        <a class="demo" id="familiar" href="https://github.com/liaolief/familiar" target="_blank" rel="noopener"><div class="demo-body"><span class="demo-kind">开源</span><h3>claude-familiar</h3><p>Claude Code 状态栏 AI 宠物：任何终端都能跑、复用已登录的 Claude Code 零额外 API 成本、会读 CLAUDE.md 认识你的项目。已发 7 个版本，npm 累计下载 1,496 次。</p><span class="demo-action">浏览 GitHub <span aria-hidden="true">↗</span></span></div></a>
-        <a class="demo" id="agent-flow-visualizer" href="https://github.com/liaolief/agent-flow-visualizer" target="_blank" rel="noopener"><div class="demo-body"><span class="demo-kind">开源</span><h3>agent-flow-visualizer</h3><p>用 SVG 和 Canvas 在浏览器里交互查看 Agent 工作流。</p><span class="demo-action">浏览 GitHub <span aria-hidden="true">↗</span></span></div></a>
-        <a class="demo" id="lief-ai-standards" href="https://github.com/liaolief/lief-ai-standards" target="_blank" rel="noopener"><div class="demo-body"><span class="demo-kind">开源</span><h3>lief-ai-standards</h3><p>AI 编码规范库，包含 AGENTS.md、CLAUDE.md 模板与 Spec 验收提示词。</p><span class="demo-action">浏览 GitHub <span aria-hidden="true">↗</span></span></div></a>
-        <a class="demo demo-image" id="video" href="assets/arch-video.svg"><div class="demo-thumb"><img src="assets/ai-video.jpg" loading="lazy" width="1280" height="720" alt="《子代理》成片静帧"></div><div class="demo-body"><span class="demo-kind">流程图</span><h3>AI 知识视频流水线</h3><p>从选题核查到文案、渲染、多维审片和双平台发布包，归档 54 期正式成片。</p><span class="demo-action">查看流水线 <span aria-hidden="true">↗</span></span></div></a>
-        <a class="demo" id="gallery" href="assets/arch-gallery.svg"><div class="demo-body"><span class="demo-kind">流程图</span><h3>飞书图库检索 Agent</h3><p>按风格与配色查图，多模态重排和去重后在飞书回图，Docker 化交付。</p><span class="demo-action">查看检索流程 <span aria-hidden="true">↗</span></span></div></a>
-        <a class="demo" id="bitcoin-war" href="https://war.aicorecola.com" target="_blank" rel="noopener"><div class="demo-body"><span class="demo-kind">在线</span><h3>比特币攻城战</h3><p>多交易所实时数据聚合与口径可视化网页（Cloudflare Pages + D1）。</p><span class="demo-action">打开作品 <span aria-hidden="true">↗</span></span></div></a>
+    <!-- =================================================================== -->
+    <!-- PLANE 02 — LIEF STUDIO (Asymmetric Spatial Constellation)           -->
+    <!-- =================================================================== -->
+    <section data-plane="1" class="spatial-plane plane-center no-scrollbar" aria-label="02 主推产品 Lief Studio">
+      <div class="stage-wrap">
+        <div class="studio-header">
+          <div>
+            <div class="font-mono-tech section-eyebrow">02 // FLAGSHIP PRODUCT · Z -160.0MM</div>
+            <h2 class="font-display section-title">Lief Studio · 空间工作台</h2>
+          </div>
+          <div id="studio-pills" class="studio-pills" role="tablist" aria-label="Lief Studio 功能模块"></div>
+        </div>
+
+        <div class="grid-12 grid-constellation">
+          <!-- Primary Optical Showcase Card -->
+          <div class="col-7">
+            <div data-tilt="7" class="liquid-glass chromatic-rim card-pad-lg">
+              <div class="font-mono-tech card-meta-row">
+                <span>MODULE A · WORKBENCH ENGINE</span>
+                <span id="module-code" style="color: var(--text-primary);">TOOL · 01</span>
+              </div>
+
+              <h3 id="module-title" class="font-display module-title">包装盒刀版与 3D 折叠</h3>
+              <p id="module-desc" class="card-copy"></p>
+
+              <div class="wave-box">
+                <canvas id="studio-wave-canvas" width="520" height="86" class="wave-canvas"></canvas>
+              </div>
+
+              <div id="module-highlights" class="highlights-grid"></div>
+
+              <div class="btn-row" style="justify-content: space-between;">
+                <div class="btn-row">
+                  <button type="button" data-studio-action data-magnetic="true" class="btn-primary">
+                    打开 Lief Studio ↗
+                  </button>
+                  <button id="btn-studio-demo-p2" type="button" data-magnetic="true" class="btn-glass liquid-glass font-mono-tech">
+                    看实机截图演示
+                  </button>
+                </div>
+                <span id="module-runtime" class="font-mono-tech" style="font-size: 10px; letter-spacing: 0.14em; color: var(--text-muted);">
+                  浏览器端实时引擎
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Staggered Offset Dual Cards -->
+          <div class="col-5 studio-side-col">
+            <div data-tilt="10" class="liquid-glass chromatic-rim card-pad">
+              <div class="font-mono-tech card-meta-row">
+                <span>ARCHITECTURE · 插件化全栈底座</span>
+                <span>ISOLATED</span>
+              </div>
+              <div class="font-display subcard-title">独立模块与 AI 副驾驶</div>
+              <p class="card-copy-sm">
+                统一母壳承载独立前后端工具模块，Lief AI 副驾驶实时读取画布与参数上下文辅助决策，个人作品与任务数据按账号严格隔离。
+              </p>
+            </div>
+
+            <div data-tilt="10" class="liquid-glass chromatic-rim card-pad card-offset-right">
+              <div class="font-mono-tech card-meta-row">
+                <span>MORE · Lief.code</span>
+                <span>OPEN SOURCE</span>
+              </div>
+              <div class="font-display subcard-title">Lief.code</div>
+              <p class="card-copy-sm">
+                开源多 Agent 本地研发管控台：独立 Git Worktree 并行隔离、权限门禁与人工 Diff 终审。
+              </p>
+              <a href="https://github.com/liaolief/lief-code" target="_blank" rel="noopener noreferrer" data-magnetic="true" class="font-mono-tech text-link-line">
+                查看 GitHub 仓库 ↗
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="skills" class="wrap section" aria-labelledby="skills-title">
-      <header class="section-head"><h2 id="skills-title"><span class="section-number" aria-hidden="true">07</span>专业技能</h2></header>
-      <div class="skills-grid">
-        <article><h3>Agent 架构</h3><ul><li>LangGraph / LangChain 搭建 Workflow 与 Multi-Agent 编排（ReAct、Plan-and-Execute、Supervisor）</li><li>结合业务场景设计任务分解、规划推理、执行与反馈闭环</li><li>Context Engineering、Tool Calling、MCP、SKILL.md 模块化封装与自动化开发 <a href="#feishu-agent">飞书数字员工</a></li></ul></article>
-        <article><h3>RAG 与记忆体系</h3><ul><li>企业级 RAG 与 Agentic RAG；多格式文档解析清洗、分块调优</li><li>Qdrant / Milvus + Elasticsearch 混合检索与 Rerank 重排</li><li>用户级长短期记忆设计（文件记忆、向量记忆、跨会话召回），了解 mem0 等方案 <a href="#askbase">AskBase</a></li></ul></article>
-        <article><h3>Agent 生产工程化</h3><ul><li>从业务需求到生产落地，模型选型与成本优化</li><li>Guardrails 安全防护与高风险人工熔断</li><li>Trace 可观测性追踪与 AI Evals 评测迭代 <a href="#crossborder">跨境客服平台</a></li></ul></article>
-        <article><h3>全栈开发与部署</h3><ul><li>Python（FastAPI）、Java；MySQL / PostgreSQL 与 Redis 缓存</li><li>前端设计与全栈交付：个人网站、微信小程序、App 从 0 到 1 开发上架</li><li>Linux、Docker、Nginx，阿里云与搬瓦工服务器部署运维 <a href="#experience">工作经历</a></li></ul></article>
-        <article><h3>业务集成、多模态与 AI 协作</h3><ul><li>熟悉业务沟通，具备飞书、ERP、亚马逊等系统集成经验</li><li>ComfyUI 工作流搭建与 LoRA 微调 <a href="#vision">多模态视觉</a></li><li>Claude Code / Codex / Cursor 多 Agent 并行协作与 Git Worktree 工程管理 <a href="#lief-code">Lief.code</a></li></ul></article>
+    <!-- =================================================================== -->
+    <!-- PLANE 03 — EXPERIENCE & CORE CAPABILITIES (Z -320.0MM)              -->
+    <!-- =================================================================== -->
+    <section data-plane="2" class="spatial-plane plane-center no-scrollbar" aria-label="03 工作经历与核心能力">
+      <div class="stage-wrap">
+        <div class="studio-header">
+          <div>
+            <div class="font-mono-tech section-eyebrow">03 // EXPERIENCE &amp; CAPABILITIES · Z -320.0MM</div>
+            <h2 class="font-display section-title">工作经历与核心能力</h2>
+          </div>
+          <p class="section-lead font-mono-tech">4 段真实履历 · 6 大工程能力模块</p>
+        </div>
+
+        <div class="grid-12 grid-experience">
+          <!-- Left: Scrollable Liquid-Glass Career Timeline -->
+          <div class="col-7">
+            <div class="liquid-glass chromatic-rim exp-scroll-card">
+              <div class="font-mono-tech card-meta-row" style="position: relative; z-index: 3;">
+                <span>CAREER TIMELINE · 2021 — PRESENT</span>
+                <span>CARD SCROLLABLE ↕</span>
+              </div>
+
+              <div class="exp-scroll-body glass-scrollbar" data-inner-scroll="true">
+                <ol class="timeline-list">
+                  <li class="timeline-item">
+                    <div class="timeline-head">
+                      <h3 class="timeline-org">广东南华工商职业学院</h3>
+                      <span class="font-mono-tech timeline-date">2021.09 – 2024.06</span>
+                    </div>
+                    <p class="timeline-summary">商务数据分析与应用 · 大专。担任班长并联合创办摄影社团。</p>
+                  </li>
+
+                  <li class="timeline-item">
+                    <div class="timeline-head">
+                      <h3 class="timeline-org">广州市轻上科技有限公司</h3>
+                      <span class="font-mono-tech timeline-date">2023.12 – 2024.09</span>
+                    </div>
+                    <span class="font-mono-tech timeline-role">AI 工程师</span>
+                    <ul class="timeline-bullets">
+                      <li>负责服装、3C、化妆品等跨境电商业务线的企业内部知识库搭建与维护，清洗整理杂乱的业务文档并持续优化检索效果，解决员工查资料漏检、答非所问的问题。</li>
+                      <li>面向三大品类的视觉生产需求，搭建商品换背景、模特换装、局部重绘等批量图片处理工作流，封装成标准化工具交付设计和业务团队日常调用。</li>
+                      <li>负责电商视觉场景的 LoRA 风格微调与模型训练，跑通素材清洗、训练、效果对比评估到上线的全流程，保障批量出图的风格与主体一致性。</li>
+                    </ul>
+                  </li>
+
+                  <li class="timeline-item">
+                    <div class="timeline-head">
+                      <h3 class="timeline-org">广州攀升协手科技有限公司</h3>
+                      <span class="font-mono-tech timeline-date">2024.10 – 2026.10</span>
+                    </div>
+                    <span class="font-mono-tech timeline-role">AI 工程师</span>
+                    <ul class="timeline-bullets">
+                      <li>围绕公司亚马逊和 Shopify 独立站跨境业务，负责多 Agent 编排底座与工具标准化建设：搭建多轮对话与状态机流转，按 MCP 协议与 Skills 规范封装数据库、领星 ERP 和飞书等外部系统，实现多条跨境业务线快速复用上线。</li>
+                      <li>主导跨境内部运营与全天候智能客服平台研发，覆盖选品、Listing 优化、商品出图与库存物流查询：设计规则前置 + 大模型兜底的混合路由架构，结合接口读写分离、跨会话记忆与高风险人工接管，显著提升 Listing 产出效率，减少大量人工查单与重复回复。</li>
+                      <li>负责跨境业财对账、智能问数与经营归因 Agent 落地：打通亚马逊订单账、平台结算回款与领星 ERP 数据，沉淀财务分摊口径与 Skills，把依赖财务和研发手动导表的小时级查数压缩到自助秒级完成，并自动输出带同比趋势、竞品动态和活动复盘的经营归因报告。</li>
+                      <li>主导公司飞书企业级多部门数字员工落地：以飞书为统一入口拆解通用、财务、业务和设计等子 Agent，实现意图分发、权限隔离与写操作交互卡片确认；搭建企业级 RAG 与用户级长短期记忆，把分散在各后台的跨境制度、财务表与业务查数统一收口到飞书。</li>
+                      <li>负责设计部多模态视觉 Agent 平台建设：搭建自然语言参考图检索工具，通过多轮对话绑定参考图与原产品图，动态路由调用生图模型及 ComfyUI 工作流，美工重复改图返工减少约 60%。</li>
+                    </ul>
+                  </li>
+
+                  <li class="timeline-item">
+                    <div class="timeline-head">
+                      <h3 class="timeline-org">Lief.code · 独立产品与开源生态</h3>
+                      <span class="font-mono-tech timeline-date">2026.03 至今</span>
+                    </div>
+                    <p class="timeline-summary">
+                      开发并开源本地多 Agent 研发管控台 Lief.code v0.1.11（Windows 桌面端与本地 Web），聚焦并行工作树隔离、权限门禁与 Git Diff 人工验收。同期开源 Claude Code 插件 claude-familiar（npm 累计下载 1,496 次）与编码规范库 lief-ai-standards，持续维护 AI 成本账等线上工具。
+                    </p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Profile Summary + 6 Core Capabilities -->
+          <div class="col-5 exp-right-col">
+            <div class="liquid-glass chromatic-rim profile-card">
+              <div class="font-mono-tech card-meta-row" style="margin-bottom: 0.5rem;">
+                <span>PROFILE // 职业概述</span>
+                <span>0 → 1 DELIVERY</span>
+              </div>
+              <ul class="profile-list">
+                <li>2 年业务全栈开发，近 2 年 <strong>AI Agent 业务交付经验</strong>，主导开发 Agent 系统板块从 0 到 1 落地交付。</li>
+                <li>擅长将业务场景拆解为可落地的技术方案，把复杂流程抽象为标准化 <strong>Skills / MCP 工具模块</strong>，让新场景重复利用。</li>
+                <li>独立开发并开源多 Agent 桌面工作台 <strong>Lief.code</strong> 与 CLI 插件，具备从需求拆解、架构设计到产品上线的完整工程化与产品闭环能力。</li>
+                <li>持续实践 <strong>AI Native 研发</strong>（Claude Code / Codex / 多 Agent 并行协作），提升交付效率并沉淀复用方法。</li>
+              </ul>
+            </div>
+
+            <div class="cap-grid">
+              <article class="liquid-glass chromatic-rim cap-card">
+                <h3 class="cap-title"><span>Multi-Agent 编排与工具底座</span><span class="font-mono-tech cap-num">01</span></h3>
+                <p class="cap-desc">多轮对话与状态机流转，按 MCP 协议与 SKILL.md 封装数据库、ERP、飞书等外部系统，让新场景直接复用。</p>
+              </article>
+              <article class="liquid-glass chromatic-rim cap-card">
+                <h3 class="cap-title"><span>企业级数字员工</span><span class="font-mono-tech cap-num">02</span></h3>
+                <p class="cap-desc">以飞书为统一入口拆分通用、财务、业务、设计 Agent，做意图分发、双 Token 权限隔离与写操作卡片确认。</p>
+              </article>
+              <article class="liquid-glass chromatic-rim cap-card">
+                <h3 class="cap-title"><span>智能问数与经营归因</span><span class="font-mono-tech cap-num">03</span></h3>
+                <p class="cap-desc">多源业务与财务数据落库，安全问数后端配合只读沙箱和行列权限，自动生成多维归因报告。</p>
+              </article>
+              <article class="liquid-glass chromatic-rim cap-card">
+                <h3 class="cap-title"><span>RAG 与记忆体系</span><span class="font-mono-tech cap-num">04</span></h3>
+                <p class="cap-desc">文档解析清洗、分块调优、混合检索与重排，配合用户级长短期记忆，控制大模型幻觉与跨轮遗忘。</p>
+              </article>
+              <article class="liquid-glass chromatic-rim cap-card">
+                <h3 class="cap-title"><span>智能客服与成本控制</span><span class="font-mono-tech cap-num">05</span></h3>
+                <p class="cap-desc">规则前置 + 模型路由 + 人工接管，系统接口读写分离，解决纯大模型响应慢、Token 贵与越权风险。</p>
+              </article>
+              <article class="liquid-glass chromatic-rim cap-card">
+                <h3 class="cap-title"><span>多模态视觉生成</span><span class="font-mono-tech cap-num">06</span></h3>
+                <p class="cap-desc">自然语言素材检索，按场景动态调用生图模型与 ComfyUI 工作流，LoRA 微调保障风格与主体一致。</p>
+              </article>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="education" class="wrap section" aria-labelledby="education-title">
-      <header class="section-head"><h2 id="education-title"><span class="section-number" aria-hidden="true">08</span>教育背景</h2></header>
-      <div class="education"><p class="date">2021.09 – 2024.06</p><div><h3>广东南华工商职业学院</h3><p>商务数据分析与应用 · 大专 · 班长、联合创办摄影社团</p></div></div>
+    <!-- =================================================================== -->
+    <!-- PLANE 04 — CORE PROJECTS 3x2 MATRIX (Z -480.0MM)                    -->
+    <!-- =================================================================== -->
+    <section data-plane="3" class="spatial-plane plane-center no-scrollbar" aria-label="04 核心项目经历">
+      <div class="stage-wrap">
+        <div class="studio-header">
+          <div>
+            <div class="font-mono-tech section-eyebrow">04 // CORE PROJECTS · Z -480.0MM</div>
+            <h2 class="font-display section-title">核心项目经历</h2>
+          </div>
+          <p class="section-lead font-mono-tech">点击任意项目 · 查看业务背景、实现与落地成果</p>
+        </div>
+
+        <div class="projects-scroll-wrap glass-scrollbar" data-inner-scroll="true">
+          <div id="projects-grid-matrix" class="projects-grid-3x2"></div>
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="wrap section contact" aria-labelledby="contact-title">
-      <header class="section-head"><h2 id="contact-title"><span class="section-number" aria-hidden="true">09</span>联系方式</h2></header>
-      <div class="contact-links"><a href="mailto:wendongliao76@gmail.com">wendongliao76@gmail.com <span aria-hidden="true">↗</span></a><a href="https://github.com/liaolief" target="_blank" rel="noopener">GitHub · liaolief <span aria-hidden="true">↗</span></a></div>
+    <!-- =================================================================== -->
+    <!-- PLANE 05 — CONTACT & PASS (Z -640.0MM)                              -->
+    <!-- =================================================================== -->
+    <section data-plane="4" class="spatial-plane plane-center no-scrollbar" aria-label="05 联系与通行证">
+      <div class="stage-wrap-compact">
+        <div class="grid-12 grid-contact">
+          <div class="col-6">
+            <div class="font-mono-tech section-eyebrow">05 // CONTACT · Z -640.0MM</div>
+            <h2 class="font-display section-title" style="margin-bottom: 0.9rem;">联系与通行证</h2>
+            <p class="card-copy" style="max-width: 30rem;">
+              专注于将复杂业务拆解为可靠可落地的 AI Agent 系统与空间工具。欢迎沟通 AI Agent / 全栈 / AI 产品岗位机会，或技术交流与产品共创：
+            </p>
+
+            <div class="collab-tags font-mono-tech">
+              <span class="collab-tag">AI Agent 工程落地</span>
+              <span class="collab-tag">全栈系统交付</span>
+              <span class="collab-tag">独立 AI 产品共创</span>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" data-studio-action data-magnetic="true" class="btn-primary">
+                打开 Lief Studio ↗
+              </button>
+              <button id="btn-copy-email" type="button" data-magnetic="true" class="btn-glass liquid-glass font-mono-tech">
+                复制邮箱
+              </button>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div data-tilt="11" class="liquid-glass chromatic-rim card-pad-lg pass-card">
+              <div class="pass-header">
+                <div>
+                  <div class="font-mono-tech" style="font-size: 9px; letter-spacing: 0.24em; color: var(--text-muted);">
+                    LIEF // CONTACT PASS
+                  </div>
+                  <div class="font-display pass-name">Lief · 廖文东</div>
+                  <div class="font-mono-tech pass-role">AI AGENT / FULL-STACK ENGINEER</div>
+                </div>
+                <span class="font-mono-tech pass-badge">SHENZHEN</span>
+              </div>
+
+              <div class="pass-rows font-mono-tech">
+                <div>
+                  <div class="pass-row-label">POSITION</div>
+                  <div class="pass-row-value">AI Agent / 全栈 / AI 产品 · 深圳</div>
+                </div>
+                <div>
+                  <div class="pass-row-label">EMAIL</div>
+                  <div class="pass-row-value">
+                    <a href="mailto:wendongliao76@gmail.com" class="pass-row-link">wendongliao76@gmail.com</a>
+                  </div>
+                </div>
+                <div>
+                  <div class="pass-row-label">GITHUB</div>
+                  <div class="pass-row-value">
+                    <a href="https://github.com/liaolief" target="_blank" rel="noopener noreferrer" class="pass-row-link">github.com/liaolief ↗</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pass-footer font-mono-tech">
+                <span>22.5431°N · 114.0579°E // Z -640.0MM</span>
+                <span>© 2036 LIEF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
+
+    <!-- =================================================================== -->
+    <!-- FLOATING DYNAMIC ISLAND (Bottom Navigation Capsule)                 -->
+    <!-- =================================================================== -->
+    <nav aria-label="空间导航胶囊" class="island-nav">
+      <div class="dynamic-island">
+        <div id="island-planes" class="island-planes"></div>
+        <span class="island-sep spatial-hairline" aria-hidden="true"></span>
+        <button id="btn-island-theme" type="button" data-magnetic="true" title="切换曜石黑 / 极简陶瓷白" class="island-theme-btn font-mono-tech">
+          <span id="theme-icon">◐</span>
+          <span class="island-hide-xs">曜石/陶瓷</span>
+        </button>
+        <button type="button" data-studio-action data-studio-cta="island" data-magnetic="true" class="island-cta-btn font-mono-tech">
+          <span class="island-hide-xs" data-cta-long>进入工作台 ↗</span>
+          <span class="island-show-xs" data-cta-short>工作台 ↗</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Subtle Spatial Toast -->
+    <div id="spatial-toast" class="spatial-toast dynamic-island font-mono-tech" role="status" aria-live="polite"></div>
   </main>
 
-  <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
-    <div class="project-dialog-header">
-      <h2 id="project-dialog-title"></h2>
-      <button class="button secondary" id="project-close" type="button" autofocus>关闭 <span aria-hidden="true">×</span></button>
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: LIEF STUDIO REAL-MACHINE DEMO / SMART LAUNCHER               -->
+  <!-- ===================================================================== -->
+  <dialog id="studio-demo-modal" class="spatial-dialog liquid-glass chromatic-rim" aria-labelledby="studio-modal-title">
+    <div class="dialog-header">
+      <div>
+        <div class="font-mono-tech section-eyebrow" style="margin-bottom: 0.2rem;">LIEF STUDIO // 2036 SPATIAL WORKBENCH</div>
+        <h2 id="studio-modal-title" class="font-display dialog-title">Lief Studio · 实机演示与产品概览</h2>
+      </div>
+      <button type="button" class="dialog-close" data-close-modal aria-label="关闭弹窗">×</button>
     </div>
-    <div class="project-dialog-body"></div>
+    <div id="studio-modal-body" class="dialog-scroll-body glass-scrollbar"></div>
   </dialog>
 
-  <template id="detail-lief-code">
-    <div class="project-actions">
-      <strong>已开源 · v0.1.11</strong>
-      <a class="button secondary" href="https://github.com/liaolief/lief-code" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
-      <a class="button primary" href="https://github.com/liaolief/lief-code/releases/latest" target="_blank" rel="noopener">下载 Windows 版 <span aria-hidden="true">↗</span></a>
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: CORE PROJECT DETAIL & ARCHITECTURE                           -->
+  <!-- ===================================================================== -->
+  <dialog id="project-modal" class="spatial-dialog liquid-glass chromatic-rim" aria-labelledby="project-modal-title">
+    <div class="dialog-header">
+      <div>
+        <div id="project-modal-role" class="font-mono-tech section-eyebrow" style="margin-bottom: 0.2rem;"></div>
+        <h2 id="project-modal-title" class="font-display dialog-title"></h2>
+      </div>
+      <button type="button" class="dialog-close" data-close-modal aria-label="关闭弹窗">×</button>
     </div>
-    <section><h3>为什么做这个产品</h3><p>多 Coding Agent（Claude Code、Codex、Grok 等）并行开发时，会话、权限与代码改动分散在各自终端里，极易出现改乱工作区、难以验收和越权自动提交。Lief.code 聚焦 Agent Harness 管控层，让工程师在一个工作台里管好一支 AI 开发小队。</p></section>
-    <section><h3>产品与架构</h3>
-      <p>提供 Windows 桌面端和本地 Web，统一封装 10 家编程 Agent 接入层与事件流，并复用已登录 CLI 账号。</p>
-      <picture class="product-screenshot">
-        <source media="(prefers-color-scheme: dark)" srcset="assets/lief-code-night.png">
-        <img src="assets/lief-code-day.png" alt="Lief.code 实际界面，左侧是任务列表，中间是会话，右侧是环境、上下文和改动摘要" width="1440" height="896" loading="lazy">
-      </picture>
-      <p><strong>核心安全闭环</strong> · 结合 Git Worktree 实现多任务分支目录隔离并行；默认关闭 AI 自动提交权限，落地「任务派发 → 状态机流转 → 自动呈现 Git Diff → 人工一键验收或带上下文打回返工」闭环。</p>
-      <p class="architecture-chain">Windows 桌面端 / 本地 Web <span class="flow-arrow">→</span> 本地 Node 服务 <span class="flow-arrow">→</span> 各家 Agent CLI <span class="flow-arrow">→</span> 差异审阅 / 权限审批 / Git 回退</p>
-      <a href="assets/arch-lief-code.svg" target="_blank" rel="noopener" aria-label="在新标签页打开 Lief.code 架构图">
-        <img class="architecture" src="assets/arch-lief-code.svg" alt="Lief.code 架构图" width="344" height="318">
-      </a>
-    </section>
-    <section><h3>已验证成果与开源生态</h3>
-      <p>完成 Lief.code Windows 桌面端打包与真机全流程验证（<strong>22 步通过 21 步</strong>，覆盖独立工作树、差异审阅、权限审批与回退）。</p>
-      <p>同期独立开源 Claude Code 插件 <a href="https://github.com/liaolief/familiar" target="_blank" rel="noopener">claude-familiar</a>（npm 累计下载 <strong>1,496 次</strong>）与工程规范库 <a href="https://github.com/liaolief/lief-ai-standards" target="_blank" rel="noopener">lief-ai-standards</a>，沉淀上下文按需加载与可复用 AI 研发范式。</p>
-    </section>
-    <section class="lief-faq"><h3>常见问题</h3>
-      <details><summary>下载后怎么开始？</summary><p>从 GitHub Releases 下载 Windows 安装包。首次启动后，在「设置 → 智能体提供方」启用本机已安装的 Agent CLI。</p></details>
-      <details><summary>与上游 T3 Code 的关系？</summary><p>底层部分代码源自开源 T3 Code（MIT）。我定义了本地优先的产品方向，移除云端中继与遥测，重做简体中文与 10 语种界面、多 Agent 适配、权限审批和 Windows 打包验证。</p></details>
-    </section>
-  </template>
+    <div id="project-modal-body" class="dialog-scroll-body glass-scrollbar"></div>
+  </dialog>
 
-  <template id="detail-chatbi">
-    <section><h3>业务痛点</h3><p>亚马逊订单账与平台实际回款经常对不上，折扣、退货、代扣税、仓储运费和佣金杂乱；运营、财务查数依赖手工导表，排期慢且各部门指标口径不统一；直接让大模型裸写 SQL 存在公式算错、查崩生产库与跨部门数据越权风险。</p></section>
-    <section>
-      <h3>核心架构与工程实现</h3>
-      <p class="architecture-chain"><span>自然语言问数</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>指标语义层 + Schema Linking</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>NL2SQL 生成</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>只读沙箱校验 + RBAC 行列过滤</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>图表 + 原始 SQL 溯源 + 异常归因</span></p>
-      <img class="architecture" src="assets/arch-chatbi.svg" alt="智能问数与经营归因 Data Agent 架构图" width="464" height="232">
-      <p><strong>1. 指标语义层与 Schema Linking</strong> · 联合运营/财务梳理核心经营指标字典（GMV、退货率、毛利率等公式与同义词）及 Few-shot SQL 样例，提问时动态召回最相关表结构与口径定义，解决模型算错公式和关联错表问题。</p>
-      <p><strong>2. 只读 SQL 沙箱校验</strong> · 基于 Python（FastAPI）+ PostgreSQL / MySQL + Function Calling 落地只读库执行，加 SQL 语法白名单校验（仅放行 <code>SELECT</code>，强补 <code>LIMIT</code> 与查询超时）。</p>
-      <p><strong>3. 行列权限隔离与异常归因</strong> · 在代码层按 RBAC 角色强行注入行级过滤并剔除敏感成本列；前端（React）按 JSON Schema 渲染表格、图表与可核对原始 SQL，支持按店铺 / SKU / 费用项自动下钻归因。</p>
-    </section>
-    <section><h3>落地成果</h3><p>沉淀可复用的跨境财务对账分摊逻辑，归因报告带同比趋势、竞品动态和活动复盘，运营能及时定位销量与利润下滑原因。整理高频真实查数题作为回归测试集持续调优，将常规经营查数与周报拉数从小时级压至秒级自助完成；沉淀配置化指标字典与 SQL 校验沙箱组件，新增业务表仅需补充配置即可扩展，上线后未发生越权查询与慢 SQL 拖库事故。</p></section>
-    <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-chatbi.svg" target="_blank" rel="noopener">查看完整架构图 <span aria-hidden="true">↗</span></a></p>
-  </template>
+  <!-- Global Animated Film Grain Overlay -->
+  <div id="film-grain" class="film-grain" aria-hidden="true"></div>
 
-  <template id="detail-feishu-agent">
-    <section><h3>业务痛点</h3><p>规章文档、飞书多维表格、ERP / 领星业务数据、财务结算表和生图工具分散在各个后台，员工查资料、财务对账算利润、设计出图靠人工来回切换，普通机器人还会刷屏和越权。</p></section>
-    <section>
-      <h3>核心架构与工程实现</h3>
-      <p class="architecture-chain"><span>飞书群聊 / 私聊</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>lark-oapi 长连接 + ACK 幂等队列</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>LangGraph + MCP 多工具路由</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Wiki / 多维表格 / 公司 ERP</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>权限隔离 + 卡片二次确认</span></p>
-      <img class="architecture" src="assets/arch-feishu-agent.svg" alt="飞书企业级数字员工智能体架构图" width="464" height="232">
-      <p><strong>1. 高可靠长连接接入</strong> · 采用飞书 <code>lark-oapi</code> 长连接（WSS）免公网部署，建立先快速 ACK + 基于 <code>event_id</code> 的幂等去重 + 异步队列消费机制，彻底解决模型长耗时触发飞书 3 秒重推导致的群聊重复刷屏。</p>
-      <p><strong>2. 飞书生态 + ERP / 多系统统一打通</strong> · 按通用、财务、业务、设计拆出独立 Agent 并做意图分发，统一网关、记忆与工具底座；基于 FastAPI + LangGraph + MCP 将飞书 Wiki 知识库、多维表格读写、公司 ERP（订单/库存/采购/审批单据查询与状态联动）及其他内部业务系统 API 抽象为标准化可配置工具集，支持员工群内直接跨系统一站式查数、查制度与协同办理。</p>
-      <p><strong>3. 权限隔离与卡片确认门禁</strong> · 严格区分 <code>tenant_access_token</code> 与 <code>user_access_token</code> 防越权；回复走流式卡片，涉及回写 ERP、修改多维表格或触发通知等写操作统一经飞书交互卡片二次人工确认后执行。</p>
-    </section>
-    <section><h3>落地成果</h3><p>将跨部门的办公问答、财务核算、业务查数和视觉生成统一收口到飞书群聊 / 私聊，实现“能答、能查、能办、不越权”；沉淀标准化飞书长连接网关、流式交互卡片组件与工具注册模板，支持新知识空间与业务台账按需快速挂载。</p></section>
-    <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-feishu-agent.svg" target="_blank" rel="noopener">查看完整架构图 <span aria-hidden="true">↗</span></a></p>
-  </template>
+  <script>
+    (function () {
+      'use strict';
 
-  <template id="detail-askbase">
-    <section><h3>业务痛点</h3><p>中小企业内部手册、制度与网页资料分散、检索不便，同时对多账号数据隔离与商业化闭环有刚性需求。</p></section>
-    <section><h3>核心实现</h3>
-      <p>采用 AI 编程规格先行模式独立完成 <strong>FastAPI + PostgreSQL + Qdrant + Next.js / React + TypeScript</strong> 前后端全栈研发与部署（43 个页面、272 次提交）：</p>
-      <p><strong>1. 完整业务闭环</strong> · 覆盖 JWT 认证与接口归属校验、知识库管理、文档解析、流式问答、培训课程/测验进度、限流及支付宝支付结算闭环。</p>
-      <p><strong>2. 文档解析与可控检索</strong> · 支持 PDF（<code>pdfplumber</code>）/ DOCX / TXT / 网页 URL 与 Sitemap 清洗分块入库（500 字符/重叠 50），按知识库建 Qdrant 独立集合向量检索与 LLM 流式输出，控制上下文与 Token 上限并通过提示词引导标注来源出处。</p>
-    </section>
-    <section>
-      <h3>总体架构</h3>
-      <p class="architecture-chain"><span>多格式文档 / URL 上传</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>清洗与分块</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Qdrant 独立集合向量化</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>JWT 隔离检索</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>SSE 流式问答与来源标注</span></p>
-      <img class="architecture" src="assets/arch-askbase.svg" alt="AskBase 架构示意图" width="344" height="234">
-    </section>
-    <section><h3>落地成果</h3><p>跑通从文档入库、多用户隔离问答到在线付费结算的完整 B 端 SaaS 闭环，沉淀出一套可复用的企业私有化知识库全栈脚手架与文档清洗入库规范。</p></section>
-    <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-askbase.svg" target="_blank" rel="noopener">架构示意图 <span aria-hidden="true">↗</span></a></p>
-  </template>
+      // =========================================================================
+      // CENTRAL CONFIGURATION
+      // =========================================================================
+      const STUDIO_PUBLIC_URL = ''; // 以后上线公网只需填 'https://studio.liaolief.com'
+      const STUDIO_LOCAL_URL = 'http://127.0.0.1:3000';
+      const PUBLIC_EMAIL = 'wendongliao76@gmail.com';
+      const isLocalPreview = ['localhost', '127.0.0.1', ''].includes(location.hostname);
 
-  <template id="detail-crossborder">
-    <section><h3>业务痛点</h3><p>亚马逊与独立站（Shopify 等）多平台运营中，选品、Listing 文案、合规校验及多语种客服分散在不同后台，跨平台订单查数慢，纯大模型客服响应慢且 Token 成本高。</p></section>
-    <section>
-      <h3>总体架构与核心实现</h3>
-      <p class="architecture-chain"><span>Amazon SP-API / Shopify</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>14 路混合意图路由</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>LangGraph + MCP 工具编排</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>RAG 话术与合规白名单</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>FastAPI SSE / 高风险人工接管</span></p>
-      <img class="architecture" src="assets/arch-retail.svg" alt="跨境电商内部 AI 运营与多语言客服平台架构图" width="464" height="232">
-      <p><strong>1. 双平台标准化接入</strong> · 通过 Amazon SP-API 与独立站（Shopify）API / Webhook 统一接入订单状态、物流追踪、商品信息、站内信与工单数据，按读写分离设计工具边界解决多后台切换痛点。</p>
-      <p><strong>2. 14 路混合意图路由</strong> · 客服侧落地 13 条确定性规则 + 1 路 LLM 兜底：物流查询、发货时效等高频明确诉求由规则直出，复杂与小语种诉求动态选模并检索 RAG 话术库，退款、差评与投诉等高风险意图强制转人工接管。</p>
-      <p><strong>3. 长链路运营与合规前置</strong> · 基于 LangGraph 与 MCP 将数据采集、词库检索、订单查询与合规白名单封装为标准工具模块，配合 FastAPI 异步 SSE、Redis 会话记忆，将违禁词与卖点核验前置到 Listing 生成流程中。</p>
-    </section>
-    <section><h3>落地成果</h3><p>跨境选品新品存活显著提升，Listing 优化后转化率提升 15%–25%；图片产出效率提高，减少人工逐条核对与改图返工。亚马逊与独立站客服模块稳定支撑 7×24 运行，减少人工查单与重复答复工作量；打通双平台选品资料整理、Listing 文案生成到合规校验自动化流水线，沉淀出“平台接口封装 + 规则前置 + 模型兜底 + 人工熔断”的可复用跨境 Agent 工程模板。</p></section>
-    <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-retail.svg" target="_blank" rel="noopener">中台架构 <span aria-hidden="true">↗</span></a><a href="assets/arch-hybrid-rag.svg" target="_blank" rel="noopener">Hybrid RAG <span aria-hidden="true">↗</span></a></p>
-    <p class="project-evidence" data-competitor-entry="detail"><strong>在线演示</strong><a href="competitor-analysis.html">打开亚马逊竞品分析 <span aria-hidden="true">↗</span></a></p>
-  </template>
+      const PLANES = [
+        { id: 'genesis', index: '01', code: 'GENESIS', islandLabel: '奇点', railLabel: '01 奇点', zLabel: 'Z: +000.0mm' },
+        { id: 'studio', index: '02', code: 'LIEF STUDIO', islandLabel: '产品', railLabel: '02 产品', zLabel: 'Z: -160.0mm' },
+        { id: 'experience', index: '03', code: 'EXPERIENCE', islandLabel: '经历', railLabel: '03 经历', zLabel: 'Z: -320.0mm' },
+        { id: 'projects', index: '04', code: 'PROJECTS', islandLabel: '项目', railLabel: '04 项目', zLabel: 'Z: -480.0mm' },
+        { id: 'contact', index: '05', code: 'CONTACT', islandLabel: '联系', railLabel: '05 联系', zLabel: 'Z: -640.0mm' }
+      ];
 
-  <template id="detail-vision">
-    <section><h3>业务痛点</h3><p>业务部门视觉生产中，商品图查找难、AI 生图容易改变商品原有结构与色彩、批量出图返工率高。</p></section>
-    <section>
-      <h3>核心架构与实现</h3>
-      <p class="architecture-chain"><span>设计 / 运营需求</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Zilliz / Qdrant 视觉向量检索</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Product DNA 参数约束</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>ComfyUI 批处理工作流</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>视觉一致性检验与交付</span></p>
-      <img class="architecture" src="assets/arch-vision.svg" alt="AI 多模态视觉平台架构图" width="464" height="232">
-      <p><strong>1. 多模态图库检索 Agent</strong> · 基于 FastAPI + LangGraph + LlamaIndex + 视觉向量库（Zilliz Cloud / Qdrant）搭建商品图库检索 Agent，支撑业务与设计快速找同风格、同配色素材。</p>
-      <p><strong>2. 参数化一致性生图工作流</strong> · 搭建面向主图、场景图与细节图的多节点生图与 ComfyUI 批处理工作流（换背景、换装、品牌风格统一），通过产品结构特征约束（Product DNA / 参考图参数锁定）防止商品主体变形与色调漂移。</p>
-    </section>
-    <section><h3>落地成果</h3><p>素材检索效率提升 93%，美工重复改图减少约 60%。跑通图库多模态检索与参数化一致性出图，大幅降低非技术美工的 AI 工具使用门槛与常规改图返工工作量；沉淀可复用的多模态检索管线、参考图一致性约束模板与视觉质检验收 SOP，可直接迁移至多品类电商视觉生产场景。</p></section>
-    <p class="project-evidence"><strong>架构图</strong><a href="assets/arch-vision.svg" target="_blank" rel="noopener">视觉平台架构 <span aria-hidden="true">↗</span></a><a href="assets/arch-gallery.svg" target="_blank" rel="noopener">飞书图库检索流程 <span aria-hidden="true">↗</span></a></p>
-  </template>
+      const STUDIO_MODULES = [
+        {
+          id: 'TOOL',
+          pill: '01 包装刀版 3D',
+          code: 'TOOL · 01',
+          title: '包装盒刀版与 3D 折叠',
+          runtime: '浏览器端实时引擎',
+          coherence: 98.8,
+          desc: '输入长宽高与纸张厚度，秒级生成工厂 1:1 精密刀版图、实时 3D 折叠预览与 AI 包装视觉打样。',
+          highlights: [
+            { label: 'RUNTIME', value: '纯端侧秒开' },
+            { label: 'OUTPUT', value: '1:1 工业刀版' },
+            { label: 'PREVIEW', value: '3D 实时折叠' }
+          ]
+        },
+        {
+          id: 'cad-3d',
+          pill: '02 AI 3D 零件',
+          code: 'CAD-3D · 02',
+          title: 'AI 3D 零件建模',
+          runtime: '参数化沙箱引擎',
+          coherence: 97.4,
+          desc: '用自然语言描述尺寸、孔位与结构约束，直接生成可用于 3D 打印与 CNC 加工的参数化实体模型。',
+          highlights: [
+            { label: 'MODELING', value: '语义转参数化' },
+            { label: 'EXPORT', value: 'STEP / STL' },
+            { label: 'SANDBOX', value: '隔离异步渲染' }
+          ]
+        },
+        {
+          id: 'bid-guard',
+          pill: '03 标书体检',
+          code: 'BID-GUARD · 03',
+          title: '标书防废标体检',
+          runtime: '文档交叉核验引擎',
+          coherence: 99.1,
+          desc: '上传招标文件与投标文件，3 分钟交叉核验资质门槛与废标红线，风险项精准溯源至原件页码。',
+          highlights: [
+            { label: 'CHECKLIST', value: '废标红线核验' },
+            { label: 'TRACE', value: '原件页码溯源' },
+            { label: 'SPEED', value: '3 分钟全检' }
+          ]
+        },
+        {
+          id: 'ecom-visual',
+          pill: '04 电商套图',
+          code: 'ECOM-VIS · 04',
+          title: '跨境电商套图工坊',
+          runtime: '多模态视觉引擎',
+          coherence: 96.9,
+          desc: '锁定商品主体几何与材质细节一键换场景，自动输出符合各平台合规尺寸的多语言详情页套图。',
+          highlights: [
+            { label: 'FIDELITY', value: '主体结构保真' },
+            { label: 'COMPLIANCE', value: '平台尺寸适配' },
+            { label: 'BATCH', value: '多语详情翻新' }
+          ]
+        },
+        {
+          id: 'invoice-excel',
+          pill: '05 单据转表',
+          code: 'INVOICE · 05',
+          title: '发票单据核验转 Excel',
+          runtime: '结构化财税引擎',
+          coherence: 99.4,
+          desc: '杂乱发票、装箱单与送货单自动识别明细，内置金额与税率逻辑硬校验并一键导出标准 Excel。',
+          highlights: [
+            { label: 'PARSE', value: '多票据混排识别' },
+            { label: 'VERIFY', value: '金额税率硬校验' },
+            { label: 'EXPORT', value: '标准 Excel 账表' }
+          ]
+        },
+        {
+          id: 'bom-quote',
+          pill: '06 报价排雷',
+          code: 'BOM-QUOTE · 06',
+          title: 'BOM 询价报价 & 合同排雷',
+          runtime: '智能核价风控引擎',
+          coherence: 98.2,
+          desc: '客户询价单自动匹配底价库生成中英文报价单，同步扫描交付、违约与付款等高风险合同条款。',
+          highlights: [
+            { label: 'MATCH', value: '底价库自动核价' },
+            { label: 'QUOTE', value: '中英文报价单' },
+            { label: 'RISK', value: '合同条款排雷' }
+          ]
+        }
+      ];
 
-  <template id="detail-jarvis">
-    <section><h3>项目背景</h3><p>多步骤任务调度分散，跨会话信息容易丢失，危险操作和定时作业需要统一管控。</p></section>
-    <section>
-      <h3>总体架构</h3>
-      <p class="architecture-chain"><span>协作入口（Claude Code / Codex / Grok）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Hook（提交前召回 · 危险操作确认）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>任务执行（Skill / MCP / 子代理）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>记忆（Qdrant 混合检索 · 时序知识图谱 · 本地文件）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>定时任务（服务器版 cron）</span></p>
-      <img class="architecture" src="assets/arch-jarvis.svg" alt="JARVIS架构图，节点顺序见上方流程" width="344" height="234">
-    </section>
-    <section><h3>关键模块</h3><p>Hook 在提示词提交时召回相关背景，在高危操作执行前要求确认。Skill 复用操作流程，MCP 接入工具，子代理分工处理任务。服务器版（现已停用）用 Qdrant 混合检索和时序知识图谱，现在迁回本地用文件记忆。Claude 定规格与验收，Codex 批量执行。</p></section>
-    <section><h3>质量与测试</h3><p>执行后触发 LLM-as-Judge 评估，失败案例经根因分析写成防御规则。卡片的 Hook、Skill 和定时脚本数来自历史服务器备份的顶层统计。</p></section>
-    <section><h3>项目价值</h3><p>支撑 AI 知识视频的批量交付（归档 54 期正式成片）及前沿论文知识库自动化管线。</p></section>
-    <p class="project-evidence"><strong>证据</strong><a href="assets/jarvis-evidence.txt" target="_blank" rel="noopener">架构与交接摘录 <span aria-hidden="true">↗</span></a><a href="assets/arch-jarvis.svg" target="_blank" rel="noopener">架构示意图 <span aria-hidden="true">↗</span></a></p>
-  </template>
+      // 6 Core Projects (Strictly sourced from _backup_before_2036/index.html)
+      const PROJECTS = [
+        {
+          id: 'lief-code',
+          code: '01 // OPEN SOURCE',
+          title: 'Lief.code · 多 Agent 研发管控台',
+          subtitle: 'Git Worktree 隔离并行、权限门禁与人工 Diff 验收闭环',
+          role: '开源产品 · 2026.03 至今 · 开发者',
+          stats: [
+            { key: '家编程 Agent', val: '10' },
+            { key: '真机全流程通过', val: '21/22' },
+            { key: 'npm 配套下载', val: '1,496' }
+          ],
+          tags: ['Agent Harness', 'Electron', 'React', 'Git Worktree', 'MCP'],
+          links: [
+            { label: 'GitHub 仓库 ↗', url: 'https://github.com/liaolief/lief-code', primary: false },
+            { label: '下载 Windows 版 ↗', url: 'https://github.com/liaolief/lief-code/releases/latest', primary: true }
+          ],
+          painTitle: '为什么做这个产品',
+          pain: '多 Coding Agent（Claude Code、Codex、Grok 等）并行开发时，会话、权限与代码改动分散在各自终端里，极易出现改乱工作区、难以验收和越权自动提交。Lief.code 聚焦 Agent Harness 管控层，让工程师在一个工作台里管好一支 AI 开发小队。',
+          chain: ['Windows 桌面端 / 本地 Web', '本地 Node 服务', '各家 Agent CLI', '差异审阅 / 权限审批 / Git 回退'],
+          archImg: 'assets/arch-lief-code.svg',
+          archAlt: 'Lief.code 架构图',
+          useThemeScreenshot: true,
+          implTitle: '产品与架构',
+          impls: [
+            '提供 Windows 桌面端和本地 Web，统一封装 10 家编程 Agent 接入层与事件流，并复用已登录 CLI 账号。',
+            '<strong>核心安全闭环</strong> · 结合 Git Worktree 实现多任务分支目录隔离并行；默认关闭 AI 自动提交权限，落地「任务派发 → 状态机流转 → 自动呈现 Git Diff → 人工一键验收或带上下文打回返工」闭环。'
+          ],
+          outcomeTitle: '已验证成果与开源生态',
+          outcomes: [
+            '完成 Lief.code Windows 桌面端打包与真机全流程验证（<strong>22 步通过 21 步</strong>，覆盖独立工作树、差异审阅、权限审批与回退）。',
+            '同期独立开源 Claude Code 插件 <a href="https://github.com/liaolief/familiar" target="_blank" rel="noopener noreferrer" class="pass-row-link">claude-familiar</a>（npm 累计下载 <strong>1,496 次</strong>）与工程规范库 <a href="https://github.com/liaolief/lief-ai-standards" target="_blank" rel="noopener noreferrer" class="pass-row-link">lief-ai-standards</a>，沉淀上下文按需加载与可复用 AI 研发范式。'
+          ],
+          faqs: [
+            { q: '下载后怎么开始？', a: '从 GitHub Releases 下载 Windows 安装包。首次启动后，在「设置 → 智能体提供方」启用本机已安装的 Agent CLI。' },
+            { q: '与上游 T3 Code 的关系？', a: '底层部分代码源自开源 T3 Code（MIT）。我定义了本地优先的产品方向，移除云端中继与遥测，重做简体中文与 10 语种界面、多 Agent 适配、权限审批和 Windows 打包验证。' }
+          ]
+        },
+        {
+          id: 'feishu-agent',
+          code: '02 // WORK PROJECT',
+          title: '飞书企业级数字员工智能体',
+          subtitle: '以飞书为统一入口的多部门数字员工：问答、核算、查数、出图，能答能查能办',
+          role: '工作项目 · 2026.02 – 2026.10 · AI 工程师',
+          stats: [
+            { key: '长连接接入', val: 'WSS' },
+            { key: '事件幂等去重', val: 'ACK' },
+            { key: '写操作确认', val: '卡片' }
+          ],
+          tags: ['lark-oapi', 'LangGraph', 'MCP', 'ERP 集成', 'Redis'],
+          links: [],
+          painTitle: '业务痛点',
+          pain: '规章文档、飞书多维表格、ERP / 领星业务数据、财务结算表和生图工具分散在各个后台，员工查资料、财务对账算利润、设计出图靠人工来回切换，普通机器人还会刷屏和越权。',
+          chain: ['飞书群聊 / 私聊', 'lark-oapi 长连接 + ACK 幂等队列', 'LangGraph + MCP 多工具路由', 'Wiki / 多维表格 / 公司 ERP', '权限隔离 + 卡片二次确认'],
+          archImg: 'assets/arch-feishu-agent.svg',
+          archAlt: '飞书企业级数字员工智能体架构图',
+          implTitle: '核心架构与工程实现',
+          impls: [
+            '<strong>1. 高可靠长连接接入</strong> · 采用飞书 <code>lark-oapi</code> 长连接（WSS）免公网部署，建立先快速 ACK + 基于 <code>event_id</code> 的幂等去重 + 异步队列消费机制，彻底解决模型长耗时触发飞书 3 秒重推导致的群聊重复刷屏。',
+            '<strong>2. 飞书生态 + ERP / 多系统统一打通</strong> · 按通用、财务、业务、设计拆出独立 Agent 并做意图分发，统一网关、记忆与工具底座；基于 FastAPI + LangGraph + MCP 将飞书 Wiki 知识库、多维表格读写、公司 ERP（订单/库存/采购/审批单据查询与状态联动）及其他内部业务系统 API 抽象为标准化可配置工具集，支持员工群内直接跨系统一站式查数、查制度与协同办理。',
+            '<strong>3. 权限隔离与卡片确认门禁</strong> · 严格区分 <code>tenant_access_token</code> 与 <code>user_access_token</code> 防越权；回复走流式卡片，涉及回写 ERP、修改多维表格或触发通知等写操作统一经飞书交互卡片二次人工确认后执行。'
+          ],
+          outcomeTitle: '落地成果',
+          outcomes: [
+            '将跨部门的办公问答、财务核算、业务查数和视觉生成统一收口到飞书群聊 / 私聊，实现“能答、能查、能办、不越权”；沉淀标准化飞书长连接网关、流式交互卡片组件与工具注册模板，支持新知识空间与业务台账按需快速挂载。'
+          ]
+        },
+        {
+          id: 'chatbi',
+          code: '03 // WORK PROJECT',
+          title: '智能问数与经营归因 Agent（ChatBI）',
+          subtitle: '财务对账分摊 + 安全问数后端 + 经营归因报告',
+          role: '工作项目 · 2026.05 – 2026.09 · AI 工程师',
+          stats: [
+            { key: '常规查数耗时', val: '秒级' },
+            { key: '权限防越权', val: '行列级' },
+            { key: '结果可核验', val: 'SQL' }
+          ],
+          tags: ['NL2SQL', 'FastAPI', 'PostgreSQL/MySQL', 'RBAC', 'React'],
+          links: [],
+          painTitle: '业务痛点',
+          pain: '亚马逊订单账与平台实际回款经常对不上，折扣、退货、代扣税、仓储运费和佣金杂乱；运营、财务查数依赖手工导表，排期慢且各部门指标口径不统一；直接让大模型裸写 SQL 存在公式算错、查崩生产库与跨部门数据越权风险。',
+          chain: ['自然语言问数', '指标语义层 + Schema Linking', 'NL2SQL 生成', '只读沙箱校验 + RBAC 行列过滤', '图表 + 原始 SQL 溯源 + 异常归因'],
+          archImg: 'assets/arch-chatbi.svg',
+          archAlt: '智能问数与经营归因 Data Agent 架构图',
+          implTitle: '核心架构与工程实现',
+          impls: [
+            '<strong>1. 指标语义层与 Schema Linking</strong> · 联合运营/财务梳理核心经营指标字典（GMV、退货率、毛利率等公式与同义词）及 Few-shot SQL 样例，提问时动态召回最相关表结构与口径定义，解决模型算错公式和关联错表问题。',
+            '<strong>2. 只读 SQL 沙箱校验</strong> · 基于 Python（FastAPI）+ PostgreSQL / MySQL + Function Calling 落地只读库执行，加 SQL 语法白名单校验（仅放行 <code>SELECT</code>，强补 <code>LIMIT</code> 与查询超时）。',
+            '<strong>3. 行列权限隔离与异常归因</strong> · 在代码层按 RBAC 角色强行注入行级过滤并剔除敏感成本列；前端（React）按 JSON Schema 渲染表格、图表与可核对原始 SQL，支持按店铺 / SKU / 费用项自动下钻归因。'
+          ],
+          outcomeTitle: '落地成果',
+          outcomes: [
+            '沉淀可复用的跨境财务对账分摊逻辑，归因报告带同比趋势、竞品动态和活动复盘，运营能及时定位销量与利润下滑原因。整理高频真实查数题作为回归测试集持续调优，将常规经营查数与周报拉数从小时级压至秒级自助完成；沉淀配置化指标字典与 SQL 校验沙箱组件，新增业务表仅需补充配置即可扩展，上线后未发生越权查询与慢 SQL 拖库事故。'
+          ]
+        },
+        {
+          id: 'askbase',
+          code: '04 // FULL-STACK',
+          title: 'AskBase · 企业知识库业务平台',
+          subtitle: '规格先行独立交付的多账号知识库、流式问答、培训测验与支付 SaaS 闭环',
+          role: '全栈交付 · 2026.06 – 2026.07 · AI 工程师',
+          stats: [
+            { key: '全栈页面', val: '43' },
+            { key: '代码提交', val: '272' },
+            { key: 'Qdrant 隔离', val: '独立库' }
+          ],
+          tags: ['FastAPI', 'PostgreSQL', 'Qdrant', 'Next.js', 'JWT / 支付'],
+          links: [],
+          painTitle: '业务痛点',
+          pain: '中小企业内部手册、制度与网页资料分散、检索不便，同时对多账号数据隔离与商业化闭环有刚性需求。',
+          chain: ['多格式文档 / URL 上传', '清洗与分块', 'Qdrant 独立集合向量化', 'JWT 隔离检索', 'SSE 流式问答与来源标注'],
+          archImg: 'assets/arch-askbase.svg',
+          archAlt: 'AskBase 架构示意图',
+          implTitle: '核心实现',
+          impls: [
+            '采用 AI 编程规格先行模式独立完成 <strong>FastAPI + PostgreSQL + Qdrant + Next.js / React + TypeScript</strong> 前后端全栈研发与部署（43 个页面、272 次提交）：',
+            '<strong>1. 完整业务闭环</strong> · 覆盖 JWT 认证与接口归属校验、知识库管理、文档解析、流式问答、培训课程/测验进度、限流及支付宝支付结算闭环。',
+            '<strong>2. 文档解析与可控检索</strong> · 支持 PDF（<code>pdfplumber</code>）/ DOCX / TXT / 网页 URL 与 Sitemap 清洗分块入库（500 字符/重叠 50），按知识库建 Qdrant 独立集合向量检索与 LLM 流式输出，控制上下文与 Token 上限并通过提示词引导标注来源出处。'
+          ],
+          outcomeTitle: '落地成果',
+          outcomes: [
+            '跑通从文档入库、多用户隔离问答到在线付费结算的完整 B 端 SaaS 闭环，沉淀出一套可复用的企业私有化知识库全栈脚手架与文档清洗入库规范。'
+          ]
+        },
+        {
+          id: 'crossborder',
+          code: '05 // WORK PROJECT',
+          title: '跨境电商内部 AI 运营与多语言客服平台',
+          subtitle: '打通亚马逊 SP-API 与独立站，14 路混合路由 + Listing 合规前置校验',
+          role: '工作项目 · 2026.03 – 2026.06 · AI 工程师',
+          stats: [
+            { key: '路混合路由', val: '14' },
+            { key: '稳定运行', val: '7×24' },
+            { key: '亚马逊+独立站', val: '双平台' }
+          ],
+          tags: ['Amazon SP-API', 'Shopify', 'LangGraph', 'MCP', 'FastAPI SSE'],
+          links: [
+            { label: '打开亚马逊竞品分析演示 ↗', url: 'competitor-analysis.html', primary: true },
+            { label: '查看 Hybrid RAG 架构图 ↗', url: 'assets/arch-hybrid-rag.svg', primary: false }
+          ],
+          painTitle: '业务痛点',
+          pain: '亚马逊与独立站（Shopify 等）多平台运营中，选品、Listing 文案、合规校验及多语种客服分散在不同后台，跨平台订单查数慢，纯大模型客服响应慢且 Token 成本高。',
+          chain: ['Amazon SP-API / Shopify', '14 路混合意图路由', 'LangGraph + MCP 工具编排', 'RAG 话术与合规白名单', 'FastAPI SSE / 高风险人工接管'],
+          archImg: 'assets/arch-retail.svg',
+          archAlt: '跨境电商内部 AI 运营与多语言客服平台架构图',
+          implTitle: '总体架构与核心实现',
+          impls: [
+            '<strong>1. 双平台标准化接入</strong> · 通过 Amazon SP-API 与独立站（Shopify）API / Webhook 统一接入订单状态、物流追踪、商品信息、站内信与工单数据，按读写分离设计工具边界解决多后台切换痛点。',
+            '<strong>2. 14 路混合意图路由</strong> · 客服侧落地 13 条确定性规则 + 1 路 LLM 兜底：物流查询、发货时效等高频明确诉求由规则直出，复杂与小语种诉求动态选模并检索 RAG 话术库，退款、差评与投诉等高风险意图强制转人工接管。',
+            '<strong>3. 长链路运营与合规前置</strong> · 基于 LangGraph 与 MCP 将数据采集、词库检索、订单查询与合规白名单封装为标准工具模块，配合 FastAPI 异步 SSE、Redis 会话记忆，将违禁词与卖点核验前置到 Listing 生成流程中。'
+          ],
+          outcomeTitle: '落地成果',
+          outcomes: [
+            '跨境选品新品存活显著提升，Listing 优化后转化率提升 15%–25%；图片产出效率提高，减少人工逐条核对与改图返工。亚马逊与独立站客服模块稳定支撑 7×24 运行，减少人工查单与重复答复工作量；打通双平台选品资料整理、Listing 文案生成到合规校验自动化流水线，沉淀出“平台接口封装 + 规则前置 + 模型兜底 + 人工熔断”的可复用跨境 Agent 工程模板。'
+          ]
+        },
+        {
+          id: 'vision',
+          code: '06 // WORK PROJECT',
+          title: 'AI 多模态视觉平台',
+          subtitle: '视觉向量图搜图 + Product DNA 一致性生图与 ComfyUI 批处理工作流',
+          role: '工作项目 · 2025.04 – 2025.10 · AI 工程师',
+          stats: [
+            { key: 'Zilliz/Qdrant 检索', val: '图搜图' },
+            { key: '结构参数锁定', val: 'DNA' },
+            { key: 'ComfyUI 工作流', val: '批处理' }
+          ],
+          tags: ['Zilliz Cloud', 'Qdrant', 'LlamaIndex', 'ComfyUI', 'LoRA'],
+          links: [
+            { label: '查看飞书图库检索流程 ↗', url: 'assets/arch-gallery.svg', primary: false }
+          ],
+          painTitle: '业务痛点',
+          pain: '业务部门视觉生产中，商品图查找难、AI 生图容易改变商品原有结构与色彩、批量出图返工率高。',
+          chain: ['设计 / 运营需求', 'Zilliz / Qdrant 视觉向量检索', 'Product DNA 参数约束', 'ComfyUI 批处理工作流', '视觉一致性检验与交付'],
+          archImg: 'assets/arch-vision.svg',
+          archAlt: 'AI 多模态视觉平台架构图',
+          implTitle: '核心架构与实现',
+          impls: [
+            '<strong>1. 多模态图库检索 Agent</strong> · 基于 FastAPI + LangGraph + LlamaIndex + 视觉向量库（Zilliz Cloud / Qdrant）搭建商品图库检索 Agent，支撑业务与设计快速找同风格、同配色素材。',
+            '<strong>2. 参数化一致性生图工作流</strong> · 搭建面向主图、场景图与细节图的多节点生图与 ComfyUI 批处理工作流（换背景、换装、品牌风格统一），通过产品结构特征约束（Product DNA / 参考图参数锁定）防止商品主体变形与色调漂移。'
+          ],
+          outcomeTitle: '落地成果',
+          outcomes: [
+            '素材检索效率提升 93%，美工重复改图减少约 60%。跑通图库多模态检索与参数化一致性出图，大幅降低非技术美工的 AI 工具使用门槛与常规改图返工工作量；沉淀可复用的多模态检索管线、参考图一致性约束模板与视觉质检验收 SOP，可直接迁移至多品类电商视觉生产场景。'
+          ]
+        }
+      ];
 
-  <template id="detail-cost">
-    <section><h3>项目背景</h3><p>各家 AI 模型的定价口径分散，订阅价与按量价难以直接比较。</p></section>
-    <section>
-      <h3>总体架构</h3>
-      <p class="architecture-chain"><span>LiteLLM / OpenRouter + 人工核对订阅价</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>GitHub Actions 每日刷新</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>静态 JSON 价格 API</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>Cloudflare Pages 前端</span></p>
-      <img class="architecture" src="assets/arch-ai-cost.svg" alt="AI 成本账的价格来源、刷新、发布和月成本估算流程" width="464" height="232">
-    </section>
-    <section><h3>关键模块</h3><p>汇总模型调用与订阅价格，按使用量估算月成本，提供横向对比与 3D 城市视图。</p></section>
-    <section><h3>数据更新</h3><p>模型价格由 GitHub Actions 定时同步，订阅价格人工核对。更新结果以静态 JSON 提供给站点。</p></section>
-    <section><h3>项目价值</h3><p>在浏览器直接比较模型价格、订阅和预估月成本。</p></section>
-    <p class="project-evidence"><strong>在线演示</strong><a href="https://cost.aicorecola.com" target="_blank" rel="noopener">打开 AI 成本账 <span aria-hidden="true">↗</span></a><a href="assets/arch-ai-cost.svg" target="_blank" rel="noopener">查看数据流程图 <span aria-hidden="true">↗</span></a></p>
-  </template>
+      const state = {
+        activePlane: 0,
+        theme: 'obsidian',
+        selectedModuleId: 'TOOL',
+        mouseNorm: { x: 0.5, y: 0.5 },
+        mousePx: { x: 720, y: 450 },
+        optical: { ior: 1.49, dispersion: 0.44, density: 0.68, freq: 0.72 }
+      };
 
-  <template id="detail-market">
-    <section><h3>项目背景</h3><p>多源市场研究需要拆任务、并行检索和综合发现，等待时还要知道任务进行到哪一步。</p></section>
-    <section>
-      <h3>总体架构</h3>
-      <p class="architecture-chain"><span>市场 / 竞品问题</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>规划角色（拆分研究任务）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>并行研究（LangGraph · Tavily）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>汇总角色（合并研究发现）</span> <span class="flow-arrow" aria-hidden="true">→</span> <span>前端展示（FastAPI SSE 回传进度）</span></p>
-      <img class="architecture" src="assets/arch-market.svg" alt="Market Intel Agent架构图，节点顺序见上方流程" width="344" height="234">
-    </section>
-    <section><h3>关键模块</h3><p>LangGraph 调度规划、并行研究与汇总，Tavily 检索资料。FastAPI SSE 回传进度事件，支持自带模型密钥（BYOK）切换模型。</p></section>
-    <section><h3>质量与测试</h3><p>历史档案记下演示与部署，流程图可回查计划、并发研究、汇总与进度回传。</p></section>
-    <section><h3>项目价值</h3><p>曾作为 JARVIS 的公开演示场景上线，保留历史流程图和工作流摘录。</p></section>
-    <p class="project-evidence"><strong>证据</strong><a href="assets/market-workflow.png" target="_blank" rel="noopener">历史演示流程图 <span aria-hidden="true">↗</span></a><a href="assets/market-evidence.txt" target="_blank" rel="noopener">工作流摘录 <span aria-hidden="true">↗</span></a></p>
-  </template>
+      // =========================================================================
+      // TOAST HELPER
+      // =========================================================================
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('spatial-toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.style.opacity = '1';
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.style.opacity = '0';
+        }, 2600);
+      }
 
-  <script src="projects.js"></script>
+      // =========================================================================
+      // PURE WEBGL VOLUMETRIC CAUSTICS + 3D MONOLITH & RINGS (WITH CANVAS 2D FALLBACK)
+      // =========================================================================
+      function mat4Perspective(fovDeg, aspect, near, far) {
+        const f = 1.0 / Math.tan((fovDeg * Math.PI) / 360);
+        const nf = 1 / (near - far);
+        return new Float32Array([
+          f / aspect, 0, 0, 0,
+          0, f, 0, 0,
+          0, 0, (far + near) * nf, -1,
+          0, 0, 2 * far * near * nf, 0
+        ]);
+      }
+
+      function mat4LookAt(eye, target, up) {
+        let zx = eye[0] - target[0], zy = eye[1] - target[1], zz = eye[2] - target[2];
+        let len = Math.hypot(zx, zy, zz) || 1;
+        zx /= len; zy /= len; zz /= len;
+        let xx = up[1] * zz - up[2] * zy;
+        let xy = up[2] * zx - up[0] * zz;
+        let xz = up[0] * zy - up[1] * zx;
+        len = Math.hypot(xx, xy, xz) || 1;
+        xx /= len; xy /= len; xz /= len;
+        const yx = zy * xz - zz * xy;
+        const yy = zz * xx - zx * xz;
+        const yz = zx * xy - zy * xx;
+        return new Float32Array([
+          xx, yx, zx, 0,
+          xy, yy, zy, 0,
+          xz, yz, zz, 0,
+          -(xx * eye[0] + xy * eye[1] + xz * eye[2]),
+          -(yx * eye[0] + yy * eye[1] + yz * eye[2]),
+          -(zx * eye[0] + zy * eye[1] + zz * eye[2]),
+          1
+        ]);
+      }
+
+      function mat4Mul(a, b) {
+        const out = new Float32Array(16);
+        for (let c = 0; c < 4; c++) {
+          for (let r = 0; r < 4; r++) {
+            out[c * 4 + r] =
+              a[0 * 4 + r] * b[c * 4 + 0] +
+              a[1 * 4 + r] * b[c * 4 + 1] +
+              a[2 * 4 + r] * b[c * 4 + 2] +
+              a[3 * 4 + r] * b[c * 4 + 3];
+          }
+        }
+        return out;
+      }
+
+      function mat4RotX(a) {
+        const c = Math.cos(a), s = Math.sin(a);
+        return new Float32Array([1,0,0,0, 0,c,s,0, 0,-s,c,0, 0,0,0,1]);
+      }
+
+      function mat4RotY(a) {
+        const c = Math.cos(a), s = Math.sin(a);
+        return new Float32Array([c,0,-s,0, 0,1,0,0, s,0,c,0, 0,0,0,1]);
+      }
+
+      function mat4RotZ(a) {
+        const c = Math.cos(a), s = Math.sin(a);
+        return new Float32Array([c,s,0,0, -s,c,0,0, 0,0,1,0, 0,0,0,1]);
+      }
+
+      function mat4Scale(s) {
+        return new Float32Array([s,0,0,0, 0,s,0,0, 0,0,s,0, 0,0,0,1]);
+      }
+
+      function buildIcosahedronWireframe(radius, detail) {
+        const t = (1 + Math.sqrt(5)) / 2;
+        const baseVerts = [
+          [-1, t, 0], [1, t, 0], [-1, -t, 0], [1, -t, 0],
+          [0, -1, t], [0, 1, t], [0, -1, -t], [0, 1, -t],
+          [t, 0, -1], [t, 0, 1], [-t, 0, -1], [-t, 0, 1]
+        ];
+        const faces = [
+          [0,11,5],[0,5,1],[0,1,7],[0,7,10],[0,10,11],
+          [1,5,9],[5,11,4],[11,10,2],[10,7,6],[7,1,8],
+          [3,9,4],[3,4,2],[3,2,6],[3,6,8],[3,8,9],
+          [4,9,5],[2,4,11],[6,2,10],[8,6,7],[9,8,1]
+        ];
+
+        const cols = detail + 1;
+        const edgeMap = new Set();
+        const lines = [];
+
+        function normScale(v) {
+          const l = Math.hypot(v[0], v[1], v[2]) || 1;
+          return [(v[0] / l) * radius, (v[1] / l) * radius, (v[2] / l) * radius];
+        }
+
+        function addEdge(a, b) {
+          const ka = a.map(function (n) { return n.toFixed(4); }).join(',');
+          const kb = b.map(function (n) { return n.toFixed(4); }).join(',');
+          const key = ka < kb ? ka + '|' + kb : kb + '|' + ka;
+          if (edgeMap.has(key)) return;
+          edgeMap.add(key);
+          lines.push(a[0], a[1], a[2], b[0], b[1], b[2]);
+        }
+
+        faces.forEach(function (f) {
+          const a = baseVerts[f[0]], b = baseVerts[f[1]], c = baseVerts[f[2]];
+          const grid = [];
+          for (let i = 0; i <= cols; i++) {
+            grid[i] = [];
+            for (let j = 0; j <= cols - i; j++) {
+              const u = i / cols, v = j / cols, w = 1 - u - v;
+              grid[i][j] = normScale([
+                w * a[0] + u * b[0] + v * c[0],
+                w * a[1] + u * b[1] + v * c[1],
+                w * a[2] + u * b[2] + v * c[2]
+              ]);
+            }
+          }
+          for (let i = 0; i < cols; i++) {
+            for (let j = 0; j < cols - i; j++) {
+              const p0 = grid[i][j];
+              const p1 = grid[i + 1][j];
+              const p2 = grid[i][j + 1];
+              addEdge(p0, p1);
+              addEdge(p1, p2);
+              addEdge(p2, p0);
+              if (i + j + 1 < cols) {
+                const p3 = grid[i + 1][j + 1];
+                addEdge(p1, p3);
+                addEdge(p3, p2);
+              }
+            }
+          }
+        });
+
+        return new Float32Array(lines);
+      }
+
+      function buildTorusTriangles(R, rTube, radialSegs, tubularSegs) {
+        const verts = [];
+        function pt(u, v) {
+          const cu = Math.cos(u), su = Math.sin(u);
+          const cv = Math.cos(v), sv = Math.sin(v);
+          return [
+            (R + rTube * cv) * cu,
+            (R + rTube * cv) * su,
+            rTube * sv
+          ];
+        }
+        for (let i = 0; i < radialSegs; i++) {
+          const u0 = (i / radialSegs) * Math.PI * 2;
+          const u1 = ((i + 1) / radialSegs) * Math.PI * 2;
+          for (let j = 0; j < tubularSegs; j++) {
+            const v0 = (j / tubularSegs) * Math.PI * 2;
+            const v1 = ((j + 1) / tubularSegs) * Math.PI * 2;
+            const p00 = pt(u0, v0), p10 = pt(u1, v0), p11 = pt(u1, v1), p01 = pt(u0, v1);
+            verts.push(
+              p00[0], p00[1], p00[2], p10[0], p10[1], p10[2], p11[0], p11[1], p11[2],
+              p00[0], p00[1], p00[2], p11[0], p11[1], p11[2], p01[0], p01[1], p01[2]
+            );
+          }
+        }
+        return new Float32Array(verts);
+      }
+
+      function compileShader(gl, type, src) {
+        const s = gl.createShader(type);
+        gl.shaderSource(s, src);
+        gl.compileShader(s);
+        if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+          gl.deleteShader(s);
+          return null;
+        }
+        return s;
+      }
+
+      function createProgram(gl, vsSrc, fsSrc) {
+        const vs = compileShader(gl, gl.VERTEX_SHADER, vsSrc);
+        const fs = compileShader(gl, gl.FRAGMENT_SHADER, fsSrc);
+        if (!vs || !fs) return null;
+        const p = gl.createProgram();
+        gl.attachShader(p, vs);
+        gl.attachShader(p, fs);
+        gl.linkProgram(p);
+        if (!gl.getProgramParameter(p, gl.LINK_STATUS)) {
+          gl.deleteProgram(p);
+          return null;
+        }
+        return p;
+      }
+
+      function initVolumetricField() {
+        const container = document.getElementById('webgl-mount');
+        if (!container) return;
+
+        const canvas = document.createElement('canvas');
+        canvas.style.width = '100%';
+        canvas.style.height = '100%';
+        canvas.style.display = 'block';
+        container.appendChild(canvas);
+
+        let gl = null;
+        try {
+          gl = canvas.getContext('webgl', { antialias: true, alpha: false, powerPreference: 'high-performance' }) ||
+               canvas.getContext('experimental-webgl', { antialias: true, alpha: false });
+        } catch (err) {
+          gl = null;
+        }
+
+        const bgVs = 'attribute vec2 aPos; varying vec2 vUv; void main(){ vUv = aPos * 0.5 + 0.5; gl_Position = vec4(aPos, 0.0, 1.0); }';
+        const bgFs = [
+          'precision highp float;',
+          'varying vec2 vUv;',
+          'uniform float uTime, uPlane, uTheme, uIor, uDispersion, uDensity, uPulse;',
+          'uniform vec2 uMouse, uResolution;',
+          'float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123); }',
+          'float noise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f); return mix(mix(hash(i),hash(i+vec2(1.0,0.0)),f.x), mix(hash(i+vec2(0.0,1.0)),hash(i+vec2(1.0,1.0)),f.x), f.y); }',
+          'float fbm(vec2 p){ float v=0.0, a=0.5; mat2 rot=mat2(0.80,0.60,-0.60,0.80); for(int i=0;i<4;i++){ v+=a*noise(p); p=rot*p*2.04; a*=0.5; } return v; }',
+          'float caustic(vec2 p, float t, float ior){ vec2 q=vec2(fbm(p+vec2(t*0.14,-t*0.09)), fbm(p+vec2(-t*0.11,t*0.13)+4.2)); float r=fbm(p+ior*1.4*q+vec2(t*0.07,-t*0.05)); return pow(clamp(1.0-abs(r*2.0-1.0),0.0,1.0), 3.4); }',
+          'void main(){',
+          '  vec2 aspect = vec2(uResolution.x / max(uResolution.y, 1.0), 1.0);',
+          '  vec2 uv = (vUv - 0.5) * aspect;',
+          '  vec2 m = (uMouse - 0.5) * aspect;',
+          '  float distM = length(uv - m);',
+          '  float planeShift = uPlane * 0.28;',
+          '  float ripple = sin(distM * 18.0 - (1.0 - uPulse) * 14.0) * exp(-distM * 3.5) * uPulse;',
+          '  vec2 warped = uv * (1.85 + planeShift * 0.35) + normalize(uv - m + 0.0001) * ripple * 0.12 - m * 0.28;',
+          '  float disp = uDispersion * 0.055;',
+          '  float cR = caustic(warped + vec2(disp, 0.0), uTime, uIor);',
+          '  float cG = caustic(warped, uTime + 0.03, uIor);',
+          '  float cB = caustic(warped - vec2(disp, disp * 0.5), uTime + 0.06, uIor);',
+          '  float beam = exp(-pow((uv.x - m.x * 0.45 + uv.y * 0.38 - planeShift * 0.18) * 2.4, 2.0));',
+          '  float halo = exp(-distM * (2.5 - uDensity * 0.7));',
+          '  vec3 cCol = vec3(cR * 1.06, cG * 1.02, cB * 1.16) * (0.30 + uDensity * 0.56);',
+          '  vec3 warm = vec3(0.95, 0.87, 0.78) * (beam * 0.14 + halo * 0.17);',
+          '  vec3 cool = vec3(0.76, 0.86, 0.96) * (beam * 0.12 + cB * 0.20);',
+          '  vec3 darkFinal = vec3(0.019, 0.020, 0.028) + cCol * 0.48 + warm + cool;',
+          '  vec3 lightFinal = vec3(0.953, 0.949, 0.933) - vec3(0.78, 0.83, 0.88) * cCol * 0.20 + vec3(0.99,0.97,0.94) * (beam * 0.14 + halo * 0.10);',
+          '  vec3 col = mix(darkFinal, lightFinal, uTheme);',
+          '  float vig = 1.0 - smoothstep(0.45, 1.38, length(uv));',
+          '  col *= mix(0.78 + 0.22 * vig, 0.94 + 0.06 * vig, uTheme);',
+          '  gl_FragColor = vec4(col, 1.0);',
+          '}'
+        ].join('\n');
+
+        const meshVs = [
+          'attribute vec3 aPosition;',
+          'uniform mat4 uMvp;',
+          'uniform float uPointSize;',
+          'void main(){',
+          '  vec4 pos = uMvp * vec4(aPosition, 1.0);',
+          '  gl_Position = pos;',
+          '  gl_PointSize = clamp(uPointSize / max(pos.w, 0.5), 1.5, 4.8);',
+          '}'
+        ].join('\n');
+
+        const meshFs = [
+          'precision mediump float;',
+          'uniform vec4 uColor;',
+          'uniform float uIsPoint;',
+          'void main(){',
+          '  if (uIsPoint > 0.5) {',
+          '    float d = length(gl_PointCoord - 0.5);',
+          '    if (d > 0.5) discard;',
+          '    gl_FragColor = vec4(uColor.rgb, uColor.a * smoothstep(0.5, 0.15, d));',
+          '  } else {',
+          '    gl_FragColor = uColor;',
+          '  }',
+          '}'
+        ].join('\n');
+
+        const bgProg = gl ? createProgram(gl, bgVs, bgFs) : null;
+        const meshProg = gl ? createProgram(gl, meshVs, meshFs) : null;
+
+        if (gl && bgProg && meshProg) {
+          const quadBuf = gl.createBuffer();
+          gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+          gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, -1,1, 1,-1, 1,1]), gl.STATIC_DRAW);
+
+          const icoData = buildIcosahedronWireframe(1.58, 2);
+          const icoBuf = gl.createBuffer();
+          gl.bindBuffer(gl.ARRAY_BUFFER, icoBuf);
+          gl.bufferData(gl.ARRAY_BUFFER, icoData, gl.STATIC_DRAW);
+
+          const ring1Data = buildTorusTriangles(2.38, 0.0055, 112, 6);
+          const ring1Buf = gl.createBuffer();
+          gl.bindBuffer(gl.ARRAY_BUFFER, ring1Buf);
+          gl.bufferData(gl.ARRAY_BUFFER, ring1Data, gl.STATIC_DRAW);
+
+          const ring2Data = buildTorusTriangles(2.98, 0.0038, 112, 6);
+          const ring2Buf = gl.createBuffer();
+          gl.bindBuffer(gl.ARRAY_BUFFER, ring2Buf);
+          gl.bufferData(gl.ARRAY_BUFFER, ring2Data, gl.STATIC_DRAW);
+
+          const pCount = 460;
+          const pData = new Float32Array(pCount * 3);
+          for (let i = 0; i < pCount; i++) {
+            const r = 1.8 + Math.random() * 6.4;
+            const th = Math.random() * Math.PI * 2;
+            const ph = Math.acos(2 * Math.random() - 1);
+            pData[i * 3] = r * Math.sin(ph) * Math.cos(th);
+            pData[i * 3 + 1] = r * Math.sin(ph) * Math.sin(th);
+            pData[i * 3 + 2] = (Math.random() - 0.5) * 8.8;
+          }
+          const ptBuf = gl.createBuffer();
+          gl.bindBuffer(gl.ARRAY_BUFFER, ptBuf);
+          gl.bufferData(gl.ARRAY_BUFFER, pData, gl.STATIC_DRAW);
+
+          const uBg = {
+            aPos: gl.getAttribLocation(bgProg, 'aPos'),
+            uTime: gl.getUniformLocation(bgProg, 'uTime'),
+            uPlane: gl.getUniformLocation(bgProg, 'uPlane'),
+            uTheme: gl.getUniformLocation(bgProg, 'uTheme'),
+            uIor: gl.getUniformLocation(bgProg, 'uIor'),
+            uDispersion: gl.getUniformLocation(bgProg, 'uDispersion'),
+            uDensity: gl.getUniformLocation(bgProg, 'uDensity'),
+            uPulse: gl.getUniformLocation(bgProg, 'uPulse'),
+            uMouse: gl.getUniformLocation(bgProg, 'uMouse'),
+            uResolution: gl.getUniformLocation(bgProg, 'uResolution')
+          };
+
+          const uMesh = {
+            aPosition: gl.getAttribLocation(meshProg, 'aPosition'),
+            uMvp: gl.getUniformLocation(meshProg, 'uMvp'),
+            uColor: gl.getUniformLocation(meshProg, 'uColor'),
+            uPointSize: gl.getUniformLocation(meshProg, 'uPointSize'),
+            uIsPoint: gl.getUniformLocation(meshProg, 'uIsPoint')
+          };
+
+          let cw = 1, ch = 1;
+          function resizeGl() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const w = container.clientWidth || window.innerWidth;
+            const h = container.clientHeight || window.innerHeight;
+            cw = Math.max(1, Math.floor(w * dpr));
+            ch = Math.max(1, Math.floor(h * dpr));
+            canvas.width = cw;
+            canvas.height = ch;
+            gl.viewport(0, 0, cw, ch);
+          }
+          resizeGl();
+          window.addEventListener('resize', resizeGl);
+
+          let smx = 0.5, smy = 0.5, sPlane = 0, sTheme = 0;
+          const t0 = performance.now();
+
+          function frame(now) {
+            requestAnimationFrame(frame);
+            const t = (now - t0) * 0.001;
+            smx += (state.mouseNorm.x - smx) * 0.065;
+            smy += (state.mouseNorm.y - smy) * 0.065;
+            sPlane += (state.activePlane - sPlane) * 0.075;
+            const tTheme = state.theme === 'ceramic' ? 1.0 : 0.0;
+            sTheme += (tTheme - sTheme) * 0.075;
+
+            gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+
+            // Pass 1: Volumetric Caustic Shader
+            gl.disable(gl.DEPTH_TEST);
+            gl.disable(gl.BLEND);
+            gl.useProgram(bgProg);
+            gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+            gl.enableVertexAttribArray(uBg.aPos);
+            gl.vertexAttribPointer(uBg.aPos, 2, gl.FLOAT, false, 0, 0);
+            gl.uniform1f(uBg.uTime, t * (0.65 + state.optical.freq * 0.45));
+            gl.uniform2f(uBg.uMouse, smx, 1.0 - smy);
+            gl.uniform2f(uBg.uResolution, cw, ch);
+            gl.uniform1f(uBg.uPlane, sPlane);
+            gl.uniform1f(uBg.uTheme, sTheme);
+            gl.uniform1f(uBg.uIor, state.optical.ior);
+            gl.uniform1f(uBg.uDispersion, state.optical.dispersion);
+            gl.uniform1f(uBg.uDensity, state.optical.density);
+            gl.uniform1f(uBg.uPulse, 0.0);
+            gl.drawArrays(gl.TRIANGLES, 0, 6);
+
+            // Pass 2: 3D Wireframe Icosahedron, Orbital Rings & Dust
+            gl.enable(gl.DEPTH_TEST);
+            gl.enable(gl.BLEND);
+            gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+            gl.useProgram(meshProg);
+
+            const proj = mat4Perspective(48, cw / Math.max(ch, 1), 0.1, 100);
+            const camX = (smx - 0.5) * 1.15;
+            const camY = -(smy - 0.5) * 0.85;
+            const camZ = 5.4 - sPlane * 0.55 + Math.sin(t * 0.35) * 0.12;
+            const view = mat4LookAt([camX, camY, camZ], [0, 0, -sPlane * 0.38], [0, 1, 0]);
+            const pv = mat4Mul(proj, view);
+
+            const rCol = 0.863 + (0.114 - 0.863) * sTheme;
+            const gCol = 0.902 + (0.137 - 0.902) * sTheme;
+            const bCol = 0.949 + (0.173 - 0.949) * sTheme;
+            const pScale = 1.0 + (state.optical.ior - 1.3) * 0.22;
+            const groupMat = mat4Scale(pScale);
+
+            const monoModel = mat4Mul(groupMat, mat4Mul(mat4RotY(t * 0.12 + smx * 0.8), mat4RotX(t * 0.07 + smy * 0.5)));
+            gl.uniformMatrix4fv(uMesh.uMvp, false, mat4Mul(pv, monoModel));
+            gl.uniform4f(uMesh.uColor, rCol, gCol, bCol, (sTheme > 0.5 ? 0.11 : 0.095) * (0.7 + state.optical.density * 0.5));
+            gl.uniform1f(uMesh.uIsPoint, 0.0);
+            gl.uniform1f(uMesh.uPointSize, 1.0);
+            gl.bindBuffer(gl.ARRAY_BUFFER, icoBuf);
+            gl.enableVertexAttribArray(uMesh.aPosition);
+            gl.vertexAttribPointer(uMesh.aPosition, 3, gl.FLOAT, false, 0, 0);
+            gl.drawArrays(gl.LINES, 0, icoData.length / 3);
+
+            const ring1Model = mat4Mul(groupMat, mat4Mul(mat4RotX(Math.PI * 0.42), mat4RotZ(t * 0.18)));
+            gl.uniformMatrix4fv(uMesh.uMvp, false, mat4Mul(pv, ring1Model));
+            gl.uniform4f(uMesh.uColor, rCol, gCol, bCol, sTheme > 0.5 ? 0.18 : 0.24);
+            gl.bindBuffer(gl.ARRAY_BUFFER, ring1Buf);
+            gl.vertexAttribPointer(uMesh.aPosition, 3, gl.FLOAT, false, 0, 0);
+            gl.drawArrays(gl.TRIANGLES, 0, ring1Data.length / 3);
+
+            const ring2Model = mat4Mul(groupMat, mat4Mul(mat4RotY(Math.PI * 0.35), mat4Mul(mat4RotX(-Math.PI * 0.24), mat4RotZ(-t * 0.13))));
+            gl.uniformMatrix4fv(uMesh.uMvp, false, mat4Mul(pv, ring2Model));
+            gl.uniform4f(uMesh.uColor, rCol, gCol, bCol, sTheme > 0.5 ? 0.12 : 0.14);
+            gl.bindBuffer(gl.ARRAY_BUFFER, ring2Buf);
+            gl.vertexAttribPointer(uMesh.aPosition, 3, gl.FLOAT, false, 0, 0);
+            gl.drawArrays(gl.TRIANGLES, 0, ring2Data.length / 3);
+
+            const ptModel = mat4Mul(mat4RotY(t * 0.025 + (smx - 0.5) * 0.22), mat4RotX((smy - 0.5) * 0.16));
+            gl.uniformMatrix4fv(uMesh.uMvp, false, mat4Mul(pv, ptModel));
+            gl.uniform4f(uMesh.uColor, rCol, gCol, bCol, sTheme > 0.5 ? 0.36 : 0.55);
+            gl.uniform1f(uMesh.uIsPoint, 1.0);
+            gl.uniform1f(uMesh.uPointSize, 16.0);
+            gl.bindBuffer(gl.ARRAY_BUFFER, ptBuf);
+            gl.vertexAttribPointer(uMesh.aPosition, 3, gl.FLOAT, false, 0, 0);
+            gl.drawArrays(gl.POINTS, 0, pCount);
+          }
+          requestAnimationFrame(frame);
+        } else {
+          // Canvas 2D Volumetric Caustic Fallback
+          const ctx = canvas.getContext('2d');
+          function resize2d() {
+            canvas.width = container.clientWidth || window.innerWidth;
+            canvas.height = container.clientHeight || window.innerHeight;
+          }
+          resize2d();
+          window.addEventListener('resize', resize2d);
+          const t0 = performance.now();
+          function draw2d(now) {
+            requestAnimationFrame(draw2d);
+            const t = (now - t0) * 0.001;
+            const w = canvas.width, h = canvas.height;
+            const isLight = state.theme === 'ceramic';
+            ctx.fillStyle = isLight ? '#F3F2EE' : '#050507';
+            ctx.fillRect(0, 0, w, h);
+
+            const cx = w * (0.35 + state.mouseNorm.x * 0.3);
+            const cy = h * (0.3 + state.mouseNorm.y * 0.35);
+            const g1 = ctx.createRadialGradient(cx, cy, 10, cx, cy, Math.max(w, h) * 0.62);
+            if (isLight) {
+              g1.addColorStop(0, 'rgba(170, 198, 224, 0.36)');
+              g1.addColorStop(0.5, 'rgba(220, 200, 180, 0.16)');
+              g1.addColorStop(1, 'rgba(243, 242, 238, 0)');
+            } else {
+              g1.addColorStop(0, 'rgba(196, 222, 248, 0.24)');
+              g1.addColorStop(0.45, 'rgba(238, 208, 184, 0.12)');
+              g1.addColorStop(1, 'rgba(5, 5, 7, 0)');
+            }
+            ctx.fillStyle = g1;
+            ctx.fillRect(0, 0, w, h);
+
+            ctx.save();
+            ctx.translate(w * 0.5, h * 0.5);
+            ctx.strokeStyle = isLight ? 'rgba(13,14,18,0.09)' : 'rgba(224,234,248,0.12)';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.ellipse(0, 0, Math.min(w, h) * 0.34, Math.min(w, h) * 0.14, t * 0.08 + state.mouseNorm.x * 0.3, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.ellipse(0, 0, Math.min(w, h) * 0.42, Math.min(w, h) * 0.18, -t * 0.06 - state.mouseNorm.y * 0.3, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+          }
+          requestAnimationFrame(draw2d);
+        }
+      }
+
+      // =========================================================================
+      // REAL-TIME 3-LAYER FLUID WAVEFORM CANVAS (Plane 02)
+      // =========================================================================
+      function initStudioWaveCanvas() {
+        const canvas = document.getElementById('studio-wave-canvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        let focusNorm = 0.5;
+        let t = 0;
+
+        canvas.addEventListener('mousemove', function (ev) {
+          const r = canvas.getBoundingClientRect();
+          focusNorm = (ev.clientX - r.left) / Math.max(r.width, 1);
+        });
+
+        function draw() {
+          requestAnimationFrame(draw);
+          t += 0.034;
+          const w = canvas.width, h = canvas.height;
+          ctx.clearRect(0, 0, w, h);
+          const mod = STUDIO_MODULES.find(function (m) { return m.id === state.selectedModuleId; }) || STUDIO_MODULES[0];
+          const isLight = state.theme === 'ceramic';
+          const amp = 12 + (mod.coherence - 90) * 1.45;
+          const fx = focusNorm * w;
+
+          for (let layer = 0; layer < 3; layer++) {
+            ctx.beginPath();
+            for (let x = 0; x <= w; x += 4) {
+              const dist = Math.abs(x - fx) / w;
+              const env = Math.exp(-dist * 3.8);
+              const y = h / 2 + Math.sin(x * (0.022 + layer * 0.01) + t * (1.2 + layer * 0.35)) * amp * (0.35 + env * 0.85) * Math.sin((x / w) * Math.PI);
+              if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+            }
+            ctx.strokeStyle = isLight
+              ? 'rgba(13, 14, 18, ' + (0.50 - layer * 0.13) + ')'
+              : 'rgba(232, 238, 246, ' + (0.64 - layer * 0.16) + ')';
+            ctx.lineWidth = layer === 0 ? 1.5 : 0.85;
+            ctx.stroke();
+          }
+        }
+        requestAnimationFrame(draw);
+      }
+
+      // =========================================================================
+      // SPRING-DAMPED 3D PARALLAX TILT & MAGNETIC PULL (Keeping native cursor)
+      // =========================================================================
+      function bindSpringTiltCards() {
+        document.querySelectorAll('[data-tilt]').forEach(function (node) {
+          if (node.dataset.tiltBound) return;
+          node.dataset.tiltBound = '1';
+          const limit = parseFloat(node.getAttribute('data-tilt')) || 9;
+          const s = { rx: 0, ry: 0, tx: 0, ty: 0, vx: 0, vy: 0, active: false, raf: null };
+
+          function tick() {
+            s.vx = (s.vx + (s.tx - s.rx) * 0.11) * 0.76;
+            s.vy = (s.vy + (s.ty - s.ry) * 0.11) * 0.76;
+            s.rx += s.vx;
+            s.ry += s.vy;
+            node.style.transform = 'perspective(1100px) rotateX(' + s.rx.toFixed(2) + 'deg) rotateY(' + s.ry.toFixed(2) + 'deg) translateZ(0)';
+            if (s.active || Math.abs(s.vx) > 0.01 || Math.abs(s.vy) > 0.01 || Math.abs(s.rx - s.tx) > 0.01) {
+              s.raf = requestAnimationFrame(tick);
+            } else {
+              s.raf = null;
+            }
+          }
+
+          node.addEventListener('mousemove', function (ev) {
+            const rect = node.getBoundingClientRect();
+            const px = (ev.clientX - rect.left) / Math.max(rect.width, 1);
+            const py = (ev.clientY - rect.top) / Math.max(rect.height, 1);
+            s.tx = (0.5 - py) * limit * 2;
+            s.ty = (px - 0.5) * limit * 2;
+            s.active = true;
+            node.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+            node.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+            node.style.setProperty('--glare-op', '0.88');
+            if (!s.raf) s.raf = requestAnimationFrame(tick);
+          });
+
+          node.addEventListener('mouseleave', function () {
+            s.tx = 0; s.ty = 0; s.active = false;
+            node.style.setProperty('--glare-op', '0.38');
+            if (!s.raf) s.raf = requestAnimationFrame(tick);
+          });
+        });
+      }
+
+      function bindMagneticElement(el) {
+        if (el.dataset.magBound) return;
+        el.dataset.magBound = '1';
+        const s = { x: 0, y: 0, tx: 0, ty: 0, vx: 0, vy: 0, active: false, raf: null };
+        function loop() {
+          s.vx = (s.vx + (s.tx - s.x) * 0.16) * 0.72;
+          s.vy = (s.vy + (s.ty - s.y) * 0.16) * 0.72;
+          s.x += s.vx;
+          s.y += s.vy;
+          el.style.transform = 'translate3d(' + s.x.toFixed(2) + 'px,' + s.y.toFixed(2) + 'px,0)';
+          if (s.active || Math.abs(s.vx) > 0.02 || Math.abs(s.vy) > 0.02 || Math.abs(s.x - s.tx) > 0.02) {
+            s.raf = requestAnimationFrame(loop);
+          } else {
+            s.raf = null;
+          }
+        }
+        el.addEventListener('mousemove', function (ev) {
+          const r = el.getBoundingClientRect();
+          s.tx = (ev.clientX - (r.left + r.width / 2)) * 0.22;
+          s.ty = (ev.clientY - (r.top + r.height / 2)) * 0.22;
+          s.active = true;
+          if (!s.raf) s.raf = requestAnimationFrame(loop);
+        });
+        el.addEventListener('mouseleave', function () {
+          s.tx = 0; s.ty = 0; s.active = false;
+          if (!s.raf) s.raf = requestAnimationFrame(loop);
+        });
+      }
+
+      // =========================================================================
+      // LIEF STUDIO SMART DUAL-STATE ACTION & DEMO MODAL
+      // =========================================================================
+      function syncStudioButtons() {
+        const hasPublic = Boolean(STUDIO_PUBLIC_URL && STUDIO_PUBLIC_URL.trim());
+        document.querySelectorAll('[data-studio-action]').forEach(function (btn) {
+          const ctaKind = btn.getAttribute('data-studio-cta');
+          if (ctaKind === 'island') {
+            const longSpan = btn.querySelector('[data-cta-long]');
+            const shortSpan = btn.querySelector('[data-cta-short]');
+            if (hasPublic || isLocalPreview) {
+              if (longSpan) longSpan.textContent = '进入工作台 ↗';
+              if (shortSpan) shortSpan.textContent = '工作台 ↗';
+            } else {
+              if (longSpan) longSpan.textContent = '实机演示 ↗';
+              if (shortSpan) shortSpan.textContent = '演示 ↗';
+            }
+          } else {
+            btn.textContent = (hasPublic || isLocalPreview) ? '打开 Lief Studio ↗' : '查看 Lief Studio 实机演示 ↗';
+          }
+        });
+      }
+
+      function openStudioDemoModal() {
+        const dialog = document.getElementById('studio-demo-modal');
+        const body = document.getElementById('studio-modal-body');
+        if (!dialog || !body) return;
+
+        const hasPublic = Boolean(STUDIO_PUBLIC_URL && STUDIO_PUBLIC_URL.trim());
+        let statusHtml = '';
+
+        if (hasPublic) {
+          statusHtml =
+            '<div class="status-banner">' +
+              '<div>' +
+                '<div class="status-banner-copy">Lief Studio 云端工作台已就绪</div>' +
+                '<div class="status-banner-sub">支持 6 大空间 AI 工具模块与独立账号作品库隔离</div>' +
+              '</div>' +
+              '<a href="' + STUDIO_PUBLIC_URL + '" target="_blank" rel="noopener noreferrer" class="btn-primary">进入云端工作台 ↗</a>' +
+            '</div>';
+        } else if (isLocalPreview) {
+          statusHtml =
+            '<div class="status-banner">' +
+              '<div>' +
+                '<div class="status-banner-copy">本机预览模式 · 可直连本地 Lief Studio 服务或先看实机截图</div>' +
+                '<div class="status-banner-sub">若本机已启动 3000 端口服务，可点击右侧按钮直接打开工作台</div>' +
+              '</div>' +
+              '<div class="btn-row">' +
+                '<a href="' + STUDIO_LOCAL_URL + '" target="_blank" rel="noopener noreferrer" class="btn-primary">直接打开本机工作台 (127.0.0.1:3000) ↗</a>' +
+              '</div>' +
+            '</div>';
+        } else {
+          statusHtml =
+            '<div class="status-banner">' +
+              '<div>' +
+                '<div class="status-banner-copy">云端版本部署中，欢迎邮件预约体验</div>' +
+                '<div class="status-banner-sub">Lief Studio 当前处于公网部署准备阶段，下方为最新实机运行界面演示（公开联系邮箱：' + PUBLIC_EMAIL + '）</div>' +
+              '</div>' +
+              '<div class="btn-row">' +
+                '<a href="mailto:' + PUBLIC_EMAIL + '?subject=' + encodeURIComponent('预约体验 Lief Studio') + '" class="btn-primary">邮件预约体验 ↗</a>' +
+                '<button type="button" data-copy-email-inline class="btn-glass liquid-glass font-mono-tech">复制邮箱</button>' +
+              '</div>' +
+            '</div>';
+        }
+
+        body.innerHTML =
+          statusHtml +
+          '<div class="demo-gallery">' +
+            '<figure class="demo-shot">' +
+              '<img src="assets/lief-studio-home.png" alt="Lief Studio 空间工作台首页实机截图" loading="lazy" />' +
+              '<figcaption class="font-mono-tech demo-shot-caption">01 / LIEF STUDIO 首页 · 2036 空间 AI 工具矩阵与统一母壳</figcaption>' +
+            '</figure>' +
+            '<figure class="demo-shot">' +
+              '<img src="assets/lief-studio-workspace.png" alt="Lief Studio 实时工作区与 AI 副驾驶实机截图" loading="lazy" />' +
+              '<figcaption class="font-mono-tech demo-shot-caption">02 / 实时工作区 · 独立插件引擎、画布交互与 Lief AI 副驾驶</figcaption>' +
+            '</figure>' +
+          '</div>' +
+          '<div>' +
+            '<div class="font-mono-tech dialog-section-title">核心产品架构亮点</div>' +
+            '<p class="dialog-copy"><strong>插件化全栈母壳</strong> · 统一承载包装盒刀版 3D、AI 3D 零件建模、标书防废标体检、跨境电商套图工坊、发票单据转 Excel、BOM 询价报价与合同排雷 6 大独立工具模块。</p>' +
+            '<p class="dialog-copy"><strong>Lief AI 副驾驶 &amp; 数据隔离</strong> · 副驾驶实时读取当前工具画布与参数上下文辅助决策，个人作品与任务记录按账号严格隔离。</p>' +
+          '</div>';
+
+        const inlineCopy = body.querySelector('[data-copy-email-inline]');
+        if (inlineCopy) {
+          inlineCopy.addEventListener('click', copyEmail);
+        }
+
+        if (!dialog.open) dialog.showModal();
+        body.scrollTop = 0;
+      }
+
+      function handleStudioAction() {
+        const hasPublic = Boolean(STUDIO_PUBLIC_URL && STUDIO_PUBLIC_URL.trim());
+        if (hasPublic) {
+          window.open(STUDIO_PUBLIC_URL, '_blank', 'noopener,noreferrer');
+          return;
+        }
+        openStudioDemoModal();
+      }
+
+      // =========================================================================
+      // PLANE 04 — 3x2 PROJECTS MATRIX & DETAIL MODAL
+      // =========================================================================
+      function renderProjectsMatrix() {
+        const grid = document.getElementById('projects-grid-matrix');
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        PROJECTS.forEach(function (proj) {
+          const card = document.createElement('article');
+          card.className = 'liquid-glass chromatic-rim project-card';
+          card.setAttribute('data-tilt', '6');
+
+          const statsHtml = proj.stats.map(function (st) {
+            return '<div>' +
+              '<div class="font-display project-metric-val">' + st.val + '</div>' +
+              '<div class="font-mono-tech project-metric-key">' + st.key + '</div>' +
+            '</div>';
+          }).join('');
+
+          const tagsHtml = proj.tags.map(function (t) {
+            return '<span class="font-mono-tech tag-pill">' + t + '</span>';
+          }).join('');
+
+          card.innerHTML =
+            '<button type="button" class="project-card-btn" data-project-id="' + proj.id + '" aria-haspopup="dialog" aria-controls="project-modal">' +
+              '<div>' +
+                '<div class="font-mono-tech card-meta-row" style="margin-bottom: 0.55rem;">' +
+                  '<span>' + proj.code + '</span>' +
+                  '<span class="project-open-hint">详情 ↗</span>' +
+                '</div>' +
+                '<h3 class="font-display project-card-title">' + proj.title + '</h3>' +
+                '<p class="project-card-sub">' + proj.subtitle + '</p>' +
+              '</div>' +
+              '<div style="display:flex;flex-direction:column;gap:0.65rem;">' +
+                '<div class="project-metrics">' + statsHtml + '</div>' +
+                '<div class="tag-pills">' + tagsHtml + '</div>' +
+              '</div>' +
+            '</button>';
+
+          const btn = card.querySelector('.project-card-btn');
+          btn.addEventListener('click', function () {
+            openProjectModal(proj.id);
+          });
+          grid.appendChild(card);
+        });
+
+        bindSpringTiltCards();
+      }
+
+      function openProjectModal(projectId) {
+        const proj = PROJECTS.find(function (p) { return p.id === projectId; });
+        const dialog = document.getElementById('project-modal');
+        const titleEl = document.getElementById('project-modal-title');
+        const roleEl = document.getElementById('project-modal-role');
+        const bodyEl = document.getElementById('project-modal-body');
+        if (!proj || !dialog || !titleEl || !roleEl || !bodyEl) return;
+
+        roleEl.textContent = proj.role;
+        titleEl.textContent = proj.title;
+
+        const statsHtml = proj.stats.map(function (st) {
+          return '<div><div class="font-mono-tech highlight-label">' + st.key + '</div><div class="font-display highlight-val">' + st.val + '</div></div>';
+        }).join('');
+
+        const tagsHtml = proj.tags.map(function (t) {
+          return '<span class="font-mono-tech tag-pill">' + t + '</span>';
+        }).join('');
+
+        const filteredLinks = (proj.links || []).filter(function (lk) {
+          return lk.label.indexOf('架构图') === -1;
+        });
+        const linksHtml = filteredLinks.length
+          ? '<div class="btn-row">' + filteredLinks.map(function (lk) {
+              return '<a href="' + lk.url + '" target="_blank" rel="noopener noreferrer" class="' + (lk.primary ? 'btn-primary' : 'btn-glass liquid-glass font-mono-tech') + '">' + lk.label + '</a>';
+            }).join('') + '</div>'
+          : '';
+
+        const chainHtml = proj.chain.map(function (step, idx) {
+          return (idx > 0 ? '<span class="arch-arrow" aria-hidden="true">→</span>' : '') + '<span>' + step + '</span>';
+        }).join('');
+
+        let themeShotHtml = '';
+        if (proj.useThemeScreenshot) {
+          const shotSrc = state.theme === 'ceramic' ? 'assets/lief-code-day.png' : 'assets/lief-code-night.png';
+          themeShotHtml =
+            '<div class="demo-shot">' +
+              '<img src="' + shotSrc + '" alt="Lief.code 实际界面，左侧是任务列表，中间是会话，右侧是环境、上下文和改动摘要" loading="lazy" />' +
+              '<div class="font-mono-tech demo-shot-caption">LIEF.CODE 三栏工作台实机截图（任务列表 · 会话 · 环境与改动摘要）</div>' +
+            '</div>';
+        }
+
+        const implHtml = proj.impls.map(function (line) {
+          return '<p class="dialog-copy">' + line + '</p>';
+        }).join('');
+
+        const outcomeHtml = proj.outcomes.map(function (line) {
+          return '<p class="dialog-copy">' + line + '</p>';
+        }).join('');
+
+        const faqHtml = (proj.faqs && proj.faqs.length)
+          ? '<div class="modal-faq"><div class="font-mono-tech dialog-section-title">常见问题</div>' +
+              proj.faqs.map(function (f) {
+                return '<details><summary>' + f.q + '</summary><p>' + f.a + '</p></details>';
+              }).join('') +
+            '</div>'
+          : '';
+
+        bodyEl.innerHTML =
+          '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.85rem;">' +
+            '<div class="tag-pills">' + tagsHtml + '</div>' +
+            linksHtml +
+          '</div>' +
+          '<div class="highlights-grid" style="margin-bottom:0;">' + statsHtml + '</div>' +
+          '<div>' +
+            '<div class="font-mono-tech dialog-section-title">' + proj.painTitle + '</div>' +
+            '<p class="dialog-copy">' + proj.pain + '</p>' +
+          '</div>' +
+          '<div>' +
+            '<div class="font-mono-tech dialog-section-title">核心架构链路</div>' +
+            '<div class="arch-chain font-mono-tech">' + chainHtml + '</div>' +
+          '</div>' +
+          themeShotHtml +
+          '<div>' +
+            '<div class="font-mono-tech dialog-section-title">' + proj.implTitle + '</div>' +
+            implHtml +
+          '</div>' +
+          '<div>' +
+            '<div class="font-mono-tech dialog-section-title">' + proj.outcomeTitle + '</div>' +
+            outcomeHtml +
+          '</div>' +
+          faqHtml;
+
+        if (!dialog.open) dialog.showModal();
+        bodyEl.scrollTop = 0;
+      }
+
+      // =========================================================================
+      // UI SYNCHRONIZATION & NAVIGATION
+      // =========================================================================
+      function updateCoordsHud() {
+        const el = document.getElementById('hud-coords');
+        if (!el) return;
+        const p = PLANES[state.activePlane];
+        el.textContent =
+          'POS ' + String(Math.round(state.mousePx.x)).padStart(4, '0') + '·' + String(Math.round(state.mousePx.y)).padStart(4, '0') +
+          ' // ' + p.zLabel + ' // IOR ' + state.optical.ior.toFixed(2);
+      }
+
+      function renderPlanes() {
+        document.querySelectorAll('[data-plane]').forEach(function (sec) {
+          const idx = Number(sec.getAttribute('data-plane'));
+          const delta = idx - state.activePlane;
+          const isCurrent = delta === 0;
+          const zPx = delta * -420;
+          const sc = isCurrent ? 1 : delta > 0 ? 0.88 : 1.14;
+          sec.style.transform = 'translate3d(0,' + (delta * 42) + 'px,' + zPx + 'px) scale(' + sc + ')';
+          sec.style.opacity = isCurrent ? '1' : '0';
+          sec.style.filter = isCurrent ? 'blur(0px)' : 'blur(14px)';
+          sec.style.pointerEvents = isCurrent ? 'auto' : 'none';
+          sec.style.zIndex = isCurrent ? '20' : '10';
+          sec.setAttribute('aria-hidden', isCurrent ? 'false' : 'true');
+        });
+        renderNavControls();
+        updateCoordsHud();
+      }
+
+      function navigateTo(idx) {
+        const clamped = Math.max(0, Math.min(PLANES.length - 1, idx));
+        if (clamped === state.activePlane) return;
+        state.activePlane = clamped;
+        const targetSec = document.querySelector('[data-plane="' + clamped + '"]');
+        if (targetSec) targetSec.scrollTop = 0;
+        renderPlanes();
+      }
+
+      function setTheme(nextTheme) {
+        state.theme = nextTheme;
+        document.documentElement.setAttribute('data-theme', nextTheme);
+        const icon = document.getElementById('theme-icon');
+        if (icon) icon.textContent = nextTheme === 'obsidian' ? '◐' : '◑';
+      }
+
+      function toggleTheme() {
+        setTheme(state.theme === 'obsidian' ? 'ceramic' : 'obsidian');
+      }
+
+      function renderNavControls() {
+        const islandPlanes = document.getElementById('island-planes');
+        if (islandPlanes) {
+          islandPlanes.innerHTML = '';
+          PLANES.forEach(function (p, idx) {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.setAttribute('data-magnetic', 'true');
+            b.className = 'island-plane-btn font-mono-tech' + (idx === state.activePlane ? ' pill-active' : '');
+            b.innerHTML = '<span style="opacity:0.6;margin-right:3px;" class="island-hide-xs">' + p.index + '</span>' + p.islandLabel;
+            b.addEventListener('click', function () { navigateTo(idx); });
+            bindMagneticElement(b);
+            islandPlanes.appendChild(b);
+          });
+        }
+
+        const rail = document.getElementById('depth-rail');
+        if (rail) {
+          rail.innerHTML = '';
+          PLANES.forEach(function (p, idx) {
+            const active = idx === state.activePlane;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'depth-rail-btn' + (active ? ' is-active' : '');
+            b.setAttribute('aria-label', p.railLabel);
+            b.innerHTML =
+              '<span class="depth-rail-label font-mono-tech">' + p.railLabel + '</span>' +
+              '<span class="depth-rail-tick" style="width:' + (active ? '22px' : '8px') + ';background:' + (active ? 'var(--text-primary)' : 'var(--text-muted)') + ';"></span>';
+            b.addEventListener('click', function () { navigateTo(idx); });
+            rail.appendChild(b);
+          });
+        }
+      }
+
+      function renderModules() {
+        const wrap = document.getElementById('studio-pills');
+        const active = STUDIO_MODULES.find(function (m) { return m.id === state.selectedModuleId; }) || STUDIO_MODULES[0];
+        if (wrap) {
+          wrap.innerHTML = '';
+          STUDIO_MODULES.forEach(function (item) {
+            const sel = item.id === active.id;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.setAttribute('role', 'tab');
+            b.setAttribute('aria-selected', sel ? 'true' : 'false');
+            b.setAttribute('data-magnetic', 'true');
+            b.className = 'module-pill font-mono-tech ' + (sel ? 'pill-active' : 'liquid-glass');
+            b.textContent = item.pill;
+            b.addEventListener('click', function () {
+              state.selectedModuleId = item.id;
+              renderModules();
+            });
+            bindMagneticElement(b);
+            wrap.appendChild(b);
+          });
+        }
+
+        document.getElementById('module-code').textContent = active.code;
+        document.getElementById('module-title').textContent = active.title;
+        document.getElementById('module-desc').textContent = active.desc;
+        document.getElementById('module-runtime').textContent = active.runtime;
+
+        const hlWrap = document.getElementById('module-highlights');
+        if (hlWrap) {
+          hlWrap.innerHTML = active.highlights.map(function (h) {
+            return '<div>' +
+              '<div class="font-mono-tech highlight-label">' + h.label + '</div>' +
+              '<div class="font-display highlight-val">' + h.value + '</div>' +
+              '</div>';
+          }).join('');
+        }
+      }
+
+      function copyEmail() {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(PUBLIC_EMAIL).then(function () {
+            showToast('邮箱已复制：' + PUBLIC_EMAIL);
+          }).catch(function () { fallbackCopy(PUBLIC_EMAIL); });
+        } else {
+          fallbackCopy(PUBLIC_EMAIL);
+        }
+      }
+
+      function fallbackCopy(txt) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = txt;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('邮箱已复制：' + txt);
+        } catch (err) {
+          showToast('公开邮箱：' + txt);
+        }
+      }
+
+      function startClock() {
+        function tick() {
+          const d = new Date();
+          const pad = function (n) { return String(n).padStart(2, '0'); };
+          const str = '2036.' + pad(d.getMonth() + 1) + '.' + pad(d.getDate()) + ' // ' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds());
+          const el = document.getElementById('hud-clock');
+          if (el) el.textContent = str;
+        }
+        tick();
+        setInterval(tick, 1000);
+      }
+
+      function initFilmGrain() {
+        const el = document.getElementById('film-grain');
+        if (!el) return;
+        const c = document.createElement('canvas');
+        c.width = 128;
+        c.height = 128;
+        const ctx = c.getContext('2d');
+        if (!ctx) return;
+        const img = ctx.createImageData(128, 128);
+        const d = img.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const v = Math.floor(Math.random() * 255);
+          d[i] = v;
+          d[i + 1] = v;
+          d[i + 2] = v;
+          d[i + 3] = 255;
+        }
+        ctx.putImageData(img, 0, 0);
+        el.style.backgroundImage = 'url(' + c.toDataURL('image/png') + ')';
+      }
+
+      // =========================================================================
+      // MODAL BINDINGS & WHEEL SCROLL BOUNDARY DETECTION
+      // =========================================================================
+      function isAnyModalOpen() {
+        return Boolean(document.querySelector('dialog[open]'));
+      }
+
+      function bindModalEvents() {
+        document.querySelectorAll('dialog.spatial-dialog').forEach(function (dlg) {
+          const closeBtn = dlg.querySelector('[data-close-modal]');
+          if (closeBtn) {
+            closeBtn.addEventListener('click', function () { dlg.close(); });
+          }
+          dlg.addEventListener('click', function (ev) {
+            if (ev.target === dlg) dlg.close();
+          });
+        });
+      }
+
+      function findScrollableAncestor(target, rootPlane) {
+        let node = target;
+        while (node && node !== rootPlane && node !== document.body) {
+          if (node.scrollHeight > node.clientHeight + 2) {
+            const ovY = window.getComputedStyle(node).overflowY;
+            if (ovY === 'auto' || ovY === 'scroll') {
+              return node;
+            }
+          }
+          node = node.parentElement;
+        }
+        return null;
+      }
+
+      // =========================================================================
+      // BOOTSTRAP
+      // =========================================================================
+      function boot() {
+        syncStudioButtons();
+        initFilmGrain();
+        initVolumetricField();
+        initStudioWaveCanvas();
+        renderProjectsMatrix();
+        bindSpringTiltCards();
+        bindModalEvents();
+        document.querySelectorAll('[data-magnetic]').forEach(bindMagneticElement);
+
+        renderPlanes();
+        renderModules();
+        startClock();
+
+        window.addEventListener('mousemove', function (ev) {
+          state.mousePx = { x: ev.clientX, y: ev.clientY };
+          state.mouseNorm = {
+            x: ev.clientX / Math.max(window.innerWidth, 1),
+            y: ev.clientY / Math.max(window.innerHeight, 1)
+          };
+          updateCoordsHud();
+        });
+
+        document.querySelectorAll('[data-studio-action]').forEach(function (btn) {
+          btn.addEventListener('click', handleStudioAction);
+        });
+
+        document.getElementById('btn-enter-studio').addEventListener('click', function () {
+          navigateTo(1);
+        });
+        document.getElementById('btn-jump-experience').addEventListener('click', function () {
+          navigateTo(2);
+        });
+        document.getElementById('btn-jump-projects').addEventListener('click', function () {
+          navigateTo(3);
+        });
+        document.getElementById('btn-studio-demo-p2').addEventListener('click', openStudioDemoModal);
+        document.getElementById('btn-island-theme').addEventListener('click', toggleTheme);
+        document.getElementById('btn-copy-email').addEventListener('click', copyEmail);
+
+        // Wheel & Keyboard Z-axis navigation with strict inner-scroll & modal guard
+        let wheelLock = 0;
+        let innerEdgeTs = 0;
+        window.addEventListener('wheel', function (ev) {
+          if (isAnyModalOpen()) return;
+
+          const activeSec = document.querySelector('[data-plane="' + state.activePlane + '"]');
+          if (activeSec) {
+            const innerScroller = findScrollableAncestor(ev.target, activeSec);
+            if (innerScroller) {
+              const atTop = innerScroller.scrollTop <= 2;
+              const atBottom = innerScroller.scrollTop + innerScroller.clientHeight >= innerScroller.scrollHeight - 2;
+              if ((ev.deltaY > 0 && !atBottom) || (ev.deltaY < 0 && !atTop)) {
+                innerEdgeTs = performance.now();
+                return;
+              }
+              if (performance.now() - innerEdgeTs < 240) {
+                return;
+              }
+            }
+
+            if (activeSec.scrollHeight > activeSec.clientHeight + 4) {
+              const secAtTop = activeSec.scrollTop <= 2;
+              const secAtBottom = activeSec.scrollTop + activeSec.clientHeight >= activeSec.scrollHeight - 2;
+              if ((ev.deltaY > 0 && !secAtBottom) || (ev.deltaY < 0 && !secAtTop)) {
+                innerEdgeTs = performance.now();
+                return;
+              }
+            }
+          }
+
+          const now = performance.now();
+          if (now - wheelLock < 600 || Math.abs(ev.deltaY) < 24) return;
+          wheelLock = now;
+          navigateTo(state.activePlane + (ev.deltaY > 0 ? 1 : -1));
+        }, { passive: true });
+
+        window.addEventListener('keydown', function (ev) {
+          if (isAnyModalOpen()) return;
+          if (ev.target && (ev.target.tagName === 'INPUT' || ev.target.tagName === 'TEXTAREA')) return;
+          if (ev.key === 'ArrowDown' || ev.key === 'PageDown') {
+            ev.preventDefault();
+            navigateTo(state.activePlane + 1);
+          } else if (ev.key === 'ArrowUp' || ev.key === 'PageUp') {
+            ev.preventDefault();
+            navigateTo(state.activePlane - 1);
+          } else if (ev.key >= '1' && ev.key <= '5') {
+            navigateTo(Number(ev.key) - 1);
+          }
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', boot);
+      } else {
+        boot();
+      }
+    })();
+  </script>
 </body>
 </html>
