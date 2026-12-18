@@ -90,6 +90,57 @@ a[href], [role="button"] {
   outline-offset: 3px;
 }
 
+/* Custom Spatial Magnetic Cursor (4.neon.html) */
+.spatial-cursor-ring,
+.spatial-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  will-change: transform;
+  display: none;
+}
+
+.spatial-cursor-ring {
+  width: 36px;
+  height: 36px;
+  z-index: 120;
+  border: 1px solid var(--text-secondary);
+  box-shadow: 0 0 18px rgba(210, 228, 248, 0.16);
+}
+
+.spatial-cursor-dot {
+  width: 6px;
+  height: 6px;
+  z-index: 121;
+  background: var(--text-primary);
+}
+
+@media (pointer: fine) {
+  .spatial-cursor-ring,
+  .spatial-cursor-dot {
+    display: block;
+  }
+
+  body.custom-cursor-active,
+  body.custom-cursor-active * {
+    cursor: none !important;
+  }
+
+  body.custom-cursor-active dialog[open],
+  body.custom-cursor-active dialog[open] * {
+    cursor: auto !important;
+  }
+
+  body.custom-cursor-active dialog[open] button,
+  body.custom-cursor-active dialog[open] a {
+    cursor: pointer !important;
+  }
+}
+
 .font-display {
   font-family: 'Space Grotesk', 'Inter', 'PingFang SC', 'Microsoft YaHei UI', sans-serif;
 }

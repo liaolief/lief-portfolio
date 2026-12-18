@@ -15,6 +15,10 @@
   <!-- 0. Real-time WebGL Volumetric Caustics + 3D Monolith & Orbital Rings (with Canvas2D Fallback) -->
   <div id="webgl-mount" class="webgl-mount" aria-hidden="true"></div>
 
+  <!-- Custom Magnetic Spatial Cursor (4.neon.html) -->
+  <div id="cursor-ring" class="spatial-cursor-ring" aria-hidden="true"></div>
+  <div id="cursor-dot" class="spatial-cursor-dot" aria-hidden="true"></div>
+
   <!-- Spatial 3D Stage -->
   <main class="spatial-viewport">
 
@@ -1695,6 +1699,51 @@
         return null;
       }
 
+      function initMagneticCursor() {
+        const isFine = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+        if (!isFine) return;
+        const ring = document.getElementById('cursor-ring');
+        const dot = document.getElementById('cursor-dot');
+        if (!ring || !dot) return;
+        document.body.classList.add('custom-cursor-active');
+
+        let mx = window.innerWidth / 2, my = window.innerHeight / 2;
+        let rx = mx, ry = my, vx = 0, vy = 0, scale = 1, targetScale = 1, isDown = false;
+        let cursorShown = false;
+
+        window.addEventListener('mousemove', function (ev) {
+          if (!cursorShown) {
+            cursorShown = true;
+            ring.style.opacity = '1';
+            dot.style.opacity = '1';
+          }
+          mx = ev.clientX;
+          my = ev.clientY;
+          const hit = ev.target && ev.target.closest ? ev.target.closest('[data-magnetic], button, input, a, [role="button"]') : null;
+          targetScale = hit ? 1.82 : 1.0;
+        });
+        window.addEventListener('mousedown', function () { isDown = true; });
+        window.addEventListener('mouseup', function () { isDown = false; });
+        document.addEventListener('mouseleave', function () {
+          cursorShown = false;
+          ring.style.opacity = '0';
+          dot.style.opacity = '0';
+        });
+
+        function loop() {
+          vx = (vx + (mx - rx) * 0.16) * 0.72;
+          vy = (vy + (my - ry) * 0.16) * 0.72;
+          rx += vx;
+          ry += vy;
+          const desired = isDown ? targetScale * 0.72 : targetScale;
+          scale += (desired - scale) * 0.18;
+          dot.style.transform = 'translate3d(' + (mx - 3) + 'px,' + (my - 3) + 'px,0)';
+          ring.style.transform = 'translate3d(' + (rx - 18) + 'px,' + (ry - 18) + 'px,0) scale(' + scale.toFixed(3) + ')';
+          requestAnimationFrame(loop);
+        }
+        requestAnimationFrame(loop);
+      }
+
       // =========================================================================
       // BOOTSTRAP
       // =========================================================================
@@ -1706,6 +1755,7 @@
         renderProjectsMatrix();
         bindSpringTiltCards();
         bindModalEvents();
+        initMagneticCursor();
         document.querySelectorAll('[data-magnetic]').forEach(bindMagneticElement);
 
         renderPlanes();
