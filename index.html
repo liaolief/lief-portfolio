@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="廖文东 Lief — AI Agent / 全栈工程师 · 2 年业务全栈开发、近 2 年 AI Agent 业务交付 · 深圳。涵盖 Lief Studio 空间工作台、Lief.code、飞书数字员工、ChatBI 智能问数、AskBase、跨境运营平台与多模态视觉平台。" />
   <title>廖文东 Lief · AI Agent / 全栈工程师 &amp; Lief Studio</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" href="favicon.svg?v=203602" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png?v=203602" sizes="32x32" type="image/png" />
+  <link rel="shortcut icon" href="favicon.ico?v=203602" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=203602" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -305,7 +306,6 @@
             <div class="font-mono-tech section-eyebrow">04 // CORE PROJECTS · Z -480.0MM</div>
             <h2 class="font-display section-title">核心项目经历</h2>
           </div>
-          <p class="section-lead font-mono-tech">点击任意项目 · 查看业务背景、实现与落地成果</p>
         </div>
 
         <div class="projects-scroll-wrap glass-scrollbar" data-inner-scroll="true">
@@ -419,20 +419,6 @@
       <button type="button" class="dialog-close" data-close-modal aria-label="关闭弹窗">×</button>
     </div>
     <div id="studio-modal-body" class="dialog-scroll-body glass-scrollbar"></div>
-  </dialog>
-
-  <!-- ===================================================================== -->
-  <!-- MODAL 2: CORE PROJECT DETAIL & ARCHITECTURE                           -->
-  <!-- ===================================================================== -->
-  <dialog id="project-modal" class="spatial-dialog liquid-glass chromatic-rim" aria-labelledby="project-modal-title">
-    <div class="dialog-header">
-      <div>
-        <div id="project-modal-role" class="font-mono-tech section-eyebrow" style="margin-bottom: 0.2rem;"></div>
-        <h2 id="project-modal-title" class="font-display dialog-title"></h2>
-      </div>
-      <button type="button" class="dialog-close" data-close-modal aria-label="关闭弹窗">×</button>
-    </div>
-    <div id="project-modal-body" class="dialog-scroll-body glass-scrollbar"></div>
   </dialog>
 
   <!-- Global Animated Film Grain Overlay -->
@@ -1452,7 +1438,7 @@
       }
 
       // =========================================================================
-      // PLANE 04 — 3x2 PROJECTS MATRIX & DETAIL MODAL
+      // PLANE 04 — 3x2 PROJECTS MATRIX (PURE SHOWCASE, NO DETAIL POPUP)
       // =========================================================================
       function renderProjectsMatrix() {
         const grid = document.getElementById('projects-grid-matrix');
@@ -1476,11 +1462,10 @@
           }).join('');
 
           card.innerHTML =
-            '<button type="button" class="project-card-btn" data-project-id="' + proj.id + '" aria-haspopup="dialog" aria-controls="project-modal">' +
+            '<div class="project-card-body">' +
               '<div>' +
                 '<div class="font-mono-tech card-meta-row" style="margin-bottom: 0.55rem;">' +
                   '<span>' + proj.code + '</span>' +
-                  '<span class="project-open-hint">详情 ↗</span>' +
                 '</div>' +
                 '<h3 class="font-display project-card-title">' + proj.title + '</h3>' +
                 '<p class="project-card-sub">' + proj.subtitle + '</p>' +
@@ -1489,103 +1474,12 @@
                 '<div class="project-metrics">' + statsHtml + '</div>' +
                 '<div class="tag-pills">' + tagsHtml + '</div>' +
               '</div>' +
-            '</button>';
+            '</div>';
 
-          const btn = card.querySelector('.project-card-btn');
-          btn.addEventListener('click', function () {
-            openProjectModal(proj.id);
-          });
           grid.appendChild(card);
         });
 
         bindSpringTiltCards();
-      }
-
-      function openProjectModal(projectId) {
-        const proj = PROJECTS.find(function (p) { return p.id === projectId; });
-        const dialog = document.getElementById('project-modal');
-        const titleEl = document.getElementById('project-modal-title');
-        const roleEl = document.getElementById('project-modal-role');
-        const bodyEl = document.getElementById('project-modal-body');
-        if (!proj || !dialog || !titleEl || !roleEl || !bodyEl) return;
-
-        roleEl.textContent = proj.role;
-        titleEl.textContent = proj.title;
-
-        const statsHtml = proj.stats.map(function (st) {
-          return '<div><div class="font-mono-tech highlight-label">' + st.key + '</div><div class="font-display highlight-val">' + st.val + '</div></div>';
-        }).join('');
-
-        const tagsHtml = proj.tags.map(function (t) {
-          return '<span class="font-mono-tech tag-pill">' + t + '</span>';
-        }).join('');
-
-        const filteredLinks = (proj.links || []).filter(function (lk) {
-          return lk.label.indexOf('架构图') === -1;
-        });
-        const linksHtml = filteredLinks.length
-          ? '<div class="btn-row">' + filteredLinks.map(function (lk) {
-              return '<a href="' + lk.url + '" target="_blank" rel="noopener noreferrer" class="' + (lk.primary ? 'btn-primary' : 'btn-glass liquid-glass font-mono-tech') + '">' + lk.label + '</a>';
-            }).join('') + '</div>'
-          : '';
-
-        const chainHtml = proj.chain.map(function (step, idx) {
-          return (idx > 0 ? '<span class="arch-arrow" aria-hidden="true">→</span>' : '') + '<span>' + step + '</span>';
-        }).join('');
-
-        let themeShotHtml = '';
-        if (proj.useThemeScreenshot) {
-          const shotSrc = state.theme === 'ceramic' ? 'assets/lief-code-day.png' : 'assets/lief-code-night.png';
-          themeShotHtml =
-            '<div class="demo-shot">' +
-              '<img src="' + shotSrc + '" alt="Lief.code 实际界面，左侧是任务列表，中间是会话，右侧是环境、上下文和改动摘要" loading="lazy" />' +
-              '<div class="font-mono-tech demo-shot-caption">LIEF.CODE 三栏工作台实机截图（任务列表 · 会话 · 环境与改动摘要）</div>' +
-            '</div>';
-        }
-
-        const implHtml = proj.impls.map(function (line) {
-          return '<p class="dialog-copy">' + line + '</p>';
-        }).join('');
-
-        const outcomeHtml = proj.outcomes.map(function (line) {
-          return '<p class="dialog-copy">' + line + '</p>';
-        }).join('');
-
-        const faqHtml = (proj.faqs && proj.faqs.length)
-          ? '<div class="modal-faq"><div class="font-mono-tech dialog-section-title">常见问题</div>' +
-              proj.faqs.map(function (f) {
-                return '<details><summary>' + f.q + '</summary><p>' + f.a + '</p></details>';
-              }).join('') +
-            '</div>'
-          : '';
-
-        bodyEl.innerHTML =
-          '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.85rem;">' +
-            '<div class="tag-pills">' + tagsHtml + '</div>' +
-            linksHtml +
-          '</div>' +
-          '<div class="highlights-grid" style="margin-bottom:0;">' + statsHtml + '</div>' +
-          '<div>' +
-            '<div class="font-mono-tech dialog-section-title">' + proj.painTitle + '</div>' +
-            '<p class="dialog-copy">' + proj.pain + '</p>' +
-          '</div>' +
-          '<div>' +
-            '<div class="font-mono-tech dialog-section-title">核心架构链路</div>' +
-            '<div class="arch-chain font-mono-tech">' + chainHtml + '</div>' +
-          '</div>' +
-          themeShotHtml +
-          '<div>' +
-            '<div class="font-mono-tech dialog-section-title">' + proj.implTitle + '</div>' +
-            implHtml +
-          '</div>' +
-          '<div>' +
-            '<div class="font-mono-tech dialog-section-title">' + proj.outcomeTitle + '</div>' +
-            outcomeHtml +
-          '</div>' +
-          faqHtml;
-
-        if (!dialog.open) dialog.showModal();
-        bodyEl.scrollTop = 0;
       }
 
       // =========================================================================
