@@ -119,7 +119,7 @@ a[href], [role="button"] {
   background: var(--text-primary);
 }
 
-@media (pointer: fine) {
+@media (pointer: fine), (any-pointer: fine) {
   .spatial-cursor-ring,
   .spatial-cursor-dot {
     display: block;
