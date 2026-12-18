@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon-32.png?v=203603" sizes="32x32" type="image/png" />
   <link rel="shortcut icon" href="favicon.ico?v=203603" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=203603" />
-  <link rel="stylesheet" href="style.css?v=203604" />
+  <link rel="stylesheet" href="style.css?v=203606" />
 </head>
 <body>
   <!-- 0. Real-time WebGL Volumetric Caustics + 3D Monolith & Orbital Rings (with Canvas2D Fallback) -->
@@ -24,7 +24,7 @@
 
     <!-- Architectural Corner Telemetry HUD -->
     <header class="hud-header">
-      <div class="hud-brand">
+      <div class="hud-brand" id="hud-brand-home" role="button" tabindex="0" title="回到顶部">
         <span class="pulse-dot" aria-hidden="true"></span>
         <div class="hud-brand-text">
           <span class="font-display hud-brand-name">LIEF</span>
@@ -97,7 +97,8 @@
       </div>
 
       <div class="stage-wrap plane-footer-hint font-mono-tech">
-        <span>SCROLL / ↑↓ / 1–5 穿越 Z 轴景深</span>
+        <span class="island-hide-xs">SCROLL / ↑↓ / 1–5 穿越 Z 轴景深</span>
+        <span class="island-show-xs">↓ 向下滑动浏览全部内容</span>
         <span class="island-hide-xs">意点 AI // BY LIEF WORKBENCH</span>
       </div>
     </section>
@@ -731,8 +732,18 @@
         selectedModuleId: 'TOOL',
         mouseNorm: { x: 0.5, y: 0.5 },
         mousePx: { x: 720, y: 450 },
-        optical: { ior: 1.49, dispersion: 0.44, density: 0.68, freq: 0.72 }
+        optical: { ior: 1.49, dispersion: 0.44, density: 0.68, freq: 0.72 },
+        historyDepth: 0
       };
+
+      const isMobileLite = Boolean(
+        window.matchMedia &&
+        window.matchMedia('(max-width: 767px), (pointer: coarse)').matches
+      );
+      const prefersReducedMotion = Boolean(
+        window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      );
 
       // =========================================================================
       // TOAST HELPER
@@ -950,21 +961,24 @@
 
         let gl = null;
         try {
-          gl = canvas.getContext('webgl', { antialias: true, alpha: false, powerPreference: 'high-performance' }) ||
-               canvas.getContext('experimental-webgl', { antialias: true, alpha: false });
+          const glOpts = isMobileLite
+            ? { antialias: false, alpha: false, depth: true, powerPreference: 'default' }
+            : { antialias: true, alpha: false, powerPreference: 'high-performance' };
+          gl = canvas.getContext('webgl', glOpts) ||
+               canvas.getContext('experimental-webgl', glOpts);
         } catch (err) {
           gl = null;
         }
 
         const bgVs = 'attribute vec2 aPos; varying vec2 vUv; void main(){ vUv = aPos * 0.5 + 0.5; gl_Position = vec4(aPos, 0.0, 1.0); }';
         const bgFs = [
-          'precision highp float;',
+          'precision ' + (isMobileLite ? 'mediump' : 'highp') + ' float;',
           'varying vec2 vUv;',
-          'uniform float uTime, uPlane, uTheme, uIor, uDispersion, uDensity, uPulse;',
+          'uniform float uTime, uPlane, uTheme, uIor, uDispersion, uDensity, uPulse, uQuality;',
           'uniform vec2 uMouse, uResolution;',
           'float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123); }',
           'float noise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f); return mix(mix(hash(i),hash(i+vec2(1.0,0.0)),f.x), mix(hash(i+vec2(0.0,1.0)),hash(i+vec2(1.0,1.0)),f.x), f.y); }',
-          'float fbm(vec2 p){ float v=0.0, a=0.5; mat2 rot=mat2(0.80,0.60,-0.60,0.80); for(int i=0;i<4;i++){ v+=a*noise(p); p=rot*p*2.04; a*=0.5; } return v; }',
+          'float fbm(vec2 p){ float v=0.0, a=0.5; mat2 rot=mat2(0.80,0.60,-0.60,0.80); for(int i=0;i<' + (isMobileLite ? '2' : '4') + ';i++){ v+=a*noise(p); p=rot*p*2.04; a*=0.5; } return v; }',
           'float caustic(vec2 p, float t, float ior){ vec2 q=vec2(fbm(p+vec2(t*0.14,-t*0.09)), fbm(p+vec2(-t*0.11,t*0.13)+4.2)); float r=fbm(p+ior*1.4*q+vec2(t*0.07,-t*0.05)); return pow(clamp(1.0-abs(r*2.0-1.0),0.0,1.0), 3.4); }',
           'void main(){',
           '  vec2 aspect = vec2(uResolution.x / max(uResolution.y, 1.0), 1.0);',
@@ -975,9 +989,9 @@
           '  float ripple = sin(distM * 18.0 - (1.0 - uPulse) * 14.0) * exp(-distM * 3.5) * uPulse;',
           '  vec2 warped = uv * (1.85 + planeShift * 0.35) + normalize(uv - m + 0.0001) * ripple * 0.12 - m * 0.28;',
           '  float disp = uDispersion * 0.055;',
-          '  float cR = caustic(warped + vec2(disp, 0.0), uTime, uIor);',
           '  float cG = caustic(warped, uTime + 0.03, uIor);',
-          '  float cB = caustic(warped - vec2(disp, disp * 0.5), uTime + 0.06, uIor);',
+          '  float cR = uQuality > 0.5 ? caustic(warped + vec2(disp, 0.0), uTime, uIor) : cG * 1.04;',
+          '  float cB = uQuality > 0.5 ? caustic(warped - vec2(disp, disp * 0.5), uTime + 0.06, uIor) : cG * 1.10;',
           '  float beam = exp(-pow((uv.x - m.x * 0.45 + uv.y * 0.38 - planeShift * 0.18) * 2.4, 2.0));',
           '  float halo = exp(-distM * (2.5 - uDensity * 0.7));',
           '  vec3 cCol = vec3(cR * 1.06, cG * 1.02, cB * 1.16) * (0.30 + uDensity * 0.56);',
@@ -1026,22 +1040,22 @@
           gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
           gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, -1,1, 1,-1, 1,1]), gl.STATIC_DRAW);
 
-          const icoData = buildIcosahedronWireframe(1.58, 2);
+          const icoData = buildIcosahedronWireframe(1.58, isMobileLite ? 1 : 2);
           const icoBuf = gl.createBuffer();
           gl.bindBuffer(gl.ARRAY_BUFFER, icoBuf);
           gl.bufferData(gl.ARRAY_BUFFER, icoData, gl.STATIC_DRAW);
 
-          const ring1Data = buildTorusTriangles(2.38, 0.0055, 112, 6);
+          const ring1Data = buildTorusTriangles(2.38, 0.0055, isMobileLite ? 56 : 112, isMobileLite ? 4 : 6);
           const ring1Buf = gl.createBuffer();
           gl.bindBuffer(gl.ARRAY_BUFFER, ring1Buf);
           gl.bufferData(gl.ARRAY_BUFFER, ring1Data, gl.STATIC_DRAW);
 
-          const ring2Data = buildTorusTriangles(2.98, 0.0038, 112, 6);
+          const ring2Data = buildTorusTriangles(2.98, 0.0038, isMobileLite ? 56 : 112, isMobileLite ? 4 : 6);
           const ring2Buf = gl.createBuffer();
           gl.bindBuffer(gl.ARRAY_BUFFER, ring2Buf);
           gl.bufferData(gl.ARRAY_BUFFER, ring2Data, gl.STATIC_DRAW);
 
-          const pCount = 460;
+          const pCount = isMobileLite ? 140 : 460;
           const pData = new Float32Array(pCount * 3);
           for (let i = 0; i < pCount; i++) {
             const r = 1.8 + Math.random() * 6.4;
@@ -1064,6 +1078,7 @@
             uDispersion: gl.getUniformLocation(bgProg, 'uDispersion'),
             uDensity: gl.getUniformLocation(bgProg, 'uDensity'),
             uPulse: gl.getUniformLocation(bgProg, 'uPulse'),
+            uQuality: gl.getUniformLocation(bgProg, 'uQuality'),
             uMouse: gl.getUniformLocation(bgProg, 'uMouse'),
             uResolution: gl.getUniformLocation(bgProg, 'uResolution')
           };
@@ -1078,7 +1093,8 @@
 
           let cw = 1, ch = 1;
           function resizeGl() {
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const maxDpr = isMobileLite ? 1.0 : 2.0;
+            const dpr = Math.min(window.devicePixelRatio || 1, maxDpr);
             const w = container.clientWidth || window.innerWidth;
             const h = container.clientHeight || window.innerHeight;
             cw = Math.max(1, Math.floor(w * dpr));
@@ -1092,9 +1108,13 @@
 
           let smx = 0.5, smy = 0.5, sPlane = 0, sTheme = 0;
           const t0 = performance.now();
+          let lastFrameTs = 0;
 
           function frame(now) {
             requestAnimationFrame(frame);
+            if (document.hidden) return;
+            if (isMobileLite && now - lastFrameTs < 33) return;
+            lastFrameTs = now;
             const t = (now - t0) * 0.001;
             smx += (state.mouseNorm.x - smx) * 0.065;
             smy += (state.mouseNorm.y - smy) * 0.065;
@@ -1120,6 +1140,7 @@
             gl.uniform1f(uBg.uDispersion, state.optical.dispersion);
             gl.uniform1f(uBg.uDensity, state.optical.density);
             gl.uniform1f(uBg.uPulse, 0.0);
+            gl.uniform1f(uBg.uQuality, isMobileLite ? 0.0 : 1.0);
             gl.drawArrays(gl.TRIANGLES, 0, 6);
 
             // Pass 2: 3D Wireframe Icosahedron, Orbital Rings & Dust
@@ -1241,6 +1262,7 @@
 
         function draw() {
           requestAnimationFrame(draw);
+          if (document.hidden || state.activePlane !== 1) return;
           t += 0.034;
           const w = canvas.width, h = canvas.height;
           ctx.clearRect(0, 0, w, h);
@@ -1271,6 +1293,7 @@
       // SPRING-DAMPED 3D PARALLAX TILT & MAGNETIC PULL (Keeping native cursor)
       // =========================================================================
       function bindSpringTiltCards() {
+        if (isMobileLite) return;
         document.querySelectorAll('[data-tilt]').forEach(function (node) {
           if (node.dataset.tiltBound) return;
           node.dataset.tiltBound = '1';
@@ -1312,7 +1335,7 @@
       }
 
       function bindMagneticElement(el) {
-        if (el.dataset.magBound) return;
+        if (isMobileLite || el.dataset.magBound) return;
         el.dataset.magBound = '1';
         const s = { x: 0, y: 0, tx: 0, ty: 0, vx: 0, vy: 0, active: false, raf: null };
         function loop() {
@@ -1498,7 +1521,28 @@
           ' // ' + p.zLabel + ' // IOR ' + state.optical.ior.toFixed(2);
       }
 
+      function planeIndexFromHash() {
+        const raw = (location.hash || '').replace(/^#/, '').trim().toLowerCase();
+        if (!raw) return 0;
+        const found = PLANES.findIndex(function (p) { return p.id === raw; });
+        return found >= 0 ? found : 0;
+      }
+
       function renderPlanes() {
+        if (isMobileLite) {
+          document.querySelectorAll('[data-plane]').forEach(function (sec) {
+            sec.style.transform = '';
+            sec.style.opacity = '';
+            sec.style.filter = '';
+            sec.style.visibility = '';
+            sec.style.pointerEvents = '';
+            sec.style.zIndex = '';
+            sec.setAttribute('aria-hidden', 'false');
+          });
+          renderNavControls();
+          updateCoordsHud();
+          return;
+        }
         document.querySelectorAll('[data-plane]').forEach(function (sec) {
           const idx = Number(sec.getAttribute('data-plane'));
           const delta = idx - state.activePlane;
@@ -1507,7 +1551,8 @@
           const sc = isCurrent ? 1 : delta > 0 ? 0.88 : 1.14;
           sec.style.transform = 'translate3d(0,' + (delta * 42) + 'px,' + zPx + 'px) scale(' + sc + ')';
           sec.style.opacity = isCurrent ? '1' : '0';
-          sec.style.filter = isCurrent ? 'blur(0px)' : 'blur(14px)';
+          sec.style.filter = prefersReducedMotion ? 'none' : (isCurrent ? 'blur(0px)' : 'blur(14px)');
+          sec.style.visibility = 'visible';
           sec.style.pointerEvents = isCurrent ? 'auto' : 'none';
           sec.style.zIndex = isCurrent ? '20' : '10';
           sec.setAttribute('aria-hidden', isCurrent ? 'false' : 'true');
@@ -1516,12 +1561,47 @@
         updateCoordsHud();
       }
 
-      function navigateTo(idx) {
+      function navigateTo(idx, opts) {
+        const options = opts || {};
         const clamped = Math.max(0, Math.min(PLANES.length - 1, idx));
-        if (clamped === state.activePlane) return;
-        state.activePlane = clamped;
         const targetSec = document.querySelector('[data-plane="' + clamped + '"]');
+        if (isMobileLite) {
+          state.activePlane = clamped;
+          if (!options.fromHistory && !options.silent) {
+            const hash = '#' + PLANES[clamped].id;
+            try {
+              if (options.replace) {
+                history.replaceState({ plane: clamped }, '', hash);
+              } else {
+                history.pushState({ plane: clamped }, '', hash);
+              }
+            } catch (err) { /* ignore file:// restrictions */ }
+          }
+          renderNavControls();
+          updateCoordsHud();
+          if (!options.noScroll) {
+            if (clamped === 0) {
+              window.scrollTo({ top: 0, behavior: options.instant ? 'auto' : 'smooth' });
+            } else if (targetSec) {
+              targetSec.scrollIntoView({ behavior: options.instant ? 'auto' : 'smooth', block: 'start' });
+            }
+          }
+          return;
+        }
+        if (clamped === state.activePlane && !options.force) return;
+        state.activePlane = clamped;
         if (targetSec) targetSec.scrollTop = 0;
+        if (!options.fromHistory) {
+          const hash = '#' + PLANES[clamped].id;
+          try {
+            if (options.replace) {
+              history.replaceState({ plane: clamped }, '', hash);
+            } else {
+              history.pushState({ plane: clamped }, '', hash);
+              state.historyDepth += 1;
+            }
+          } catch (err) { /* ignore file:// restrictions */ }
+        }
         renderPlanes();
       }
 
@@ -1646,6 +1726,7 @@
       }
 
       function initFilmGrain() {
+        if (isMobileLite) return;
         const el = document.getElementById('film-grain');
         if (!el) return;
         const c = document.createElement('canvas');
@@ -1758,9 +1839,71 @@
         initMagneticCursor();
         document.querySelectorAll('[data-magnetic]').forEach(bindMagneticElement);
 
+        if (isMobileLite) {
+          document.documentElement.classList.add('mobile-flow');
+        }
+        state.activePlane = planeIndexFromHash();
+        try {
+          history.replaceState({ plane: state.activePlane }, '', '#' + PLANES[state.activePlane].id);
+        } catch (err) { /* ignore file:// restrictions */ }
+
         renderPlanes();
         renderModules();
         startClock();
+
+        if (isMobileLite && state.activePlane > 0) {
+          const initSec = document.querySelector('[data-plane="' + state.activePlane + '"]');
+          if (initSec) initSec.scrollIntoView({ behavior: 'auto', block: 'start' });
+        }
+
+        window.addEventListener('popstate', function (ev) {
+          if (isAnyModalOpen()) {
+            document.querySelectorAll('dialog[open]').forEach(function (d) { d.close(); });
+          }
+          const next = (ev.state && typeof ev.state.plane === 'number')
+            ? ev.state.plane
+            : planeIndexFromHash();
+          navigateTo(next, { fromHistory: true, force: true });
+        });
+
+        window.addEventListener('hashchange', function () {
+          const next = planeIndexFromHash();
+          if (next !== state.activePlane) {
+            navigateTo(next, { fromHistory: true, force: true });
+          }
+        });
+
+        const brandHome = document.getElementById('hud-brand-home');
+        if (brandHome) {
+          brandHome.addEventListener('click', function () { navigateTo(0); });
+          brandHome.addEventListener('keydown', function (ev) {
+            if (ev.key === 'Enter' || ev.key === ' ') {
+              ev.preventDefault();
+              navigateTo(0);
+            }
+          });
+        }
+
+        // Mobile native scroll spy: highlight active section pill as user scrolls naturally
+        if (isMobileLite && 'IntersectionObserver' in window) {
+          const io = new IntersectionObserver(function (entries) {
+            let best = null;
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting && (!best || entry.intersectionRatio > best.intersectionRatio)) {
+                best = entry;
+              }
+            });
+            if (best) {
+              const idx = Number(best.target.getAttribute('data-plane'));
+              if (!Number.isNaN(idx) && idx !== state.activePlane) {
+                state.activePlane = idx;
+                renderNavControls();
+                updateCoordsHud();
+              }
+            }
+          }, { rootMargin: '-25% 0px -45% 0px', threshold: [0.05, 0.25, 0.5] });
+          document.querySelectorAll('[data-plane]').forEach(function (sec) { io.observe(sec); });
+        }
 
         window.addEventListener('mousemove', function (ev) {
           state.mousePx = { x: ev.clientX, y: ev.clientY };
@@ -1788,11 +1931,11 @@
         document.getElementById('btn-island-theme').addEventListener('click', toggleTheme);
         document.getElementById('btn-copy-email').addEventListener('click', copyEmail);
 
-        // Wheel & Keyboard Z-axis navigation with strict inner-scroll & modal guard
+        // Wheel & Keyboard Z-axis navigation (Desktop only; mobile uses native continuous vertical scroll)
         let wheelLock = 0;
         let innerEdgeTs = 0;
         window.addEventListener('wheel', function (ev) {
-          if (isAnyModalOpen()) return;
+          if (isMobileLite || isAnyModalOpen()) return;
 
           const activeSec = document.querySelector('[data-plane="' + state.activePlane + '"]');
           if (activeSec) {

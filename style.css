@@ -248,6 +248,7 @@ a[href], [role="button"] {
   position: relative;
   width: 100vw;
   height: 100vh;
+  height: 100dvh;
   overflow: hidden;
   perspective: 1450px;
   perspective-origin: 50% 50%;
@@ -258,8 +259,10 @@ a[href], [role="button"] {
   inset: 0;
   display: flex;
   flex-direction: column;
-  padding: 5.25rem 1.15rem 6.25rem;
+  padding: 5.25rem 1.15rem calc(6.25rem + env(safe-area-inset-bottom, 0px));
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
   transform-style: preserve-3d;
   will-change: transform, opacity, filter;
   transition: transform 0.92s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.62s ease, filter 0.72s ease;
@@ -324,11 +327,46 @@ a[href], [role="button"] {
   gap: 1rem;
 }
 
+.hud-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  pointer-events: auto;
+}
+
+.hud-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  min-height: 38px;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+  background: var(--island-bg);
+  border: 1px solid var(--hairline);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.hud-back-btn:active {
+  transform: scale(0.95);
+}
+
+.hud-back-btn[hidden] {
+  display: none;
+}
+
 .hud-brand {
   display: flex;
   align-items: center;
   gap: 0.75rem;
   pointer-events: auto;
+  cursor: pointer;
 }
 
 .hud-brand-text {
@@ -1323,11 +1361,11 @@ a[href], [role="button"] {
 /* Floating Dynamic Island */
 .island-nav {
   position: fixed;
-  bottom: 1rem;
+  bottom: calc(0.85rem + env(safe-area-inset-bottom, 0px));
   left: 50%;
   transform: translateX(-50%);
   z-index: 40;
-  max-width: 96vw;
+  max-width: calc(100vw - 0.8rem);
 }
 
 .dynamic-island {
@@ -1430,6 +1468,103 @@ a[href], [role="button"] {
   pointer-events: none;
   transition: opacity 0.3s ease;
   color: var(--text-primary);
+}
+
+/* Mobile & Coarse Pointer: Native Continuous Vertical Scroll + GPU Budget Protection */
+@media (max-width: 767px), (pointer: coarse) {
+  html, body {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .film-grain {
+    display: none !important;
+    animation: none !important;
+  }
+
+  .spatial-viewport {
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+    perspective: none;
+    padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .spatial-plane {
+    position: relative;
+    inset: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: visible;
+    transform: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    z-index: 10;
+    transform-style: flat;
+    will-change: auto;
+    transition: none;
+    padding: 4.75rem 1.05rem 2.25rem;
+    scroll-margin-top: 0.75rem;
+  }
+
+  .plane-genesis {
+    min-height: 100dvh;
+    padding-top: 4.9rem;
+    padding-bottom: calc(5.2rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .plane-center > .stage-wrap,
+  .plane-center > .stage-wrap-compact {
+    margin-block: 0;
+  }
+
+  /* Release trapped inner scroll boxes on mobile so thumb scrolls seamlessly */
+  .exp-scroll-card,
+  .exp-scroll-body,
+  .projects-scroll-wrap {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .liquid-glass {
+    backdrop-filter: blur(8px) saturate(125%);
+    -webkit-backdrop-filter: blur(8px) saturate(125%);
+    background: rgba(14, 16, 24, 0.80);
+    box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.65);
+  }
+
+  html[data-theme="ceramic"] .liquid-glass {
+    background: rgba(255, 255, 255, 0.84);
+    box-shadow: 0 12px 30px -18px rgba(18, 22, 30, 0.14);
+  }
+
+  .dynamic-island {
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+  }
+
+  .liquid-glass::after {
+    display: none;
+  }
+
+  .island-plane-btn {
+    min-height: 36px;
+    padding: 0.45rem 0.52rem;
+    font-size: 11px;
+  }
+
+  .island-theme-btn,
+  .island-cta-btn {
+    height: 36px;
+    padding: 0 0.62rem;
+    font-size: 11px;
+  }
 }
 
 /* Responsive Breakpoints */
